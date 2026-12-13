@@ -1,0 +1,590 @@
+[
+ {
+  "slot": "E-1-01",
+  "exam": "E",
+  "ksa": "101",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Reading Tissot indicatrices",
+  "prompt": "The diagram shows three Tissot indicatrices on a map. Each solid shape is the map image of an identical small circle on the globe, and every dashed circle has the same area as the low-latitude shape. Based on the diagram, which property does this projection MOST likely have?",
+  "options": [
+   "Conformal: shapes are preserved locally but areas change with latitude",
+   "Equidistant: distances are true in every direction from every point",
+   "Equal-area: areas are preserved even though shapes are sheared",
+   "Azimuthal: bearings from every point are shown as true directions"
+  ],
+  "answer": 2,
+  "explanation": "The indicatrices keep the same area (a x b is constant) while changing shape, which is the signature of an equal-area, non-conformal projection. A conformal projection would instead keep every shape circular and let the circles change size.",
+  "figure": "<svg viewBox=\"0 0 520 300\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"#ffffff\"/><text x=\"20\" y=\"24\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" font-weight=\"bold\">Map with three indicatrices (projection not named)</text><rect x=\"20\" y=\"40\" width=\"480\" height=\"180\" fill=\"#f7f7f7\" stroke=\"#333\"/><circle cx=\"110\" cy=\"140\" r=\"28\" fill=\"none\" stroke=\"#666\" stroke-dasharray=\"4 3\"/><ellipse cx=\"110\" cy=\"140\" rx=\"28\" ry=\"28\" fill=\"#cfe0f5\" stroke=\"#222\"/><text x=\"70\" y=\"212\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Low latitude</text><circle cx=\"260\" cy=\"140\" r=\"28\" fill=\"none\" stroke=\"#666\" stroke-dasharray=\"4 3\"/><ellipse cx=\"260\" cy=\"140\" rx=\"40\" ry=\"19.6\" fill=\"#cfe0f5\" stroke=\"#222\"/><text x=\"220\" y=\"212\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Mid latitude</text><circle cx=\"410\" cy=\"140\" r=\"28\" fill=\"none\" stroke=\"#666\" stroke-dasharray=\"4 3\"/><ellipse cx=\"410\" cy=\"140\" rx=\"50\" ry=\"15.7\" fill=\"#cfe0f5\" stroke=\"#222\"/><text x=\"370\" y=\"212\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >High latitude</text><text x=\"20\" y=\"250\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Solid shape: map image of a small circle of fixed size on Earth.</text><text x=\"20\" y=\"270\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Dashed circle: reference circle with the same area as the low-latitude shape.</text><text x=\"20\" y=\"290\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Each solid shape has the same area as the dashed circle (area = pi x a x b).</text></svg>"
+ },
+ {
+  "slot": "E-1-02",
+  "exam": "E",
+  "ksa": "102",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Interpolating inside a TIN facet",
+  "prompt": "The diagram shows one triangular facet of a TIN, with plan coordinates in meters and the elevation of each vertex. Assuming the facet is a plane (linear interpolation), what is the elevation at point P?",
+  "options": [
+   "116 m",
+   "110 m",
+   "114 m",
+   "120 m"
+  ],
+  "answer": 0,
+  "explanation": "The plane rises 20 m per 10 m in x (2 m/m) and 40 m per 10 m in y (4 m/m): z = 100 + 2(2) + 4(3) = 116 m. The 120 m answer is just the mean of the three vertices, which ignores where P sits in the facet.",
+  "figure": "<svg viewBox=\"0 0 520 340\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"340\" fill=\"#ffffff\"/><polygon points=\"70,290 320,290 70,40\" fill=\"#e3efdc\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"215\" r=\"4\" fill=\"#222\"/><text x=\"30\" y=\"312\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >A (0, 0)  100 m</text><text x=\"240\" y=\"312\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >B (10, 0)  120 m</text><text x=\"78\" y=\"34\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >C (0, 10)  140 m</text><text x=\"130\" y=\"212\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >P (2, 3)  ?  m</text><text x=\"250\" y=\"120\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >One planar TIN facet</text><text x=\"250\" y=\"140\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Coordinates in meters</text><text x=\"250\" y=\"160\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Elevations are vertex heights</text></svg>"
+ },
+ {
+  "slot": "E-1-03",
+  "exam": "E",
+  "ksa": "103",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Parallel route versus polar great circle",
+  "prompt": "Model Earth as a sphere of radius 6,400 km. Two points lie on the 60 degrees N parallel, 180 degrees apart in longitude. Route 1 follows the parallel; Route 2 is the great-circle route, which passes over the North Pole. About how much longer is Route 1 than Route 2?",
+  "options": [
+   "6,702 km",
+   "3,351 km",
+   "10,053 km",
+   "5,027 km"
+  ],
+  "answer": 1,
+  "explanation": "The parallel has radius 6,400 x cos 60 = 3,200 km, so half of it is pi x 3,200 = 10,053 km. Over the pole the arc is 2 x 30 = 60 degrees, or (60/360) x 2 pi x 6,400 = 6,702 km. The difference is 3,351 km; 6,702 km is only the great-circle length."
+ },
+ {
+  "slot": "E-1-04",
+  "exam": "E",
+  "ksa": "104",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Ground sample distance of aerial imagery",
+  "prompt": "A vertical aerial frame camera has a focal length of 120 mm and a pixel pitch of 6 micrometers. The aircraft flies 3,200 m above mean sea level over terrain at 800 m elevation. What is the approximate ground sample distance (GSD) at the terrain surface?",
+  "options": [
+   "0.16 m",
+   "0.08 m",
+   "0.20 m",
+   "0.12 m"
+  ],
+  "answer": 3,
+  "explanation": "Height above ground is 3,200 - 800 = 2,400 m. GSD = pixel pitch x H / f = 0.000006 x 2,400 / 0.120 = 0.12 m. Using 3,200 m (height above sea level) would wrongly give 0.16 m."
+ },
+ {
+  "slot": "E-1-05",
+  "exam": "E",
+  "ksa": "101",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Southern hemisphere UTM northing",
+  "prompt": "A point in a southern hemisphere UTM zone has a northing of 7,250,000 m. Using the standard false northing for southern zones, where is the point relative to the equator?",
+  "options": [
+   "7,250 km north of the equator",
+   "7,250 km south of the equator",
+   "2,750 km north of the equator",
+   "2,750 km south of the equator"
+  ],
+  "answer": 3,
+  "explanation": "Southern hemisphere UTM zones add a false northing of 10,000,000 m so that values stay positive, so the equator is at 10,000,000 m. The point is 10,000,000 - 7,250,000 = 2,750,000 m, or 2,750 km, south of it."
+ },
+ {
+  "slot": "E-1-06",
+  "exam": "E",
+  "ksa": "102",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "TIN versus grid DEM",
+  "prompt": "Which statement correctly compares a TIN with a regular-grid DEM for representing terrain?",
+  "options": [
+   "A TIN stores one elevation per regular cell, so its resolution is uniform across the entire surface it describes, as in a grid",
+   "A TIN can place vertices densely on rugged ground and sparsely on flat ground, while a grid DEM has one fixed resolution",
+   "A grid DEM stores explicit triangle adjacency, so slope and aspect are simpler to derive than they are from a TIN",
+   "A TIN cannot represent a continuous surface because it is built only from discrete sample points and edges"
+  ],
+  "answer": 1,
+  "explanation": "A TIN is irregular, so vertex density can follow terrain complexity, while a grid has a fixed cell size. The other options swap properties: uniform cells and fixed resolution belong to the grid, and triangle topology belongs to the TIN."
+ },
+ {
+  "slot": "E-1-07",
+  "exam": "E",
+  "ksa": "103",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Degree of latitude on the ellipsoid",
+  "prompt": "On the WGS 84 ellipsoid, which statement correctly compares the ground distance spanned by one degree of latitude and one degree of longitude?",
+  "options": [
+   "A degree of latitude is slightly longer near the poles than at the equator; longitude degrees shrink poleward",
+   "A degree of latitude is slightly longer at the equator than near the poles, while a degree of longitude is constant everywhere",
+   "A degree of latitude is exactly the same length everywhere, and so is a degree of longitude at every latitude",
+   "A degree of longitude is longest near the poles and shortest at the equator, as parallels converge"
+  ],
+  "answer": 0,
+  "explanation": "Because the ellipsoid is flatter near the poles, the meridian radius of curvature is larger there, so one degree of latitude is about 110.6 km at the equator and about 111.7 km near the poles. Longitude degrees shrink by roughly cos(latitude)."
+ },
+ {
+  "slot": "E-1-08",
+  "exam": "E",
+  "ksa": "104",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Defining geomatics",
+  "prompt": "Which statement BEST describes geomatics and its relationship to GIS?",
+  "options": [
+   "A cartographic style guide that defines symbols, colors, and layout rules for printed topographic map series at fixed scales",
+   "The branch of geodesy concerned only with measuring and modeling Earth's gravity field over the open oceans and polar ice",
+   "A broad field spanning acquisition, processing, analysis, and delivery of geographic data, with GIS as one part",
+   "A database technology designed solely for storing and querying nonspatial business records in relational tables"
+  ],
+  "answer": 2,
+  "explanation": "Geomatics is the broad discipline spanning surveying, geodesy, photogrammetry, remote sensing, cartography, and GIS. GIS is one tool within it, not a synonym for the whole field."
+ },
+ {
+  "slot": "E-1-09",
+  "exam": "E",
+  "ksa": "101",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Projection for polar region",
+  "prompt": "A team maps sea-ice extent within about 2,000 km of the North Pole and wants a single planar projection whose distortion grows outward from the center of the area. Which is the BEST choice?",
+  "options": [
+   "A polar-aspect azimuthal projection, such as polar stereographic, with the pole as its center",
+   "A normal-aspect Mercator projection, because meridians are straight lines at constant spacing",
+   "A UTM zone centered on the pole, because UTM limits distortion within a narrow zone",
+   "An equirectangular projection, because parallels and meridians form a uniform rectangular grid"
+  ],
+  "answer": 0,
+  "explanation": "A plane tangent or secant near the pole gives distortion that is smallest at the center and increases radially. Normal Mercator stretches toward infinity at the pole and UTM is defined only to 84 degrees N."
+ },
+ {
+  "slot": "E-1-10",
+  "exam": "E",
+  "ksa": "102",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Continuous phenomena in GIS",
+  "prompt": "Which statement best describes a continuous phenomenon in GIS?",
+  "options": [
+   "It occupies a bounded location and is described by an identifier and attributes",
+   "It has a value at every location in its extent, with no natural boundaries",
+   "It changes only where administrative boundaries have been drawn on a map",
+   "It can be stored only as point geometry with a single attribute value each"
+  ],
+  "answer": 1,
+  "explanation": "Continuous phenomena (fields) such as pressure or elevation have a value everywhere in space. Bounded, identifiable things are discrete objects."
+ },
+ {
+  "slot": "E-1-11",
+  "exam": "E",
+  "ksa": "103",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Cause of Earth oblateness",
+  "prompt": "Which physical cause best explains why Earth's equatorial diameter is larger than its polar diameter?",
+  "options": [
+   "The Moon's gravity pulling the oceans and crust into a permanent ridge along the equator",
+   "Stronger solar heating at the equator, which expands the crust there more than at the poles",
+   "Plate tectonics steadily adding new crustal material along the equator over geologic time",
+   "Earth's rotation, which produces an equatorial bulge and polar flattening"
+  ],
+  "answer": 3,
+  "explanation": "Rotation produces centrifugal effects that are greatest at the equator, giving an oblate shape with a flattening of about 1/298. The other options are not the primary cause of the figure of the Earth."
+ },
+ {
+  "slot": "E-1-12",
+  "exam": "E",
+  "ksa": "104",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Geomatics data-acquisition technologies",
+  "prompt": "Which of the following are geomatics measurement or data-acquisition technologies that commonly supply spatial data to a GIS? Select all that apply.",
+  "options": [
+   "Terrestrial laser scanning",
+   "GNSS positioning",
+   "Spatial join of parcel polygons to census tracts",
+   "Satellite remote sensing"
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Laser scanning, GNSS, and satellite remote sensing all measure or sense positions and surfaces on or near Earth. A spatial join is an analysis operation on data already in the GIS and acquires no new measurements."
+ },
+ {
+  "slot": "E-1-13",
+  "exam": "E",
+  "ksa": "101",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Components of a projected CRS",
+  "prompt": "Which set of components defines a projected coordinate reference system?",
+  "options": [
+   "A geoid model, a contour interval, and a representative fraction used when the map is printed at its final scale",
+   "A base geodetic datum, a projection method with its parameters, and a planar coordinate system in linear units",
+   "A projection method and angular units, with the datum recorded in a separate attribute table field of the layer",
+   "A raster cell size, a resampling method, and a bounding box describing the data extent"
+  ],
+  "answer": 1,
+  "explanation": "A projected CRS combines a base geographic CRS (which carries the datum), a projection method with parameters, and Cartesian axes with linear units. Omitting the datum leaves the coordinates ambiguous.",
+  "reference": "https://epsg.org/"
+ },
+ {
+  "slot": "E-1-14",
+  "exam": "E",
+  "ksa": "102",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Raster cell size for narrow features",
+  "prompt": "A drainage study must map ditches about 4 m wide and 1 m deep. A 10 m DEM and a 1 m lidar-derived DEM are both available. Which is the BEST representation choice for the ditches?",
+  "options": [
+   "Resample the 10 m DEM to 1 m with bicubic interpolation so that the narrow ditches appear in the surface",
+   "Use the 10 m DEM and add vector ditch lines, since raster cell size does not limit which features can be detected",
+   "Use the 1 m lidar DEM, since cell size should be about half the ditch width or smaller to capture a 4 m ditch",
+   "Aggregate the lidar DEM to 10 m to match the other layer, which will sharpen the ditch signal for the study"
+  ],
+  "answer": 2,
+  "explanation": "A raster cannot resolve features narrower than about two cells, so a 10 m grid averages the ditch away. Resampling to a finer grid invents no new detail, and aggregating the lidar only discards it."
+ },
+ {
+  "slot": "E-1-15",
+  "exam": "E",
+  "ksa": "103",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Reference surface for another planet",
+  "prompt": "A planetary-science team maps Mars features in a GIS. A colleague proposes applying the WGS 84 ellipsoid parameters so existing Earth-based tools can be reused. What is the MOST appropriate approach?",
+  "options": [
+   "Keep WGS 84, since every ellipsoid is interchangeable once coordinates are written in degrees",
+   "Use the Earth ellipsoid but scale all heights by the ratio of Mars's mass to Earth's mass",
+   "Define a Mars-specific geographic CRS from that body's published reference radii and project from it",
+   "Use Earth's geoid model with a different epoch, because geoid height does not depend on the body"
+  ],
+  "answer": 2,
+  "explanation": "Reference surfaces are body-specific: Mars has its own radii and prime meridian definition, and Earth ellipsoid parameters would misplace coordinates. Mixing Earth parameters or geoid models cannot fix this."
+ },
+ {
+  "slot": "E-1-16",
+  "exam": "E",
+  "ksa": "104",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Relief displacement of building tops",
+  "prompt": "A county's orthophotos were produced with a bare-earth terrain model. In the downtown area, tall buildings still appear to lean away from the image center and do not line up with the parcel layer. Which explanation and fix is MOST appropriate?",
+  "options": [
+   "Rooftop relief displacement remains because a bare-earth model ignores buildings; a true orthophoto fixes it",
+   "A datum mismatch exists; reproject the orthophoto from NAD 27 to NAD 83 to move rooftops into place",
+   "Too few ground control points were used; adding more survey control will make the building tops align with the parcel layer",
+   "Nearest-neighbor resampling caused the lean; re-running the orthorectification with bilinear resampling will remove it"
+  ],
+  "answer": 0,
+  "explanation": "Orthorectification with a bare-earth model removes terrain displacement but not displacement of elevated structures, which a true orthophoto corrects using a surface model. A datum shift moves the whole image uniformly rather than leaning buildings."
+ },
+ {
+  "slot": "F-1-01",
+  "exam": "F",
+  "ksa": "101",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Identifying cylindrical projection aspect",
+  "prompt": "The diagram shows a cylinder wrapped around the globe, with the cylinder axis tilted about 45 degrees from Earth's rotation axis. Which aspect does it illustrate, and for which kind of study area is it BEST suited?",
+  "options": [
+   "Normal cylindrical aspect, suited to regions centered on the equator",
+   "Transverse cylindrical aspect, suited to regions elongated north to south",
+   "Polar azimuthal aspect, suited to areas centered on a pole",
+   "Oblique cylindrical aspect, suited to elongated areas that trend diagonally"
+  ],
+  "answer": 3,
+  "explanation": "The cylinder axis is neither parallel (normal) nor perpendicular (transverse) to the rotation axis, so the aspect is oblique, which puts the line of true scale along a diagonal great circle. The transverse option applies only when the axis lies in the equatorial plane.",
+  "figure": "<svg viewBox=\"0 0 520 340\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"340\" fill=\"#ffffff\"/><circle cx=\"260\" cy=\"170\" r=\"80\" fill=\"#dbe9f7\" stroke=\"#333\" stroke-width=\"2\"/><ellipse cx=\"260\" cy=\"170\" rx=\"80\" ry=\"20\" fill=\"none\" stroke=\"#666\"/><line x1=\"260\" y1=\"60\" x2=\"260\" y2=\"280\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"408.5,134.7 295.3,21.5 111.5,205.3 224.7,318.5\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"351.9\" y1=\"78.1\" x2=\"168.1\" y2=\"261.9\" stroke=\"#333\" stroke-dasharray=\"6 4\"/><text x=\"15\" y=\"24\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Vertical line: Earth's rotation axis (N-S)</text><text x=\"15\" y=\"42\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Dashed line: axis of the cylinder</text><text x=\"246\" y=\"56\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >N</text><text x=\"244\" y=\"270\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >S</text><text x=\"372\" y=\"62\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Cylinder tangent</text><text x=\"372\" y=\"78\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >to the globe</text></svg>"
+ },
+ {
+  "slot": "F-1-02",
+  "exam": "F",
+  "ksa": "102",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Rasterizing a polygon by cell center",
+  "prompt": "The diagram shows a forest polygon over a raster grid with a cell size of 1 unit; the dot in each cell marks its center. Using the cell-center rule, how many cells are coded forest?",
+  "options": [
+   "4",
+   "6",
+   "9",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "Count the dots inside the polygon: 3 in the first column, 2 in the second, 1 in the third, and 0 in the fourth (its dots lie right of the vertical edge), for 6. Counting every cell the polygon touches would give 9, and counting all cells gives 12.",
+  "figure": "<svg viewBox=\"0 0 520 340\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"340\" fill=\"#ffffff\"/><text x=\"60\" y=\"30\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" font-weight=\"bold\">Raster grid: 4 columns x 3 rows, cell size = 1 unit</text><polygon points=\"60,290 316,290 316,266 100,50 60,50\" fill=\"#bfe3b8\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"290\" stroke=\"#777\"/><line x1=\"140\" y1=\"50\" x2=\"140\" y2=\"290\" stroke=\"#777\"/><line x1=\"220\" y1=\"50\" x2=\"220\" y2=\"290\" stroke=\"#777\"/><line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"290\" stroke=\"#777\"/><line x1=\"380\" y1=\"50\" x2=\"380\" y2=\"290\" stroke=\"#777\"/><line x1=\"60\" y1=\"50\" x2=\"380\" y2=\"50\" stroke=\"#777\"/><line x1=\"60\" y1=\"130\" x2=\"380\" y2=\"130\" stroke=\"#777\"/><line x1=\"60\" y1=\"210\" x2=\"380\" y2=\"210\" stroke=\"#777\"/><line x1=\"60\" y1=\"290\" x2=\"380\" y2=\"290\" stroke=\"#777\"/><circle cx=\"100\" cy=\"250\" r=\"4\" fill=\"#222\"/><circle cx=\"100\" cy=\"170\" r=\"4\" fill=\"#222\"/><circle cx=\"100\" cy=\"90\" r=\"4\" fill=\"#222\"/><circle cx=\"180\" cy=\"250\" r=\"4\" fill=\"#222\"/><circle cx=\"180\" cy=\"170\" r=\"4\" fill=\"#222\"/><circle cx=\"180\" cy=\"90\" r=\"4\" fill=\"#222\"/><circle cx=\"260\" cy=\"250\" r=\"4\" fill=\"#222\"/><circle cx=\"260\" cy=\"170\" r=\"4\" fill=\"#222\"/><circle cx=\"260\" cy=\"90\" r=\"4\" fill=\"#222\"/><circle cx=\"340\" cy=\"250\" r=\"4\" fill=\"#222\"/><circle cx=\"340\" cy=\"170\" r=\"4\" fill=\"#222\"/><circle cx=\"340\" cy=\"90\" r=\"4\" fill=\"#222\"/><text x=\"60\" y=\"314\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Green shape: forest polygon.    Dots: cell centers.</text><text x=\"60\" y=\"332\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >A cell is coded forest if its center falls inside the polygon.</text></svg>"
+ },
+ {
+  "slot": "F-1-03",
+  "exam": "F",
+  "ksa": "103",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Area of a spherical triangle",
+  "prompt": "On a sphere of radius 6,400 km, a triangle is bounded by the equator, the 0 degree meridian, and the 90 degrees E meridian, with its apex at the North Pole. About how large is its area?",
+  "options": [
+   "32.2 million km2",
+   "50.5 million km2",
+   "64.3 million km2",
+   "128.7 million km2"
+  ],
+  "answer": 2,
+  "explanation": "The triangle has three 90 degree angles, an excess of 90 degrees (pi/2 rad), so the area is R2 x pi/2 = 40,960,000 x 1.5708 = 64.3 million km2, one eighth of the sphere. A plane triangle with legs of 10,053 km would give only 50.5 million km2."
+ },
+ {
+  "slot": "F-1-04",
+  "exam": "F",
+  "ksa": "104",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Parcel area from coordinates",
+  "prompt": "A parcel's corners, in order around the boundary, have plane coordinates (E, N) in meters: P1 (0, 0), P2 (100, 0), P3 (100, 60), P4 (40, 80), P5 (0, 50). Using the coordinate (shoelace) method, what is the parcel area?",
+  "options": [
+   "0.34 ha",
+   "0.68 ha",
+   "0.80 ha",
+   "1.36 ha"
+  ],
+  "answer": 1,
+  "explanation": "Sum of E x next N = 0 + 6,000 + 8,000 + 2,000 + 0 = 16,000; sum of N x next E = 0 + 0 + 2,400 + 0 + 0 = 2,400. Area = (16,000 - 2,400)/2 = 6,800 m2 = 0.68 ha. Omitting the division by 2 gives 1.36 ha."
+ },
+ {
+  "slot": "F-1-05",
+  "exam": "F",
+  "ksa": "101",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Grid convergence estimate",
+  "prompt": "In a transverse Mercator projection, grid convergence is approximately Δλ x sin φ, where Δλ is the longitude difference from the central meridian and φ is latitude. For a point 3 degrees east of the central meridian at latitude 30 degrees N, what is the approximate grid convergence?",
+  "options": [
+   "1.5 degrees",
+   "2.6 degrees",
+   "3.0 degrees",
+   "6.0 degrees"
+  ],
+  "answer": 0,
+  "explanation": "Convergence = 3 degrees x sin 30 degrees = 3 x 0.5 = 1.5 degrees. Using cosine would give about 2.6 degrees, and ignoring latitude would give 3.0 degrees."
+ },
+ {
+  "slot": "F-1-06",
+  "exam": "F",
+  "ksa": "102",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Resampling categorical versus continuous rasters",
+  "prompt": "Which statement correctly compares resampling choices when a raster must be moved onto a new grid?",
+  "options": [
+   "Bilinear interpolation is the safest choice for land-cover codes because it smooths class boundaries cleanly and consistently",
+   "Nearest neighbor is the best choice for elevation surfaces because it produces the smoothest gradients and no blocky steps",
+   "Nearest neighbor keeps class codes, suiting land cover; bilinear creates intermediate values suited to continuous surfaces",
+   "Nearest neighbor is unsuitable for any raster because it always alters every cell value it touches during resampling"
+  ],
+  "answer": 2,
+  "explanation": "Averaging class codes produces meaningless values such as 3.5 between class 3 and class 4, so categorical data need nearest neighbor. Continuous surfaces gain smooth, plausible values from bilinear or cubic methods."
+ },
+ {
+  "slot": "F-1-07",
+  "exam": "F",
+  "ksa": "103",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Geodesic versus great circle",
+  "prompt": "Which statement correctly compares shortest-path measures on a sphere and on an ellipsoid?",
+  "options": [
+   "A rhumb line is the shortest path on any surface because it keeps a constant compass bearing along its whole length",
+   "A geodesic on an ellipsoid always coincides exactly with the great circle of a sphere of equal mean radius, whatever the latitude",
+   "Great circles exist only on ellipsoids, while on a sphere the shortest path depends on the projection that is chosen",
+   "On an ellipsoid the shortest surface path is a geodesic, which can differ slightly from a spherical great circle"
+  ],
+  "answer": 3,
+  "explanation": "Great circles are the shortest paths on a sphere, but on an oblate ellipsoid the shortest path is a geodesic with slightly different geometry. A rhumb line has constant bearing but is generally longer than the geodesic."
+ },
+ {
+  "slot": "F-1-08",
+  "exam": "F",
+  "ksa": "104",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Defining remote sensing",
+  "prompt": "Within geomatics, which statement best defines remote sensing as a source of GIS data?",
+  "options": [
+   "Acquiring information about surfaces without physical contact, usually from aircraft or satellites",
+   "Publishing GIS layers from a desktop project to a web server so remote users can view them in a browser",
+   "Measuring positions solely by traversing the ground with a total station and a reflector prism on a pole",
+   "Replicating spatial databases to an off-site location for backup and disaster recovery purposes each night"
+  ],
+  "answer": 0,
+  "explanation": "Remote sensing records reflected or emitted energy from a distance, producing imagery and other data that feed GIS. The other options describe web publishing, ground surveying, and data backup."
+ },
+ {
+  "slot": "F-1-09",
+  "exam": "F",
+  "ksa": "101",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Graticule versus grid",
+  "prompt": "Which statement correctly distinguishes a map graticule from a map grid?",
+  "options": [
+   "A graticule uses linear units such as meters, whereas a grid is always expressed in angular degrees only, never distance",
+   "A graticule is the network of meridians and parallels, whereas a grid is a Cartesian network in linear units",
+   "They are interchangeable terms for the same set of lines drawn on any map projection",
+   "A grid shows meridians and parallels, whereas a graticule shows only the border and neatline of the map sheet"
+  ],
+  "answer": 1,
+  "explanation": "The graticule shows latitude and longitude lines, which usually appear curved on a projected map, while a grid (such as UTM or State Plane) is a rectangular Cartesian reference with linear units."
+ },
+ {
+  "slot": "F-1-10",
+  "exam": "F",
+  "ksa": "102",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Raster representation basics",
+  "prompt": "Which statement best describes a raster representation?",
+  "options": [
+   "A set of points, lines, and polygons with explicitly stored boundary geometry",
+   "A network of triangles connecting irregularly spaced sample points in space",
+   "A table of attributes that is related to features without any geometry",
+   "A regular array of cells, each storing a value for the area it covers"
+  ],
+  "answer": 3,
+  "explanation": "A raster divides space into equally sized cells in rows and columns, each holding one value. Explicit points, lines, and polygons describe vector data, and connected triangles describe a TIN."
+ },
+ {
+  "slot": "F-1-11",
+  "exam": "F",
+  "ksa": "103",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Size of Earth's polar flattening",
+  "prompt": "Earth is slightly flattened at the poles. Which statement best gives the size of this flattening for the WGS 84 ellipsoid?",
+  "options": [
+   "The polar diameter is about 43 km shorter than the equatorial diameter",
+   "The polar diameter is about 43 km longer than the equatorial diameter",
+   "The polar diameter is about 430 km shorter than the equatorial diameter",
+   "The polar diameter is about 4 km shorter than the equatorial diameter"
+  ],
+  "explanation": "WGS 84 has a semi-major axis of 6,378.137 km and a semi-minor axis of 6,356.752 km, so the polar diameter is 2 x 21.385 = about 43 km shorter. The flattening is small, not hundreds of kilometers.",
+  "answer": 0
+ },
+ {
+  "slot": "F-1-12",
+  "exam": "F",
+  "ksa": "104",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Geomatics disciplines and GIS",
+  "prompt": "Which statements correctly describe the relationship between geomatics disciplines and GIS? Select all that apply.",
+  "options": [
+   "Geodesy supplies the datums and reference frames on which GIS coordinates depend",
+   "Photogrammetry can produce GIS-ready features and elevations from overlapping imagery",
+   "Once data enter a GIS, their positional accuracy no longer depends on how they were measured",
+   "Land surveying is limited to legal boundaries and cannot be a source of GIS data"
+  ],
+  "answers": [
+   0,
+   1
+  ],
+  "explanation": "Geodesy defines the reference systems and photogrammetry derives measurements from imagery, both feeding GIS. Accuracy is inherited from the source measurements, and surveys are common high-accuracy GIS sources."
+ },
+ {
+  "slot": "F-1-13",
+  "exam": "F",
+  "ksa": "101",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Why projections distort",
+  "prompt": "What is the fundamental reason that every map projection of the Earth introduces some distortion?",
+  "options": [
+   "Printed maps lack the resolution needed to hold Earth's geometry at true size without visible loss of detail",
+   "Earth's rotation shifts the graticule during the projection process, so every projected position is slightly off",
+   "A curved, non-developable surface cannot be flattened without stretching, shearing, or tearing",
+   "Distortion arises only from random errors in the original survey measurements and from digitizing mistakes"
+  ],
+  "answer": 2,
+  "explanation": "The mathematics of surfaces shows that a sphere or ellipsoid cannot be mapped to a plane while preserving all distances, angles, and areas. Projections choose which distortions to minimize."
+ },
+ {
+  "slot": "F-1-14",
+  "exam": "F",
+  "ksa": "102",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Scale effect on shoreline length",
+  "prompt": "A conservation agency measures a bay's shoreline from a 1:1,000,000 vector dataset and from a 1:24,000 vector dataset. The 1:24,000 length is about 30 percent greater. Which is the BEST interpretation?",
+  "options": [
+   "Generalization at the smaller scale removes small bends, so length depends on scale; compare same-scale data",
+   "The 1:24,000 data must contain digitizing blunders, so the smaller-scale length should be adopted as correct",
+   "Area distortion in the projection inflates any length measured from the larger-scale dataset in this bay",
+   "The datasets must use different datums, and aligning the datums will make the two lengths agree closely"
+  ],
+  "answer": 0,
+  "explanation": "Line length of an irregular feature grows as more detail is retained, so a generalized line is shorter. The difference is a representation effect, not an error or a datum problem."
+ },
+ {
+  "slot": "F-1-15",
+  "exam": "F",
+  "ksa": "103",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Earth curvature in a line-of-sight check",
+  "prompt": "A planner checks a 40 km microwave link between two 20 m towers on level plain, using a viewshed that ignores Earth curvature, and it reports the towers as intervisible. Treat Earth as a sphere of radius 6,371 km and ignore refraction. Which conclusion is BEST supported?",
+  "options": [
+   "The result stands, because Earth curvature is negligible on level terrain over a distance of 40 km",
+   "The result is unreliable: curvature raises mid-path ground about 31 m, above the 20 m sight line",
+   "The result is unreliable only if the DEM is in a geographic CRS; a projected CRS already includes curvature",
+   "The result stands, because any tower of 20 m or more clears the ground along every link under 100 km"
+  ],
+  "answer": 1,
+  "explanation": "The mid-path bulge is about d2/(8R) = 40,000^2 / (8 x 6,371,000) = 31.4 m. The straight line between the tower tops is only 20 m above the chord between the tower bases, so the ground rises about 11 m into the sight line and the path is blocked; a viewshed must apply curvature correction."
+ },
+ {
+  "slot": "F-1-16",
+  "exam": "F",
+  "ksa": "104",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Integrating local ground survey coordinates",
+  "prompt": "A surveyor delivers as-built coordinates for a subdivision in a local ground-based plane coordinate system, not in the county's State Plane grid. Which is the BEST way to bring the data into the county GIS?",
+  "options": [
+   "Assign the county State Plane CRS directly to the data, because both are plane coordinate systems anyway",
+   "Shift the data by eye until the lot lines overlay the orthophoto, then save the result as the final version",
+   "Apply the surveyor's documented transformation (origin, scale, rotation) to reach State Plane coordinates",
+   "Label the data as WGS 84 geographic coordinates, because GNSS receivers were used in the field survey"
+  ],
+  "answer": 2,
+  "explanation": "A local system has its own origin, orientation, and ground scale, so it must be transformed using the documented parameters. Simply assigning a CRS or aligning by eye would misplace the data."
+ }
+]

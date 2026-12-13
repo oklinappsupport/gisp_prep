@@ -1,0 +1,408 @@
+[
+ {
+  "slot": "E-9-01",
+  "exam": "E",
+  "ksa": "901",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Network zones in a public web GIS",
+  "prompt": "The diagram shows how a public parcel viewer is deployed. Which statement about this design is TRUE?",
+  "options": [
+   "The GIS server sits in the DMZ, so it accepts connections directly from internet users on port 443",
+   "Internal staff must connect through the reverse proxy because the geodatabase is placed in the DMZ",
+   "Internet users have no direct path to the geodatabase; requests must pass the reverse proxy and the GIS server first",
+   "Removing the reverse proxy would change nothing about the exposure, because FW 1 already forwards internet traffic straight to the GIS server"
+  ],
+  "answer": 2,
+  "explanation": "The only internet-facing component is the reverse proxy in the DMZ, and FW 2 lets only the proxy reach the GIS server, which alone talks to the geodatabase. The GIS server and geodatabase are in the internal network, so the first and second statements are wrong.",
+  "figure": "<svg viewBox='0 0 520 340' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='340' fill='#fff'/><rect x='130' y='40' width='140' height='250' fill='#fff4d6' stroke='#333' stroke-dasharray='5,3'/><text x='200' y='60' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' font-weight='bold'>DMZ</text><rect x='290' y='40' width='222' height='250' fill='#e6f0fa' stroke='#333' stroke-dasharray='5,3'/><text x='401' y='60' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' font-weight='bold'>Internal network</text><ellipse cx='50' cy='160' rx='40' ry='28' fill='#eee' stroke='#333'/><text x='50' y='165' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >Internet</text><rect x='112' y='110' width='10' height='100' fill='#f4b6b6' stroke='#333'/><text x='108' y='96' font-family='sans-serif' font-size='13' fill='#222' text-anchor='end' >FW 1</text><rect x='274' y='110' width='10' height='100' fill='#f4b6b6' stroke='#333'/><text x='294' y='96' font-family='sans-serif' font-size='13' fill='#222' text-anchor='start' >FW 2</text><rect x='148' y='130' width='104' height='60' fill='#fff' stroke='#333'/><text x='200' y='156' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >Reverse proxy</text><text x='200' y='174' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >TLS endpoint</text><rect x='300' y='130' width='84' height='60' fill='#fff' stroke='#333'/><text x='342' y='165' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >GIS server</text><rect x='424' y='130' width='84' height='60' fill='#fff' stroke='#333'/><text x='466' y='165' font-family='sans-serif' font-size='11' fill='#222' text-anchor='middle' >Geodatabase</text><rect x='300' y='230' width='84' height='44' fill='#fff' stroke='#333'/><text x='342' y='249' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >Staff GIS</text><text x='342' y='265' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >desktops</text><line x1='90' y1='160' x2='146' y2='160' stroke='#222' stroke-width='2'/><polygon points='146,160 138,155 138,165' fill='#222'/><line x1='252' y1='160' x2='298' y2='160' stroke='#222' stroke-width='2'/><polygon points='298,160 290,155 290,165' fill='#222'/><line x1='384' y1='160' x2='422' y2='160' stroke='#222' stroke-width='2'/><polygon points='422,160 414,155 414,165' fill='#222'/><line x1='342' y1='230' x2='342' y2='192' stroke='#222' stroke-width='2'/><polygon points='342,192 337,200 347,200' fill='#222'/><text x='10' y='312' font-family='sans-serif' font-size='13' fill='#222' text-anchor='start'>FW 1: allows internet traffic to the DMZ reverse proxy on port 443 only</text><text x='10' y='330' font-family='sans-serif' font-size='13' fill='#222' text-anchor='start' >FW 2: allows only the reverse proxy to reach the GIS server</text></svg>"
+ },
+ {
+  "slot": "E-9-02",
+  "exam": "E",
+  "ksa": "902",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Detecting password spraying with SQL",
+  "prompt": "An authentication log holds one row per sign-in attempt. A security analyst runs this query every few minutes to detect password guessing:\n\nSELECT username, COUNT(*) AS failures\nFROM auth_log\nWHERE result = 'FAIL'\n  AND attempt_time >= NOW() - INTERVAL '10 minutes'\nGROUP BY username\nHAVING COUNT(*) >= 5;\n\nOne source IP address tries a single wrong password against each of 200 different GIS portal accounts within 10 minutes. What does the query report for this activity?",
+  "options": [
+   "No rows for this activity, because each username has just one failure; grouping by source address would show it",
+   "All 200 usernames, because the total number of failures in the window is far above the threshold of five failures per account",
+   "Only the first five usernames attempted, because the HAVING clause stops counting once it reaches its threshold",
+   "One row for the source IP address showing 200 failures, because the log records an address for every attempt"
+  ],
+  "answer": 0,
+  "explanation": "GROUP BY username counts failures per account, so each of the 200 accounts has a count of 1 and none passes HAVING COUNT(*) >= 5. A spraying attack spreads attempts across accounts, so it needs a GROUP BY on source address to be seen."
+ },
+ {
+  "slot": "E-9-03",
+  "exam": "E",
+  "ksa": "903",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "AI feature extraction confidence thresholds",
+  "prompt": "A team extracts building footprints from imagery with this review logic:\n\nfor tile in tiles:\n    pred = model.predict(tile)\n    if pred.confidence >= 0.90:\n        accept(pred)\n    else:\n        send_to_human_review(tile)\n\nThe model is applied to a new region whose imagery differs from its training data, and its confidence scores prove poorly calibrated (often high for wrong predictions). What is the MOST likely consequence?",
+  "options": [
+   "Every tile is sent to human review, because scores from an uncalibrated model always fall below the 0.90 threshold and cannot be trusted",
+   "The model corrects its own scores over time, because accepted predictions are automatically fed back into training",
+   "The positional accuracy of accepted footprints improves, because tiles with high confidence are inspected by an analyst first",
+   "Many wrong footprints are accepted automatically, because the threshold no longer separates reliable from unreliable predictions"
+  ],
+  "answer": 3,
+  "explanation": "A confidence cutoff is a quality control only if the scores reflect true accuracy; when they are overconfident on unfamiliar imagery, wrong predictions pass the 0.90 test and skip human review. Poor calibration does not force scores below the threshold."
+ },
+ {
+  "slot": "E-9-04",
+  "exam": "E",
+  "ksa": "901",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "WMS versus WMTS",
+  "prompt": "A county is deciding whether to publish its basemap through a WMS or a WMTS. Which statement correctly distinguishes the two OGC services?",
+  "options": [
+   "WMS can return only vector features, while WMTS returns only attribute tables from the source database",
+   "WMTS serves pre-rendered tiles at fixed scale levels, while WMS renders a map image for any requested extent",
+   "WMS depends on a tile matrix set, while WMTS lets clients request any bounding box at any scale they choose",
+   "WMTS supports feature editing through transactions, while WMS is read-only and returns only text descriptions"
+  ],
+  "answer": 1,
+  "explanation": "WMTS delivers cacheable pre-rendered tiles from a defined tile matrix set, which suits stable basemaps; WMS generates an image on demand for an arbitrary bounding box and size. Neither service edits features; that is WFS-T.",
+  "reference": "https://www.ogc.org/standards/wmts/"
+ },
+ {
+  "slot": "E-9-05",
+  "exam": "E",
+  "ksa": "902",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "MFA versus longer passwords",
+  "prompt": "Which statement BEST distinguishes multi-factor authentication (MFA) from simply requiring longer passwords on a GIS portal?",
+  "options": [
+   "A longer password already counts as two factors, because every added character acts as an independent identity check",
+   "MFA is intended only for anonymous visitors to the public site, whereas longer passwords are the control applied to administrator accounts",
+   "MFA requires evidence from different categories, such as a password plus a code from a device, so a stolen password alone is not enough",
+   "MFA replaces authorization, so a user who passes the second step no longer needs roles or permissions assigned"
+  ],
+  "answer": 2,
+  "explanation": "Factors come from different categories (something known, held, or inherent), so compromising the password alone does not grant access. A longer password is still one factor, and MFA only strengthens authentication, not authorization."
+ },
+ {
+  "slot": "E-9-06",
+  "exam": "E",
+  "ksa": "903",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "OGC API Features characteristics",
+  "prompt": "Which statements about OGC API – Features, a newer web API standard for vector data, are TRUE? Select all that apply.",
+  "options": [
+   "It requires SOAP envelopes for every request, in the same way as early web service profiles",
+   "It exposes collections and individual features as resources addressed by HTTP URLs",
+   "It is limited to returning pre-rendered map images and cannot deliver feature geometries",
+   "It can deliver features encoded as GeoJSON, which is convenient for web developers"
+  ],
+  "answers": [
+   1,
+   3
+  ],
+  "explanation": "OGC API – Features is resource-oriented, using URLs for collections and features, and supports JSON encodings such as GeoJSON. It does not use SOAP and it returns feature data, not just map images.",
+  "reference": "https://ogcapi.ogc.org/features/"
+ },
+ {
+  "slot": "E-9-07",
+  "exam": "E",
+  "ksa": "901",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of a load balancer",
+  "prompt": "What is the primary purpose of a load balancer placed in front of several GIS web servers?",
+  "options": [
+   "To distribute incoming requests across the servers so that no single server is overloaded",
+   "To convert all incoming data to one coordinate system before the servers process it",
+   "To hold the master copy of the spatial database that all of the servers share",
+   "To compress raster datasets so that they require less disk space on each server"
+  ],
+  "answer": 0,
+  "explanation": "A load balancer spreads requests across server instances, improving capacity and, with health checks, availability. It does not store data or transform coordinate systems."
+ },
+ {
+  "slot": "E-9-08",
+  "exam": "E",
+  "ksa": "902",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "What HTTPS protects",
+  "prompt": "What does using HTTPS for a web map service primarily protect?",
+  "options": [
+   "The positional accuracy of the coordinates held in the underlying source database",
+   "The licensing terms attached to the layers that the service publishes to the public",
+   "The visual quality of the map tiles as they are rendered in the user's browser",
+   "The data exchanged between browser and server from eavesdropping and tampering in transit"
+  ],
+  "answer": 3,
+  "explanation": "HTTPS uses TLS to encrypt and authenticate traffic between client and server, so intercepted requests and tokens cannot be read or altered. It does not affect accuracy, licensing or tile appearance."
+ },
+ {
+  "slot": "E-9-09",
+  "exam": "E",
+  "ksa": "903",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Limits of drone photogrammetry under canopy",
+  "prompt": "A county wants a bare-earth terrain model of a densely forested watershed and proposes a low-cost drone photogrammetry survey instead of airborne lidar. Which limitation matters MOST?",
+  "options": [
+   "Drone images carry no position information, so the survey cannot be tied to any ground coordinate system",
+   "Image matching sees only visible surfaces, so dense canopy hides ground that lidar can reach",
+   "Photogrammetry cannot produce elevation models, so only lidar is able to create any kind of surface model",
+   "Overlapping photographs reduce accuracy, so each ground point should appear in only a single image"
+  ],
+  "explanation": "Photogrammetric surface models are built from what the camera sees, so under dense leaf cover the ground is never imaged, whereas some lidar pulses pass through gaps and give ground returns. The other statements are false: drone surveys can be georeferenced, produce surface models, and need image overlap.",
+  "answer": 1
+ },
+ {
+  "slot": "E-9-10",
+  "exam": "E",
+  "ksa": "901",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Server-side processing near the data",
+  "prompt": "Analysts on desktop computers download 200 GB of imagery over a slow network link each week to run zonal statistics, and the transfers dominate the processing time. Which architecture change is BEST?",
+  "options": [
+   "Give every analyst a faster home internet connection so that the downloads finish sooner",
+   "Copy the full imagery archive onto each analyst's workstation once and refresh it every quarter",
+   "Run the analysis on a server beside the imagery storage and return only the summary results",
+   "Lower the resolution of the stored imagery so that each file the analysts download is smaller"
+  ],
+  "explanation": "Moving the computation to the data means only small summary tables cross the network, removing the bottleneck. Per-user copies multiply storage and go stale, and degrading the stored imagery harms every other use of it.",
+  "answer": 2
+ },
+ {
+  "slot": "E-9-11",
+  "exam": "E",
+  "ksa": "902",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Encryption key stored with backups",
+  "prompt": "An agency encrypts nightly backups of its enterprise geodatabase. To simplify restores, the encryption key is saved as a text file in the same backup folder on the same file server. Which assessment is MOST accurate?",
+  "options": [
+   "Protection is largely lost, because the key sits with the data; keys should be held separately in a managed key store",
+   "The design is sound, because encryption makes any backup unreadable regardless of where its key is kept or who can read it",
+   "The design is sound if the key file is renamed so that it is less obvious to casual users browsing the server",
+   "The weakness is the encryption itself, because encrypted backups cannot be restored after a disaster occurs"
+  ],
+  "answer": 0,
+  "explanation": "Anyone who can read the backup folder also obtains the key, so the encryption adds almost no confidentiality. Keys should be stored apart from the data with controlled access; obscuring the file name does not fix this."
+ },
+ {
+  "slot": "F-9-01",
+  "exam": "F",
+  "ksa": "901",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Serial tier throughput bottleneck",
+  "prompt": "The diagram shows the tiers a map request passes through. Each request is handled once by every tier, and requests are spread evenly across the instances within a tier. What is the MAXIMUM sustained throughput of this chain, and which tier limits it?",
+  "options": [
+   "500 requests per second, limited by the load balancer",
+   "240 requests per second, limited by the web tier",
+   "150 requests per second, limited by the geodatabase",
+   "100 requests per second, limited by the map service"
+  ],
+  "answer": 3,
+  "explanation": "Capacities are: load balancer 500; web tier 3 x 80 = 240; map service 2 x 50 = 100; geodatabase 150. A serial chain can sustain only the minimum, 100 requests per second, at the map service.",
+  "figure": "<svg viewBox='0 0 520 280' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='280' fill='#fff'/><rect x='8' y='100' width='90' height='110' fill='#eee' stroke='#333'/><text x='53' y='128' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' font-weight='bold'>Clients</text><text x='53' y='148' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >requests</text><text x='53' y='168' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >arrive here</text><rect x='112' y='100' width='90' height='110' fill='#e6f0fa' stroke='#333'/><text x='157' y='128' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' font-weight='bold'>Load</text><text x='157' y='148' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >balancer</text><text x='157' y='168' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >500 req/s</text><text x='157' y='188' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >total</text><rect x='216' y='100' width='90' height='110' fill='#e6f0fa' stroke='#333'/><text x='261' y='128' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' font-weight='bold'>Web tier</text><text x='261' y='148' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >3 servers</text><text x='261' y='168' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >80 req/s</text><text x='261' y='188' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >each</text><rect x='320' y='100' width='90' height='110' fill='#e6f0fa' stroke='#333'/><text x='365' y='128' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' font-weight='bold'>Map service</text><text x='365' y='148' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >2 instances</text><text x='365' y='168' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >50 req/s</text><text x='365' y='188' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >each</text><rect x='424' y='100' width='90' height='110' fill='#e6f0fa' stroke='#333'/><text x='469' y='128' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' font-weight='bold'>Geodatabase</text><text x='469' y='148' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >1 server</text><text x='469' y='168' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >150 req/s</text><text x='469' y='188' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >total</text><line x1='98' y1='155' x2='112' y2='155' stroke='#222' stroke-width='2'/><polygon points='112,155 104,150 104,160' fill='#222'/><line x1='202' y1='155' x2='216' y2='155' stroke='#222' stroke-width='2'/><polygon points='216,155 208,150 208,160' fill='#222'/><line x1='306' y1='155' x2='320' y2='155' stroke='#222' stroke-width='2'/><polygon points='320,155 312,150 312,160' fill='#222'/><line x1='410' y1='155' x2='424' y2='155' stroke='#222' stroke-width='2'/><polygon points='424,155 416,150 416,160' fill='#222'/><text x='260' y='60' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >Serial request path: every request passes through each tier once</text><text x='260' y='250' font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle' >Capacity shown is the most each tier can process per second</text></svg>"
+ },
+ {
+  "slot": "F-9-02",
+  "exam": "F",
+  "ksa": "902",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Operator precedence in an access check",
+  "prompt": "A web service applies this check before deleting a feature. The intent is that only editors or admins may delete, and only on public layers.\n\ndef can_delete(user, layer):\n    if user.role == 'editor' or user.role == 'admin' and layer.is_public:\n        return True\n    return False\n\nGiven how the condition is evaluated, which statement is TRUE?",
+  "options": [
+   "Editors can delete only on public layers, because the and clause is applied to both role comparisons",
+   "Editors can delete features on any layer, including non-public ones; only admins are limited to public layers",
+   "No user can delete anything, because two role comparisons in one condition always evaluate to False",
+   "Admins can delete on any layer, because or is evaluated before and in this kind of condition"
+  ],
+  "answer": 1,
+  "explanation": "and binds more tightly than or, so the test is editor OR (admin AND is_public): an editor passes on any layer. Parentheses around the two role tests would enforce the stated intent."
+ },
+ {
+  "slot": "F-9-03",
+  "exam": "F",
+  "ksa": "903",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Quadkey grid aggregation query",
+  "prompt": "Incident points were indexed at ingestion with a quadkey (tile address string) at zoom level 12, stored in column qk12. Each additional character of a quadkey refines the tile by one zoom level. A dashboard runs:\n\nSELECT LEFT(qk12, 10) AS qk10, COUNT(*) AS incidents\nFROM incidents\nGROUP BY LEFT(qk12, 10);\n\nWhich statement is TRUE about this query?",
+  "options": [
+   "It returns incident counts per zoom-10 tile, using the stored key prefix and needing no geometry test or spatial join",
+   "It returns counts per zoom-14 tile, because LEFT keeps the characters that identify finer tiles",
+   "It still needs a point-in-polygon join, because quadkeys cannot be compared without the original geometries",
+   "It returns the same counts as grouping by qk12, because truncating a quadkey does not change which tile it names at all"
+  ],
+  "answer": 0,
+  "explanation": "The first 10 characters of a zoom-12 quadkey identify its parent zoom-10 tile, so grouping on that prefix aggregates incidents by tile with plain string grouping. Truncation coarsens the tile; it does not refine it."
+ },
+ {
+  "slot": "F-9-04",
+  "exam": "F",
+  "ksa": "901",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Scaling up versus scaling out",
+  "prompt": "A stateless GIS web tier is saturating at peak demand. Which statement correctly contrasts scaling up with scaling out?",
+  "options": [
+   "Scaling out gives one machine more CPU and memory, while scaling up adds servers behind a load balancer",
+   "Both approaches affect only storage capacity and never change how many requests can be served",
+   "Scaling up gives one server more CPU and memory, while scaling out adds servers behind a load balancer",
+   "Scaling out is possible only for databases, because web tiers cannot run on more than one server"
+  ],
+  "answer": 2,
+  "explanation": "Scaling up (vertical) enlarges a single machine; scaling out (horizontal) adds instances behind a load balancer, which also removes a single point of failure for a stateless tier. The first statement reverses the terms."
+ },
+ {
+  "slot": "F-9-05",
+  "exam": "F",
+  "ksa": "902",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Vulnerability scan versus penetration test",
+  "prompt": "A GIS team's security plan lists both a vulnerability scan and a penetration test for its public map server. Which statement correctly compares them?",
+  "options": [
+   "A scan is an authorized manual attempt to break in, whereas a penetration test only lists installed software versions",
+   "A scan encrypts the stored server data, whereas a penetration test restores the server after an outage or an attack",
+   "The two are the same activity, differing only in the length of the report that is delivered afterward to the team",
+   "A scan automatically flags known weaknesses, whereas a penetration test tries authorized exploits"
+  ],
+  "explanation": "A vulnerability scan is typically automated and flags known weaknesses; a penetration test is an authorized, usually manual attempt to exploit them and demonstrate real impact. The swapped statement reverses the two, and neither activity encrypts or restores data.",
+  "answer": 3
+ },
+ {
+  "slot": "F-9-06",
+  "exam": "F",
+  "ksa": "903",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Edge computing in field GIS",
+  "prompt": "Which statements describe the trend toward edge computing for field sensors and mobile GIS? Select all that apply.",
+  "options": [
+   "Processing near the data source can reduce the volume of data sent over the network",
+   "It removes the need for any central data management, because every device keeps its own authoritative copy",
+   "Local processing allows basic operation to continue when connectivity is intermittent",
+   "It requires every device to stream all raw observations to a central server before anything is processed"
+  ],
+  "answers": [
+   0,
+   2
+  ],
+  "explanation": "Edge processing filters or summarizes data near the source, cutting bandwidth and latency and tolerating weak connections. Central management is still needed, and edge designs avoid streaming all raw data."
+ },
+ {
+  "slot": "F-9-07",
+  "exam": "F",
+  "ksa": "901",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of a staging environment",
+  "prompt": "Why do GIS teams commonly maintain a staging (test) environment separate from production?",
+  "options": [
+   "To let anonymous public users edit data without affecting the official dataset",
+   "To remove the need for backups, because staging holds the only live copy",
+   "To store archived datasets that are no longer needed by anyone in the organization or its partner agencies",
+   "To test upgrades, schema changes, and new services before they affect users of the production system"
+  ],
+  "answer": 3,
+  "explanation": "A staging environment mirrors production so changes can be validated safely before release, reducing outages and data damage. It is not a substitute for backups or a public editing area."
+ },
+ {
+  "slot": "F-9-08",
+  "exam": "F",
+  "ksa": "902",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Role-based access control",
+  "prompt": "Which statement describes role-based access control (RBAC) in a GIS portal?",
+  "options": [
+   "Permissions are granted to roles, and users gain access by being assigned to those roles",
+   "A user's permissions are defined by the coordinate system of the layer being opened",
+   "Access is decided only by the user's network location, regardless of who the user is",
+   "All users share one account whose password is changed each time a person joins the team"
+  ],
+  "answer": 0,
+  "explanation": "RBAC attaches permissions to roles such as viewer or editor and assigns users to roles, which simplifies administration and supports least privilege. Shared accounts remove accountability."
+ },
+ {
+  "slot": "F-9-09",
+  "exam": "F",
+  "ksa": "903",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Using generative AI to draft spatial SQL",
+  "prompt": "An analyst uses a generative AI assistant to draft a spatial SQL query that calculates flood-zone area per parcel. Which is the BEST way to use the output?",
+  "options": [
+   "Run it directly in production, because the assistant has already validated the code it generated for the query",
+   "Avoid AI tools entirely, because their output can never be correct for spatial queries",
+   "Treat it as a draft: review the logic, including CRS and units, and test it against a known answer",
+   "Accept it if it runs without errors, since a successful run confirms the area values are right"
+  ],
+  "answer": 2,
+  "explanation": "Generated code can look plausible yet use geographic degrees, the wrong join or double-count overlaps, so human review and testing against known results are required. Running without error does not prove correctness."
+ },
+ {
+  "slot": "F-9-10",
+  "exam": "F",
+  "ksa": "901",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Serving a remote office over slow WAN",
+  "prompt": "A regional office reaches headquarters over a slow WAN link. Staff only view (never edit) large parcel and imagery layers, and data up to a day old is acceptable. Maps open very slowly. Which is the BEST improvement?",
+  "options": [
+   "Move the headquarters database into the regional office so that all edits are made there",
+   "Keep a read-only copy or cache of the layers at the regional office, refreshed nightly",
+   "Upgrade the headquarters GIS server to a machine with more processors and memory so that it responds faster",
+   "Convert all layers to a different coordinate system to reduce the bytes sent over the link"
+  ],
+  "answer": 1,
+  "explanation": "Placing a read-only replica or cache near the users removes repeated large transfers over the slow link, and a nightly refresh meets the one-day currency need. A faster headquarters server or a different CRS does not fix a bandwidth-limited link."
+ },
+ {
+  "slot": "F-9-11",
+  "exam": "F",
+  "ksa": "902",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Securing a public crowdsourcing layer",
+  "prompt": "A county publishes a public feature service so residents can report potholes. After launch, someone edits and deletes other residents' reports and uploads offensive text. Which design change is MOST appropriate?",
+  "options": [
+   "Keep the service as is and rely on the terms of use displayed on the public map page to deter misuse by others",
+   "Remove the service permanently and accept pothole reports by email only",
+   "Require every resident to hold an administrator account so that each edit can be traced",
+   "Allow add-only submissions to a staging layer with validation and rate limits; publish only reviewed reports"
+  ],
+  "answer": 3,
+  "explanation": "Limiting anonymous users to add-only access, validating input, and moderating through a staging layer follows least privilege while keeping public reporting. Giving residents admin rights would worsen the problem."
+ }
+]

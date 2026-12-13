@@ -1,0 +1,11 @@
+// Cloudflare deployment of GISPrep Lab. Run "Deploy to Cloudflare.cmd" instead of
+// editing this by hand; it finds or creates your own D1 database and fills in database_id.
+{
+  "name": "gisprep",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "html_handling": "none" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "gisprep", "database_id": "00000000-0000-0000-0000-000000000000" }
+  ]
+}

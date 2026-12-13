@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "targetDate": "2026-12-11",
+  "attempts": [
+    {
+      "id": "gisp-001",
+      "answer": 0,
+      "correct": true,
+      "confidence": "unsure",
+      "time": 1794100394684,
+      "sessionId": "backup-upload-fixture"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "backup-upload-fixture",
+      "mode": "practice",
+      "ids": [
+        "gisp-001"
+      ],
+      "optionOrders": {
+        "gisp-001": [
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      "index": 0,
+      "answers": {
+        "gisp-001": 0
+      },
+      "confidence": {},
+      "flags": [],
+      "checked": [],
+      "started": 1794100394683,
+      "deadline": null,
+      "ended": 1794100394684,
+      "answered": 1,
+      "correct": 1,
+      "total": 1,
+      "percent": 100
+    }
+  ],
+  "srs": {},
+  "bookmarks": [],
+  "notes": {},
+  "active": null
+}

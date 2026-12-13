@@ -1,0 +1,663 @@
+[
+ {
+  "slot": "E-5-01",
+  "exam": "E",
+  "ksa": "501",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Choosing a transformation from geometry",
+  "prompt": "In the diagram, the four corners of a square scanned grid are matched to their ground positions. Which is the simplest first-order transformation capable of producing the change shown?",
+  "options": [
+   "Translation only, because side A-B keeps its length",
+   "Similarity (rotation, uniform scale and translation)",
+   "Affine (adds independent scale and shear/skew)",
+   "Second-order polynomial, because the shape is distorted"
+  ],
+  "answer": 2,
+  "explanation": "Parallel sides stay parallel but the right angles become oblique and the edges scale differently, so shear is present. A similarity transformation always preserves angles, and a polynomial is not needed for a straight-line, parallelism-preserving change. A projective transformation would also fit, but it has more parameters than needed because parallelism is preserved, so affine is the simplest.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='20' y='24' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">Control-point geometry before and after transformation</text><polygon points='40,240 140,240 140,140 40,140' fill='#e8f0fa' stroke='#333' stroke-width='2' stroke-dasharray='6,4'/><text x='24' y='256' font-family='sans-serif' font-size='13' fill='#222' >A</text><text x='142' y='256' font-family='sans-serif' font-size='13' fill='#222' >B</text><text x='142' y='134' font-family='sans-serif' font-size='13' fill='#222' >C</text><text x='24' y='134' font-family='sans-serif' font-size='13' fill='#222' >D</text><text x='30' y='280' font-family='sans-serif' font-size='13' fill='#222' >Source image grid (square)</text><line x1='168' y1='190' x2='214' y2='190' stroke='#333' stroke-width='2'/><polygon points='214,184 226,190 214,196' fill='#333'/><polygon points='250,240 350,240 430,140 330,140' fill='#fdeccf' stroke='#333' stroke-width='2'/><text x='232' y='256' font-family='sans-serif' font-size='13' fill='#222' >A'</text><text x='352' y='256' font-family='sans-serif' font-size='13' fill='#222' >B'</text><text x='432' y='134' font-family='sans-serif' font-size='13' fill='#222' >C'</text><text x='312' y='134' font-family='sans-serif' font-size='13' fill='#222' >D'</text><text x='250' y='280' font-family='sans-serif' font-size='13' fill='#222' >Target ground positions</text><text x='20' y='60' font-family='sans-serif' font-size='13' fill='#222' >A-B and D-C stay parallel; A-D and B-C stay parallel.</text><text x='20' y='80' font-family='sans-serif' font-size='13' fill='#222' >Angles are no longer 90 degrees; side A-D is stretched.</text></svg>"
+ },
+ {
+  "slot": "E-5-02",
+  "exam": "E",
+  "ksa": "502",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Identifying typification in a diagram",
+  "prompt": "The diagram shows a group of buildings before and after generalization for a smaller scale. Which operation is illustrated?",
+  "options": [
+   "Aggregation, which merges the buildings into one block polygon",
+   "Typification, which replaces a pattern with fewer representative features",
+   "Selection, which keeps only the largest individual buildings",
+   "Displacement, which moves buildings apart to avoid overlap"
+  ],
+  "answer": 1,
+  "explanation": "The result keeps the regular grid pattern and overall extent but uses fewer, larger symbols, which is typification. Aggregation would produce a single merged polygon, and selection would not preserve the arrangement.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='20' y='24' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">Generalization of a building group</text><rect x='40' y='100' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='66' y='100' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='92' y='100' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='118' y='100' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='40' y='126' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='66' y='126' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='92' y='126' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='118' y='126' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='40' y='152' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='66' y='152' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='92' y='152' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='118' y='152' width='14' height='14' fill='#d9d9d9' stroke='#333'/><rect x='300' y='106' width='22' height='22' fill='#d9d9d9' stroke='#333'/><rect x='340' y='106' width='22' height='22' fill='#d9d9d9' stroke='#333'/><rect x='380' y='106' width='22' height='22' fill='#d9d9d9' stroke='#333'/><rect x='300' y='146' width='22' height='22' fill='#d9d9d9' stroke='#333'/><rect x='340' y='146' width='22' height='22' fill='#d9d9d9' stroke='#333'/><rect x='380' y='146' width='22' height='22' fill='#d9d9d9' stroke='#333'/><text x='30' y='200' font-family='sans-serif' font-size='13' fill='#222' >Source scale: 12 buildings</text><text x='290' y='200' font-family='sans-serif' font-size='13' fill='#222' >Target scale: 6 buildings</text><line x1='190' y1='135' x2='260' y2='135' stroke='#333' stroke-width='2'/><polygon points='260,129 272,135 260,141' fill='#333'/><text x='30' y='235' font-family='sans-serif' font-size='13' fill='#222' >Same grid pattern and overall extent; individual symbols larger.</text></svg>"
+ },
+ {
+  "slot": "E-5-03",
+  "exam": "E",
+  "ksa": "503",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Required shapefile components",
+  "prompt": "The diagram lists the files delivered for three shapefile datasets. Which dataset is NOT a complete shapefile under the format's required components?",
+  "options": [
+   "parcels, because the .prj file is absent",
+   "streams, because a .cpg file is included",
+   "None; all three contain every required component",
+   "zoning, because no .shx index file is present"
+  ],
+  "answer": 3,
+  "explanation": "A shapefile requires .shp, .shx and .dbf. The zoning folder lacks .shx. A missing .prj (parcels) leaves the CRS undefined but is not a missing required component, and .cpg is an optional code-page file.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='20' y='24' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">Delivered folders (files present)</text><rect x='20' y='44' width='150' height='170' fill='#f4f4f4' stroke='#333'/><text x='30' y='64' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">Folder: parcels</text><text x='34' y='90' font-family='sans-serif' font-size='13' fill='#222' >parcels.shp</text><text x='34' y='114' font-family='sans-serif' font-size='13' fill='#222' >parcels.shx</text><text x='34' y='138' font-family='sans-serif' font-size='13' fill='#222' >parcels.dbf</text><rect x='185' y='44' width='150' height='170' fill='#f4f4f4' stroke='#333'/><text x='195' y='64' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">Folder: streams</text><text x='199' y='90' font-family='sans-serif' font-size='13' fill='#222' >streams.shp</text><text x='199' y='114' font-family='sans-serif' font-size='13' fill='#222' >streams.shx</text><text x='199' y='138' font-family='sans-serif' font-size='13' fill='#222' >streams.dbf</text><text x='199' y='162' font-family='sans-serif' font-size='13' fill='#222' >streams.prj</text><text x='199' y='186' font-family='sans-serif' font-size='13' fill='#222' >streams.cpg</text><rect x='350' y='44' width='150' height='170' fill='#f4f4f4' stroke='#333'/><text x='360' y='64' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">Folder: zoning</text><text x='364' y='90' font-family='sans-serif' font-size='13' fill='#222' >zoning.shp</text><text x='364' y='114' font-family='sans-serif' font-size='13' fill='#222' >zoning.dbf</text><text x='364' y='138' font-family='sans-serif' font-size='13' fill='#222' >zoning.prj</text></svg>"
+ },
+ {
+  "slot": "E-5-04",
+  "exam": "E",
+  "ksa": "504",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Pooling vacancy rates with overlap and mixed definitions",
+  "prompt": "Three agencies report household vacancy for one region. Agency A covers 4,000 households and reports 5% vacant. Agency B covers 1,000 households in a sub-area and reports 80% occupied from a detailed survey. Agency C covers 5,000 households with 250 vacant, but its area includes B's 1,000 households, where C counted 50 vacant. Use B's survey wherever the two overlap, and treat A's area as separate from both. What is the vacancy rate for the integrated region?",
+  "options": [
+   "6.5%",
+   "10.0%",
+   "6.7%",
+   "5.0%"
+  ],
+  "answer": 2,
+  "explanation": "Replace C's count in B's sub-area with B's detailed figures. A: 0.05 x 4,000 = 200 vacant. B: 20% vacant (100% - 80% occupied) x 1,000 = 200 vacant. C outside B's area: 4,000 households with 250 - 50 = 200 vacant. Total 600 vacant of 9,000 households = 6.7%. Summing everything (650 of 10,000 = 6.5%) double counts B's area; averaging the three agency rates ignores household counts and mixes definitions; using only A and C ignores B (450 of 9,000 = 5.0%)."
+ },
+ {
+  "slot": "E-5-05",
+  "exam": "E",
+  "ksa": "501",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Correct SetSRID then Transform sequence",
+  "prompt": "Assume PostGIS and the table below. The coordinates in geom are WGS 84 longitude/latitude degrees, but the recorded SRID is 0 (unknown).\n\nCREATE TABLE parcels (id integer, geom geometry);  -- no SRID constraint\n\nThe analyst wants geom stored as NAD83 / UTM zone 17N meters (EPSG:26917), with every parcel kept at its true location. Which statement achieves this?",
+  "options": [
+   "UPDATE parcels SET geom = ST_SetSRID(geom, 26917);",
+   "UPDATE parcels SET geom = ST_Transform(geom, 26917);",
+   "UPDATE parcels SET geom = ST_Transform(ST_SetSRID(geom, 4326), 26917);",
+   "UPDATE parcels SET geom = ST_SetSRID(ST_Transform(geom, 4326), 26917);"
+  ],
+  "answer": 2,
+  "explanation": "ST_SetSRID only changes the label and does not move coordinates, while ST_Transform needs a known source SRID to recompute them. The data must first be labeled 4326 and then transformed to 26917. Labeling degrees as 26917 would put degree values into a meter CRS, and ST_Transform on SRID 0 raises an error because the source CRS is unknown."
+ },
+ {
+  "slot": "E-5-06",
+  "exam": "E",
+  "ksa": "502",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Buffer out then in",
+  "prompt": "Pond polygons in a projected CRS (units are meters) are processed for a smaller-scale map:\n\nSELECT ST_Buffer(ST_Buffer(geom, 50), -50) AS g\nFROM ponds;\n\nWhich generalization effect does this expression MOST likely have?",
+  "options": [
+   "It deletes every pond narrower than about 100 m",
+   "It removes vertices using a 50 m tolerance",
+   "It moves each pond 50 m away from its neighbors",
+   "It merges ponds separated by narrow gaps and fills small inlets"
+  ],
+  "answer": 3,
+  "explanation": "Growing by 50 m joins features closer than about 100 m and fills narrow notches; shrinking by 50 m restores the outer size, a closing operation. Removing small features would need shrinking first (opening), and no vertex tolerance is involved."
+ },
+ {
+  "slot": "E-5-07",
+  "exam": "E",
+  "ksa": "503",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "KML versus shapefile",
+  "prompt": "A contractor must choose between KML and shapefile to share survey features. Which statement correctly compares the two formats?",
+  "options": [
+   "A shapefile holds one geometry type per file, whereas one KML document can mix points, lines and polygons",
+   "KML can carry any projected CRS the author chooses, whereas a shapefile is limited to geographic coordinates",
+   "A shapefile embeds the symbology used for display, whereas KML stores geometry only",
+   "Both formats can store attributes of any type, but only shapefile uses WGS 84 longitude and latitude"
+  ],
+  "answer": 0,
+  "explanation": "A shapefile is restricted to a single geometry type, while KML can combine geometry types and includes styling. KML coordinates are longitude/latitude (WGS 84), and shapefile can use any CRS through its .prj file, so the other statements are reversed."
+ },
+ {
+  "slot": "E-5-08",
+  "exam": "E",
+  "ksa": "504",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "ETL consolidation versus federation",
+  "prompt": "A utility wants one analysis view of asset data held by three departments. Which statement correctly compares consolidating the data into a central database through ETL with federating access to the sources?",
+  "options": [
+   "ETL always reads current source data at query time, whereas federation requires copying all of the source data first",
+   "Federation resolves schema and coordinate-system differences automatically without needing any mapping rules",
+   "ETL gives schema and performance control but copies can go stale, whereas federation reads current data but depends on source uptime",
+   "ETL cannot apply transformations such as reprojection, whereas federation can reproject on the sources"
+  ],
+  "answer": 2,
+  "explanation": "ETL copies and transforms data into a controlled store, so it can go stale; federation queries sources in place, giving current data but exposing the analysis to source downtime and performance. Federation still needs mapping rules for mismatches."
+ },
+ {
+  "slot": "E-5-09",
+  "exam": "E",
+  "ksa": "501",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Meaning of georeferencing",
+  "prompt": "What does georeferencing a scanned map sheet accomplish?",
+  "options": [
+   "It converts the scanned image into vector features by tracing its lines and areas",
+   "It establishes the relationship between image pixel positions and real-world ground coordinates",
+   "It removes terrain-induced displacement from the image using an elevation model",
+   "It converts a vector layer's coordinates from one datum to another datum"
+  ],
+  "answer": 1,
+  "explanation": "Georeferencing ties pixel (row/column) positions to ground coordinates, typically using control points. Removing relief displacement is orthorectification, and datum conversion is a coordinate transformation of vector data."
+ },
+ {
+  "slot": "E-5-10",
+  "exam": "E",
+  "ksa": "502",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Exaggeration operation",
+  "prompt": "A narrow channel that is important for navigation would be too thin to see at the reduced scale. Which generalization operation enlarges it so it stays visible?",
+  "options": [
+   "Elimination",
+   "Aggregation",
+   "Simplification",
+   "Exaggeration"
+  ],
+  "answer": 3,
+  "explanation": "Exaggeration enlarges or widens a feature that is important but too small to be seen at the target scale. Elimination would remove it, aggregation merges neighbors, and simplification reduces detail rather than size."
+ },
+ {
+  "slot": "E-5-11",
+  "exam": "E",
+  "ksa": "503",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of the GPX format",
+  "prompt": "Which file format is designed to exchange GPS waypoints, routes and tracks?",
+  "options": [
+   "GPX",
+   "DXF",
+   "MrSID",
+   "GeoTIFF"
+  ],
+  "answer": 0,
+  "explanation": "GPX is an XML format for GPS waypoints, routes and tracks. DXF is a CAD exchange format, and MrSID and GeoTIFF are raster image formats."
+ },
+ {
+  "slot": "E-5-12",
+  "exam": "E",
+  "ksa": "504",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Schema mapping in integration",
+  "prompt": "In data integration, what is a schema mapping?",
+  "options": [
+   "A reprojection of every coordinate from one coordinate reference system to another",
+   "A definition of how source fields and data types correspond to target fields and types",
+   "A resampling of cell values from one raster grid onto another grid",
+   "A check that adjoining polygon boundaries share vertices without gaps or overlaps"
+  ],
+  "answer": 1,
+  "explanation": "A schema mapping states which source field feeds which target field and how types, names and structure are converted. Reprojection, resampling and topology checks address other aspects of integration."
+ },
+ {
+  "slot": "E-5-13",
+  "exam": "E",
+  "ksa": "501",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Placing a CAD drawing on a grid",
+  "prompt": "A CAD site plan is in local engineering coordinates with no CRS. Two monuments in the drawing have known state plane coordinates, and the plan's angles and shapes must be preserved. Which is the BEST approach?",
+  "options": [
+   "Assign the state plane CRS to the drawing without changing coordinate values",
+   "Apply a second-order polynomial warp computed from the two monuments",
+   "Rubber-sheet the drawing to the two monuments with a triangulated method",
+   "Apply a four-parameter similarity transformation computed from the two monuments"
+  ],
+  "answer": 3,
+  "explanation": "Two points are enough to solve rotation, uniform scale and translation, which preserves shape. Assigning a CRS label moves nothing, and polynomial or rubber-sheet methods need more control and would distort the geometry."
+ },
+ {
+  "slot": "E-5-14",
+  "exam": "E",
+  "ksa": "502",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Generalizing a stream network",
+  "prompt": "A 1:24,000 stream network is generalized for a 1:250,000 state overview. Which actions are appropriate? Select all that apply.",
+  "options": [
+   "Eliminate the shortest, lowest-order headwater tributaries",
+   "Simplify the retained channels with a tolerance suited to the target scale",
+   "Densify the retained channels with extra vertices so the source meander detail is preserved",
+   "Check that retained streams still connect to their downstream channels and keep their flow direction"
+  ],
+  "answers": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Eliminating minor tributaries reduces density, simplifying with a scale-appropriate tolerance reduces line detail, and checking connectivity and flow direction keeps the network usable for tracing. Adding vertices works against generalization by keeping detail the target scale cannot show."
+ },
+ {
+  "slot": "E-5-15",
+  "exam": "E",
+  "ksa": "503",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Compression and format choice by product type",
+  "prompt": "A county delivers three rasters and wants small files: an 8-bit land-cover raster of class codes, a 32-bit floating-point elevation surface used for slope analysis, and a natural-color orthophoto used only as a web basemap. Which set of choices is BEST?",
+  "options": [
+   "Land cover as JPEG-compressed GeoTIFF at quality 95; elevation Deflate-compressed GeoTIFF; orthophoto JPEG-compressed GeoTIFF",
+   "Land cover Deflate-compressed GeoTIFF; elevation lossy JPEG 2000 at 10:1; orthophoto JPEG-compressed GeoTIFF",
+   "Land cover and elevation Deflate-compressed GeoTIFFs; orthophoto JPEG-compressed GeoTIFF at moderate quality",
+   "All three as Deflate-compressed GeoTIFFs, so that no pixel value in any product is ever altered"
+  ],
+  "answer": 2,
+  "explanation": "Class codes and analysis values must be recovered exactly, so land cover and elevation need lossless compression such as Deflate; JPEG is lossy even at high quality and alters codes, and lossy compression of the surface perturbs slope results. A display-only basemap tolerates moderate JPEG compression, which meets the goal of small files. Using lossless compression everywhere is safe but gives much larger orthophoto files with no benefit for a display-only product."
+ },
+ {
+  "slot": "E-5-16",
+  "exam": "E",
+  "ksa": "504",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Edge matching adjacent counties",
+  "prompt": "Two adjacent counties' road layers will be merged into a regional layer. Roads crossing the shared boundary end 3 to 8 m apart. Which is the BEST step before merging?",
+  "options": [
+   "Edge-match by snapping boundary-crossing ends to agreed connection points",
+   "Dissolve all road features that share a name so that the gaps between them disappear",
+   "Rubber-sheet each full county layer onto the interior roads of the neighboring county",
+   "Buffer all roads by 10 m and use the resulting buffers as the merged layer"
+  ],
+  "answer": 0,
+  "explanation": "Edge matching adjusts features at the common boundary so they connect without disturbing the rest of each layer. Dissolving by name does not close the gaps, and rubber-sheeting entire layers shifts correct interior geometry."
+ },
+ {
+  "slot": "E-5-17",
+  "exam": "E",
+  "ksa": "501",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Layer crossing the antimeridian",
+  "prompt": "A polygon layer of Pacific islands crosses the 180 degree meridian. After reprojection to a projection centered on 0 degrees, some polygons stretch across the entire map. What is the BEST correction?",
+  "options": [
+   "Apply a second-order polynomial transformation to pull the stretched coordinates back into place",
+   "Change the datum of the layer to one that is defined with its origin in the Pacific Ocean",
+   "Cut the polygons along the 180th meridian, or reproject using a central meridian near 180 degrees",
+   "Simplify the polygons with a larger tolerance until the stretching no longer appears on the map"
+  ],
+  "answer": 2,
+  "explanation": "Longitudes of about +179 and -179 sit on opposite edges of a map centered on 0 degrees, so a polygon spanning them is drawn across the whole world. Cutting the geometry at the antimeridian, or choosing a projection centered near 180 degrees (so the islands are contiguous), addresses the cause; a polynomial warp, a datum change or simplification does not."
+ },
+ {
+  "slot": "E-5-18",
+  "exam": "E",
+  "ksa": "502",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Generalizing building footprints",
+  "prompt": "Building footprints mapped at 1:2,000 are generalized for a 1:25,000 topographic map. Which is the BEST approach for individual buildings?",
+  "options": [
+   "Run a generic line simplification with a large tolerance on every building footprint outline",
+   "Smooth each building outline with a spline so that all the shapes look rounded and soft",
+   "Buffer outward and dissolve all the buildings into one polygon per city block, ignoring size",
+   "Use a building-specific method that keeps right angles and removes or merges small buildings"
+  ],
+  "answer": 3,
+  "explanation": "Buildings are expected to remain rectilinear, so squaring and simplifying while preserving right angles, with selection by size, keeps them recognizable. Generic simplification collapses corners and spline smoothing rounds them."
+ },
+ {
+  "slot": "F-5-01",
+  "exam": "F",
+  "ksa": "501",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Ground coordinates of a pixel center",
+  "prompt": "In the diagram, a north-up raster has its upper-left grid corner at the stated coordinates and 20 m square cells. What are the ground coordinates (E, N) of the center of the shaded cell?",
+  "options": [
+   "E 1070, N 4950",
+   "E 1060, N 4960",
+   "E 1090, N 4930",
+   "E 1070, N 5050"
+  ],
+  "answer": 0,
+  "explanation": "Easting = 1000 + 3 x 20 + 10 = 1070. Northing = 5000 - 2 x 20 - 10 = 4950, because rows run southward. E 1060, N 4960 is the cell's upper-left corner, and N 5050 adds the row offset instead of subtracting it.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='20' y='24' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">North-up raster grid</text><rect x='60' y='60' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='100' y='60' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='140' y='60' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='180' y='60' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='220' y='60' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='60' y='100' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='100' y='100' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='140' y='100' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='180' y='100' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='220' y='100' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='60' y='140' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='100' y='140' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='140' y='140' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='180' y='140' width='40' height='40' fill='#f2a65a' stroke='#333'/><rect x='220' y='140' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='60' y='180' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='100' y='180' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='140' y='180' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='180' y='180' width='40' height='40' fill='#eef3f8' stroke='#333'/><rect x='220' y='180' width='40' height='40' fill='#eef3f8' stroke='#333'/><text x='76' y='52' font-family='sans-serif' font-size='13' fill='#222' >c0</text><text x='116' y='52' font-family='sans-serif' font-size='13' fill='#222' >c1</text><text x='156' y='52' font-family='sans-serif' font-size='13' fill='#222' >c2</text><text x='196' y='52' font-family='sans-serif' font-size='13' fill='#222' >c3</text><text x='236' y='52' font-family='sans-serif' font-size='13' fill='#222' >c4</text><text x='32' y='85' font-family='sans-serif' font-size='13' fill='#222' >r0</text><text x='32' y='125' font-family='sans-serif' font-size='13' fill='#222' >r1</text><text x='32' y='165' font-family='sans-serif' font-size='13' fill='#222' >r2</text><text x='32' y='205' font-family='sans-serif' font-size='13' fill='#222' >r3</text><circle cx='60' cy='60' r='4' fill='#c00'/><text x='280' y='70' font-family='sans-serif' font-size='13' fill='#222' >Upper-left grid corner (red dot):</text><text x='280' y='88' font-family='sans-serif' font-size='13' fill='#222' >E 1000 m, N 5000 m</text><text x='280' y='120' font-family='sans-serif' font-size='13' fill='#222' >Cell size: 20 m x 20 m</text><text x='280' y='152' font-family='sans-serif' font-size='13' fill='#222' >Row numbers increase southward</text><text x='280' y='184' font-family='sans-serif' font-size='13' fill='#222' >Shaded cell: column 3, row 2</text><text x='20' y='250' font-family='sans-serif' font-size='13' fill='#222' >Counts of c and r start at 0 at the upper-left cell.</text></svg>"
+ },
+ {
+  "slot": "F-5-02",
+  "exam": "F",
+  "ksa": "502",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Identifying line smoothing",
+  "prompt": "The diagram shows a line before and after a generalization operation. Which operation is illustrated?",
+  "options": [
+   "Simplification, because vertices were removed to give straighter line segments",
+   "Displacement, because the line was moved away from some neighboring feature",
+   "Smoothing, because angular jogs are softened and the general course is kept",
+   "Exaggeration, because the line was widened to stay visible"
+  ],
+  "answer": 2,
+  "explanation": "The line keeps its overall course and position, but its sharp angles are replaced by gentle curves, which is smoothing. Simplification would give fewer, straighter segments, and nothing in the diagram shows displacement or widening.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='20' y='24' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">A line before and after a generalization operation</text><polyline points='20,190 45,120 75,195 105,115 135,195 165,120 200,190' fill='none' stroke='#333' stroke-width='2'/><path d='M290,190 C305,100 330,100 345,155 S385,205 400,150 S430,105 470,190' fill='none' stroke='#333' stroke-width='2'/><line x1='215' y1='160' x2='265' y2='160' stroke='#333' stroke-width='2'/><polygon points='265,154 277,160 265,166' fill='#333'/><text x='20' y='230' font-family='sans-serif' font-size='13' fill='#222' >Before: sharp angular jogs</text><text x='290' y='230' font-family='sans-serif' font-size='13' fill='#222' >After: same general course, curved</text></svg>"
+ },
+ {
+  "slot": "F-5-03",
+  "exam": "F",
+  "ksa": "503",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Raster overview levels",
+  "prompt": "The diagram shows a raster stored with extra reduced-resolution levels. Which statement about this structure is TRUE?",
+  "options": [
+   "The extra levels increase the positional accuracy shown at small scales",
+   "The extra levels speed up drawing at small scales and add roughly one-third more storage",
+   "The extra levels reduce storage because coarse grids hold fewer cells than the base",
+   "The extra levels replace the base raster, so the 10 m level is not needed for analysis"
+  ],
+  "answer": 1,
+  "explanation": "Overview levels let software draw a coarse grid when zoomed out, at the cost of extra cells: 16 + 4 = 20 beyond the base 64, about 31 percent, or roughly one-third. They are in addition to, not instead of, the base data used for analysis.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='20' y='24' font-family='sans-serif' font-size='13' fill='#222' font-weight=\"bold\">Raster stored with reduced-resolution levels</text><rect x='20' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='50' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='20' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='62' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='20' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='74' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='20' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='86' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='20' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='98' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='20' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='110' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='20' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='122' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='20' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='32' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='44' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='56' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='68' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='80' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='92' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='104' y='134' width='12' height='12' fill='#eef3f8' stroke='#333'/><rect x='190' y='50' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='214' y='50' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='238' y='50' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='262' y='50' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='190' y='74' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='214' y='74' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='238' y='74' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='262' y='74' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='190' y='98' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='214' y='98' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='238' y='98' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='262' y='98' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='190' y='122' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='214' y='122' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='238' y='122' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='262' y='122' width='24' height='24' fill='#eef3f8' stroke='#333'/><rect x='350' y='50' width='48' height='48' fill='#eef3f8' stroke='#333'/><rect x='398' y='50' width='48' height='48' fill='#eef3f8' stroke='#333'/><rect x='350' y='98' width='48' height='48' fill='#eef3f8' stroke='#333'/><rect x='398' y='98' width='48' height='48' fill='#eef3f8' stroke='#333'/><text x='20' y='166' font-family='sans-serif' font-size='13' fill='#222' >Base level</text><text x='20' y='184' font-family='sans-serif' font-size='13' fill='#222' >Cell size 10 m</text><text x='20' y='202' font-family='sans-serif' font-size='13' fill='#222' >64 cells</text><text x='190' y='166' font-family='sans-serif' font-size='13' fill='#222' >Level 1</text><text x='190' y='184' font-family='sans-serif' font-size='13' fill='#222' >Cell size 20 m</text><text x='190' y='202' font-family='sans-serif' font-size='13' fill='#222' >16 cells</text><text x='350' y='166' font-family='sans-serif' font-size='13' fill='#222' >Level 2</text><text x='350' y='184' font-family='sans-serif' font-size='13' fill='#222' >Cell size 40 m</text><text x='350' y='202' font-family='sans-serif' font-size='13' fill='#222' >4 cells</text><text x='20' y='250' font-family='sans-serif' font-size='13' fill='#222' >All levels cover the same ground area and are kept in one file.</text></svg>"
+ },
+ {
+  "slot": "F-5-04",
+  "exam": "F",
+  "ksa": "504",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Inverse-variance weighted integration",
+  "prompt": "Two independent sources report the elevation of the same benchmark during data integration. Source A: 100.0 m with standard deviation 2 m. Source B: 106.0 m with standard deviation 4 m. Using an inverse-variance weighted mean, which integrated value is MOST appropriate?",
+  "options": [
+   "103.0 m",
+   "102.0 m",
+   "100.0 m",
+   "101.2 m"
+  ],
+  "answer": 3,
+  "explanation": "Weights are 1/4 = 0.25 for A and 1/16 = 0.0625 for B. (0.25 x 100 + 0.0625 x 106) / 0.3125 = 31.625 / 0.3125 = 101.2 m. The simple mean (103.0) ignores accuracy, and weighting by 1/SD gives 102.0."
+ },
+ {
+  "slot": "F-5-05",
+  "exam": "F",
+  "ksa": "501",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Raster to polygon workflow count",
+  "prompt": "A categorical raster (rows listed top to bottom) is processed.\n\n1 1 2 2\n1 3 2 3\n1 1 2 3\n3 3 2 3\n\nStep 1: Convert the raster to polygons, merging edge-adjacent cells that share a class code.\nStep 2: Keep only polygons with class code 3.\nStep 3: Keep only polygons covering more than one cell.\n\nHow many polygons remain?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "6"
+  ],
+  "answer": 2,
+  "explanation": "Class 3 forms three separate polygons: the single cell at zero-based row 1, column 1, the three-cell column at the right edge, and the two cells at the lower left. Step 3 removes the single cell, leaving 2. Six is the number of class-3 cells."
+ },
+ {
+  "slot": "F-5-06",
+  "exam": "F",
+  "ksa": "502",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Merging small polygons into neighbors",
+  "prompt": "FOR each polygon p IN land_use:\n    IF area(p) < min_area THEN\n        n = neighbor of p with the longest shared border\n        merge p into n\n    END IF\nEND FOR\n\nWhat does this routine accomplish when generalizing a land-use polygon layer?",
+  "options": [
+   "It removes small polygons but keeps a gap-free coverage, as each joins a neighbor",
+   "It deletes every polygon below the threshold, leaving voids in the coverage",
+   "It dissolves all polygons of the same class into one feature regardless of size",
+   "It simplifies shared boundaries so that fewer vertices are stored"
+  ],
+  "answer": 0,
+  "explanation": "Each undersized polygon is merged into the neighbor it shares the most border with, so the area stays fully covered. Deleting small polygons would leave voids, and the routine does not look at class or vertices."
+ },
+ {
+  "slot": "F-5-07",
+  "exam": "F",
+  "ksa": "503",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "GeoTIFF versus ASCII grid",
+  "prompt": "A team can deliver an elevation surface as an ASCII grid text file or as a GeoTIFF. Which statement correctly compares the two formats?",
+  "options": [
+   "An ASCII grid stores its values in binary form and is always smaller than the equivalent GeoTIFF file",
+   "An ASCII grid can hold multiple bands, whereas a GeoTIFF is limited to a single band per file",
+   "GeoTIFF cannot hold floating-point values, which is why elevation grids are normally distributed as ASCII",
+   "A GeoTIFF can store compressed binary values with embedded georeferencing, whereas an ASCII grid is an uncompressed one-band text file"
+  ],
+  "answer": 3,
+  "explanation": "An ASCII grid is plain text with a header and a single band, so it is larger and has no compression, while GeoTIFF stores binary cell values, supports compression and many data types, and embeds georeferencing tags."
+ },
+ {
+  "slot": "F-5-08",
+  "exam": "F",
+  "ksa": "504",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Attribute join versus spatial join",
+  "prompt": "Which statement correctly compares an attribute join with a spatial join?",
+  "options": [
+   "An attribute join needs both layers in the same CRS, whereas a spatial join does not depend on coordinate systems",
+   "An attribute join matches rows on shared key values, whereas a spatial join matches features by a location relationship such as within",
+   "A spatial join always returns exactly one match per feature, whereas an attribute join can return several",
+   "A spatial join requires a shared key field, whereas an attribute join compares geometries"
+  ],
+  "answer": 1,
+  "explanation": "Attribute joins rely on matching key values and need no geometry; spatial joins rely on geometric relationships, so they depend on correct, consistent coordinates and can return several matches per feature. The other statements reverse these properties."
+ },
+ {
+  "slot": "F-5-09",
+  "exam": "F",
+  "ksa": "501",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Rubber sheeting transformation",
+  "prompt": "Which transformation stretches a layer locally between control points, typically using triangulated pieces so that each control point matches its target exactly?",
+  "options": [
+   "Translation",
+   "Affine",
+   "Rubber sheeting",
+   "Similarity"
+  ],
+  "answer": 2,
+  "explanation": "Rubber sheeting is a piecewise, nonlinear adjustment that fits each control point exactly. Translation, similarity and affine transformations apply one global linear formula and cannot match every control point."
+ },
+ {
+  "slot": "F-5-10",
+  "exam": "F",
+  "ksa": "502",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of generalization",
+  "prompt": "What is the main purpose of cartographic generalization?",
+  "options": [
+   "To keep a map or dataset legible and meaningful at a smaller scale by reducing and adapting detail",
+   "To increase the positional accuracy of features by averaging their vertex coordinates over a larger area",
+   "To convert all vector features into a raster grid so that they can be displayed at any scale",
+   "To reproject features into a map projection that has less distortion at the smaller scale"
+  ],
+  "answer": 0,
+  "explanation": "Generalization adapts the level of detail to the target scale and purpose so the map remains readable. It does not improve accuracy, change the data model, or change the projection."
+ },
+ {
+  "slot": "F-5-11",
+  "exam": "F",
+  "ksa": "503",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Format for multidimensional gridded data",
+  "prompt": "Which format is widely used to store multidimensional gridded data, such as climate variables recorded over time and depth?",
+  "options": [
+   "Shapefile",
+   "GeoJSON",
+   "GPX",
+   "NetCDF"
+  ],
+  "explanation": "NetCDF is a self-describing array format designed for multidimensional scientific grids such as those used for climate and ocean data. Shapefile and GeoJSON hold vector features, and GPX holds GPS tracks and waypoints.",
+  "answer": 3
+ },
+ {
+  "slot": "F-5-12",
+  "exam": "F",
+  "ksa": "504",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Why review metadata before integration",
+  "prompt": "Why should metadata be reviewed before integrating datasets from different sources?",
+  "options": [
+   "It guarantees that attribute values and category codes will match across all of the datasets",
+   "It reveals differences in coordinate system, scale, currency and accuracy that affect compatibility",
+   "It removes the need to check the geometry of each dataset for errors and invalid shapes",
+   "It allows files to be merged without any transformation whenever the file formats match"
+  ],
+  "answer": 1,
+  "explanation": "Metadata documents CRS, scale, date and accuracy, which show what must be reconciled before combining data. It does not guarantee matching values, replace geometry checks, or make a matching file format equivalent to matching content."
+ },
+ {
+  "slot": "F-5-13",
+  "exam": "F",
+  "ksa": "501",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Exporting elevation data to 8-bit JPEG",
+  "prompt": "A floating-point elevation GeoTIFF is exported to an 8-bit JPEG so a web viewer will display it quickly. A colleague later wants to use the JPEG for slope analysis. What is the MOST accurate assessment?",
+  "options": [
+   "The export preserves every elevation exactly, because JPEG stores floating-point values without rounding",
+   "Elevations are squeezed into 256 gray levels with lossy compression, so analysis needs the GeoTIFF",
+   "Only the georeferencing is lost, so restoring the coordinate system will recover the elevation accuracy",
+   "The JPEG suits slope analysis, because lossy compression changes only the color table of the picture"
+  ],
+  "explanation": "An 8-bit JPEG holds only 256 stretched gray levels and applies lossy compression, so real elevations and small slopes are degraded; the display copy should not replace the source GeoTIFF for analysis. Floating-point values cannot be stored exactly in 8 bits.",
+  "answer": 1
+ },
+ {
+  "slot": "F-5-14",
+  "exam": "F",
+  "ksa": "502",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Coarsening an elevation raster",
+  "prompt": "A 1 m elevation raster is generalized to a coarser grid for a regional overview. Which methods are appropriate for this continuous surface? Select all that apply.",
+  "options": [
+   "Aggregate each block of cells using the mean value",
+   "Apply a low-pass (focal mean) filter before resampling to the coarser grid",
+   "Aggregate each block of cells using the majority (mode) value",
+   "Aggregate each block of cells using the sum of the cell values"
+  ],
+  "answers": [
+   0,
+   1
+  ],
+  "explanation": "Mean aggregation and low-pass filtering keep elevation values in a meaningful range. Majority is meant for categorical data, and a sum would inflate heights because elevation is not an additive quantity."
+ },
+ {
+  "slot": "F-5-15",
+  "exam": "F",
+  "ksa": "503",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Delivering a LiDAR point cloud",
+  "prompt": "A county will deliver 3 billion LiDAR returns, with intensity, return number, classification code and GPS time, to consultants who will run terrain analysis. Which delivery format is BEST?",
+  "options": [
+   "An ASCII text file with one XYZ point per line",
+   "A multipoint shapefile",
+   "LAS or compressed LAZ point cloud files",
+   "A 1 m GeoTIFF elevation raster"
+  ],
+  "answer": 2,
+  "explanation": "LAS/LAZ is the standard point-cloud format and stores per-return attributes in compact binary form. Text files are huge and lose structure, shapefiles are limited to 2 GB and 10-character field names, and a DEM discards the individual returns and classes."
+ },
+ {
+  "slot": "F-5-16",
+  "exam": "F",
+  "ksa": "504",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Joining points to parcels",
+  "prompt": "Field-collected hydrant points must receive parcel IDs. Some points fall a few meters outside any parcel, in the road right-of-way, because of GPS error. Which is the BEST approach?",
+  "options": [
+   "Use a strict within join and simply discard every hydrant that does not match a parcel",
+   "Join each hydrant to a parcel using the street name attribute alone, with no spatial check",
+   "Buffer each point by 500 m and then take the first parcel found within that distance",
+   "Use a nearest-feature join with a justified distance tolerance and review ties"
+  ],
+  "answer": 3,
+  "explanation": "A distance-limited nearest join accommodates known positional error, and reviewing exceptions guards against wrong matches. A strict within join drops valid points, and a 500 m search would assign IDs unreliably."
+ },
+ {
+  "slot": "F-5-17",
+  "exam": "F",
+  "ksa": "501",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Relief displacement in georeferencing",
+  "prompt": "A satellite scene is georeferenced with an affine transformation using control points on flat valley land. Displacements of up to 15 m remain on steep ridges even though the control-point RMSE is small. Which is the BEST correction?",
+  "options": [
+   "Fit a fifth-order polynomial using the same valley control points",
+   "Orthorectify the image using a DEM and the sensor geometry",
+   "Resample with cubic convolution to sharpen the ridge pixels",
+   "Switch the output to a CRS with less distortion"
+  ],
+  "answer": 1,
+  "explanation": "Terrain-induced displacement varies with elevation and cannot be removed by a 2D transformation fitted to flat control; orthorectification with a DEM corrects it. Higher-order polynomials would only warp the image, and resampling or a CRS change does not address it."
+ },
+ {
+  "slot": "F-5-18",
+  "exam": "F",
+  "ksa": "502",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Generalizing contours from a DEM",
+  "prompt": "Contours derived directly from a 1 m DEM look cluttered and noisy on a 1:100,000 map. Which is the BEST approach?",
+  "options": [
+   "Smooth the DEM, derive contours at a larger interval, then apply light line smoothing",
+   "Simplify each contour independently with a large tolerance, leaving the contour interval unchanged",
+   "Delete every second contour line on the map regardless of its elevation value",
+   "Convert the contours to polygons and then dissolve them into broad elevation classes"
+  ],
+  "answer": 0,
+  "explanation": "Generalizing the surface first and then contouring at an interval suited to the scale yields coherent, non-crossing lines. Simplifying lines alone leaves noise, and arbitrary deletion or dissolving breaks the elevation logic."
+ }
+]

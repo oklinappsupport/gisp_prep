@@ -1,0 +1,28 @@
+{
+  "name": "gisprep-lab",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "description": "Open-source study studio for the GISCI GISP exam (2019 blueprint): original questions, mock exams, flashcards and profile sync.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oklinappsupport/gisp_prep.git"
+  },
+  "keywords": [
+    "gisp",
+    "gis",
+    "gisci",
+    "exam-prep",
+    "geospatial",
+    "study"
+  ]
+}

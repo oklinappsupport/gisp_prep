@@ -1,0 +1,889 @@
+[
+ {
+  "slot": "E-2-01",
+  "exam": "E",
+  "ksa": "201",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Vector to raster by center rule",
+  "prompt": "The diagram shows a right-triangle polygon (legs 45 m) over a grid of 10 m cells, with each cell center marked by a dot. The polygon is converted to a raster using the center-point rule: a cell takes the polygon class only if its center lies inside the polygon. How many cells receive the class?",
+  "options": [
+   "6 cells",
+   "15 cells",
+   "10 cells",
+   "25 cells"
+  ],
+  "answer": 2,
+  "explanation": "Cell (i,j) has center (10i+5, 10j+5), which is inside when 10(i+j)+10 < 45, so i+j <= 3: 1+2+3+4 = 10 cells. Six is the count of cells entirely inside the polygon, and 15 is the any-touch count.",
+  "figure": "<svg viewBox=\"0 0 520 320\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><polygon points=\"60,270 285,270 60,45\" fill=\"#cfe3f5\" stroke=\"#1f4e79\" stroke-width=\"2\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"270\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"60\" y1=\"20\" x2=\"310\" y2=\"20\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"270\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"60\" y1=\"70\" x2=\"310\" y2=\"70\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"270\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"60\" y1=\"120\" x2=\"310\" y2=\"120\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"270\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"60\" y1=\"170\" x2=\"310\" y2=\"170\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"270\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"60\" y1=\"220\" x2=\"310\" y2=\"220\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"310\" y1=\"20\" x2=\"310\" y2=\"270\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"60\" y1=\"270\" x2=\"310\" y2=\"270\" stroke=\"#333\" stroke-width=\"1\"/><circle cx=\"85\" cy=\"245\" r=\"3\" fill=\"#222\"/><circle cx=\"85\" cy=\"195\" r=\"3\" fill=\"#222\"/><circle cx=\"85\" cy=\"145\" r=\"3\" fill=\"#222\"/><circle cx=\"85\" cy=\"95\" r=\"3\" fill=\"#222\"/><circle cx=\"85\" cy=\"45\" r=\"3\" fill=\"#222\"/><circle cx=\"135\" cy=\"245\" r=\"3\" fill=\"#222\"/><circle cx=\"135\" cy=\"195\" r=\"3\" fill=\"#222\"/><circle cx=\"135\" cy=\"145\" r=\"3\" fill=\"#222\"/><circle cx=\"135\" cy=\"95\" r=\"3\" fill=\"#222\"/><circle cx=\"135\" cy=\"45\" r=\"3\" fill=\"#222\"/><circle cx=\"185\" cy=\"245\" r=\"3\" fill=\"#222\"/><circle cx=\"185\" cy=\"195\" r=\"3\" fill=\"#222\"/><circle cx=\"185\" cy=\"145\" r=\"3\" fill=\"#222\"/><circle cx=\"185\" cy=\"95\" r=\"3\" fill=\"#222\"/><circle cx=\"185\" cy=\"45\" r=\"3\" fill=\"#222\"/><circle cx=\"235\" cy=\"245\" r=\"3\" fill=\"#222\"/><circle cx=\"235\" cy=\"195\" r=\"3\" fill=\"#222\"/><circle cx=\"235\" cy=\"145\" r=\"3\" fill=\"#222\"/><circle cx=\"235\" cy=\"95\" r=\"3\" fill=\"#222\"/><circle cx=\"235\" cy=\"45\" r=\"3\" fill=\"#222\"/><circle cx=\"285\" cy=\"245\" r=\"3\" fill=\"#222\"/><circle cx=\"285\" cy=\"195\" r=\"3\" fill=\"#222\"/><circle cx=\"285\" cy=\"145\" r=\"3\" fill=\"#222\"/><circle cx=\"285\" cy=\"95\" r=\"3\" fill=\"#222\"/><circle cx=\"285\" cy=\"45\" r=\"3\" fill=\"#222\"/><text x=\"150\" y=\"290\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >45 m along the base</text><text x=\"8\" y=\"160\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" transform=\"rotate(-90 14 160)\">45 m</text><text x=\"330\" y=\"60\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Polygon A: one class</text><text x=\"330\" y=\"90\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Grid: 5 x 5 cells,</text><text x=\"330\" y=\"108\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >each cell 10 m x 10 m</text><text x=\"330\" y=\"138\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Dot = cell center</text><text x=\"330\" y=\"170\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Right triangle, legs 45 m,</text><text x=\"330\" y=\"188\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >corner at lower left</text></svg>"
+ },
+ {
+  "slot": "E-2-02",
+  "exam": "E",
+  "ksa": "202",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Polygon overlap versus other relations",
+  "prompt": "Using the diagram, which statement about the polygons is TRUE?",
+  "options": [
+   "Polygons A and B overlap",
+   "Polygon C overlaps polygon A",
+   "Polygon D overlaps polygon A",
+   "Polygon B contains polygon C"
+  ],
+  "answer": 0,
+  "explanation": "A and B share interior area but neither contains the other, which is overlap. C is within A (not an overlap), D only touches A along an edge, and C lies outside B, so B cannot contain it.",
+  "figure": "<svg viewBox=\"0 0 620 300\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><rect x=\"60\" y=\"60\" width=\"160\" height=\"140\" fill=\"#dbeafe\" stroke=\"#1f4e79\" stroke-width=\"2\"/><rect x=\"160\" y=\"110\" width=\"160\" height=\"140\" fill=\"#fde7c7\" fill-opacity=\"0.7\" stroke=\"#8a5a00\" stroke-width=\"2\"/><rect x=\"80\" y=\"80\" width=\"40\" height=\"40\" fill=\"#f5d0d0\" stroke=\"#7a1f1f\" stroke-width=\"2\"/><rect x=\"60\" y=\"20\" width=\"160\" height=\"40\" fill=\"#e2f0d9\" stroke=\"#2d5f1e\" stroke-width=\"2\"/><text x=\"100\" y=\"185\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >A</text><text x=\"255\" y=\"235\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >B</text><text x=\"95\" y=\"105\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >C</text><text x=\"135\" y=\"45\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >D</text><text x=\"350\" y=\"70\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >A, B, C, D are polygons.</text><text x=\"350\" y=\"95\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >C lies inside A and is not in B.</text><text x=\"350\" y=\"120\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >D shares its entire lower edge</text><text x=\"350\" y=\"138\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >with the upper edge of A.</text><text x=\"350\" y=\"165\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >A and B partly share area.</text></svg>",
+  "reference": "https://www.ogc.org/standards/sfa/"
+ },
+ {
+  "slot": "E-2-03",
+  "exam": "E",
+  "ksa": "203",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Combined defect rate across checks",
+  "prompt": "A parcel layer of 2,000 features is tested. Automated checks find 60 features with geometry errors and 40 features with attribute-domain errors; 10 of these features have both kinds of error. What percentage of features passed both checks?",
+  "options": [
+   "95.0 percent",
+   "96.0 percent",
+   "94.5 percent",
+   "95.5 percent"
+  ],
+  "answer": 3,
+  "explanation": "Features with any error = 60 + 40 - 10 = 90, so 2,000 - 90 = 1,910 passed, and 1,910 / 2,000 = 95.5 percent. Adding 60 + 40 without removing the overlap gives 95.0 percent."
+ },
+ {
+  "slot": "E-2-04",
+  "exam": "E",
+  "ksa": "204",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Hyperspectral bands and storage size",
+  "prompt": "A hyperspectral sensor records contiguous, non-overlapping 10 nm bands that together span 400 to 1000 nm. A scene is 500 columns by 400 rows, and each band stores 16-bit (2-byte) values. About how much uncompressed storage does the scene need?",
+  "options": [
+   "24 MB",
+   "12 MB",
+   "48 MB",
+   "0.4 MB"
+  ],
+  "explanation": "Bands = (1000 - 400) / 10 = 60. Cells per band = 500 x 400 = 200,000. Bytes = 60 x 200,000 x 2 = 24,000,000, about 24 MB. 12 MB assumes 1 byte per value, and 0.4 MB is a single 16-bit band.",
+  "answer": 0
+ },
+ {
+  "slot": "E-2-05",
+  "exam": "E",
+  "ksa": "205",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Cross-validation versus holdout validation",
+  "prompt": "An analyst compares leave-one-out cross-validation with an independent holdout set for a rainfall surface interpolated from 60 gauges. Which statements are TRUE? Select all that apply.",
+  "options": [
+   "Cross-validation errors measure true error far from any gauge, whatever the gauge spacing may be.",
+   "Leave-one-out cross-validation re-predicts each gauge from the remaining gauges, so it needs no extra field measurements.",
+   "A holdout set measured separately from the gauges used to build the surface gives a less biased error estimate for the final product.",
+   "The gauges used to build the surface can also serve as the holdout set without affecting independence."
+  ],
+  "answers": [
+   1,
+   2
+  ],
+  "explanation": "Leave-one-out cross-validation reuses the sample, and a separate holdout set is the less optimistic test of the finished surface. Cross-validation says little about locations far from gauges, and reusing build points as holdout points removes independence."
+ },
+ {
+  "slot": "E-2-06",
+  "exam": "E",
+  "ksa": "206",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Data dictionary versus lineage",
+  "prompt": "Which statement correctly contrasts a data dictionary with dataset lineage?",
+  "options": [
+   "A data dictionary records the sources and processing steps behind a dataset, whereas lineage defines its fields, data types, units and coded values.",
+   "A data dictionary defines fields, data types and coded values, whereas lineage records the sources and processing steps that produced the data.",
+   "A data dictionary lists the layer extent and coordinate system, whereas lineage lists the users who hold access permissions to the data.",
+   "A data dictionary is needed only for raster datasets, whereas lineage statements are needed only for vector datasets in a database."
+  ],
+  "answer": 1,
+  "explanation": "A data dictionary documents the meaning and format of attributes; lineage documents provenance and processing history. The swapped version reverses the two roles."
+ },
+ {
+  "slot": "E-2-07",
+  "exam": "E",
+  "ksa": "207",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Linear versus cyclical time",
+  "prompt": "A climatologist compares every January mean temperature across 40 years. Which statement correctly contrasts the temporal models involved?",
+  "options": [
+   "Cyclical time orders observations from past to future only once, whereas linear time repeats the same phase of the cycle each year so seasons align.",
+   "Linear time needs one timestamp per feature, whereas cyclical time needs a start and end interval stored for every feature.",
+   "Linear time applies only to raster datasets, whereas cyclical time applies only to vector datasets with timestamps.",
+   "Linear time orders observations from past to future, whereas cyclical time treats months as recurring so each phase can be compared across years."
+  ],
+  "answer": 3,
+  "explanation": "Comparing each January with other Januaries relies on cyclical (recurring) structure, while linear time gives the ordered progression of years. The reversed statement mixes up the two models."
+ },
+ {
+  "slot": "E-2-08",
+  "exam": "E",
+  "ksa": "208",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "CSW compared with WFS",
+  "prompt": "An agency wants staff to discover which published datasets cover a topic and then retrieve the actual features. Which statement correctly compares the OGC services involved?",
+  "options": [
+   "CSW delivers features and their attributes, whereas WFS searches catalog metadata records for datasets",
+   "CSW searches catalog metadata records for datasets, whereas WFS delivers features and their attributes",
+   "CSW renders styled map images on request, whereas WFS stores the metadata records for each dataset",
+   "CSW updates the geometry of stored features, whereas WFS publishes the catalog of dataset metadata"
+  ],
+  "explanation": "The Catalogue Service for the Web (CSW) is used to search and retrieve metadata records, while the Web Feature Service (WFS) returns the feature geometry and attributes themselves. The reversed statement swaps the two roles, and rendering images is the job of WMS, not either of these.",
+  "answer": 1
+ },
+ {
+  "slot": "E-2-09",
+  "exam": "E",
+  "ksa": "201",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Planar distance formula",
+  "prompt": "In a projected planar coordinate system, how is the straight-line distance between two points computed from their coordinates?",
+  "options": [
+   "Sum of the absolute easting and northing differences, as along a street grid",
+   "The larger of the easting and northing differences between the two points",
+   "Square root of the sum of the squared easting and northing differences",
+   "Arc length from the haversine formula on the two coordinate pairs"
+  ],
+  "answer": 2,
+  "explanation": "Planar (Euclidean) distance follows the Pythagorean relation. The absolute-sum rule is Manhattan distance, and haversine is intended for angular coordinates on a sphere."
+ },
+ {
+  "slot": "E-2-10",
+  "exam": "E",
+  "ksa": "202",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Topological relationships are preserved",
+  "prompt": "A scanned map is rubber-sheeted, stretching it unevenly. Which kind of spatial relationship is preserved because it does not depend on exact distances or angles?",
+  "options": [
+   "Metric relationships such as the distance between two features",
+   "Directional relationships such as the bearing between two features",
+   "Area relationships such as the relative size of two polygons",
+   "Topological relationships such as adjacency and containment"
+  ],
+  "answer": 3,
+  "explanation": "Topological properties are unchanged by continuous stretching of the plane. Distances, bearings and areas all change when a map is rubber-sheeted."
+ },
+ {
+  "slot": "E-2-11",
+  "exam": "E",
+  "ksa": "203",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Temporal quality problems",
+  "prompt": "Which findings describe temporal quality problems in a geospatial dataset? Select all that apply.",
+  "options": [
+   "Coordinates are stored with too few decimal places for the claimed accuracy.",
+   "Features were valid in 2012 but are presented as current conditions.",
+   "Polygon rings are left unclosed in some records.",
+   "Observation timestamps carry errors of several hours."
+  ],
+  "answers": [
+   1,
+   3
+  ],
+  "explanation": "Temporal quality covers temporal validity and the accuracy of recorded times. Coordinate precision is a positional issue and unclosed rings are a logical consistency issue."
+ },
+ {
+  "slot": "E-2-12",
+  "exam": "E",
+  "ksa": "204",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Cell size, resolution and file size",
+  "prompt": "An analyst rebuilds a land-cover raster with 10 m cells instead of 30 m cells over the same area. What is the general effect?",
+  "options": [
+   "Coarser spatial resolution and a larger file, because each cell holds more area",
+   "Finer spatial resolution and a larger file, because more cells cover the same area",
+   "Finer spatial resolution with an unchanged file size, because the extent is unchanged",
+   "Coarser spatial resolution and a smaller file, because fewer cells are stored"
+  ],
+  "answer": 1,
+  "explanation": "Ten meter cells give finer resolution, and nine times as many cells are needed to cover the same extent, so the file grows. Extent alone does not fix file size."
+ },
+ {
+  "slot": "E-2-13",
+  "exam": "E",
+  "ksa": "205",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Reference data for accuracy tests",
+  "prompt": "For a positional accuracy assessment, what property must the reference (checkpoint) data have to be a valid basis for judging a dataset?",
+  "options": [
+   "They come from the same source as the tested dataset so that the errors are directly comparable",
+   "They have the same accuracy as the tested dataset so that their errors cancel each other out",
+   "They come from an independent source of substantially higher accuracy than the dataset tested",
+   "They are taken only where the tested dataset is already known to be correct"
+  ],
+  "answer": 2,
+  "explanation": "Checkpoints should be independent and clearly more accurate than the data under test, or the measured differences mostly reflect checkpoint error. Using the same source or only good areas biases the result."
+ },
+ {
+  "slot": "E-2-14",
+  "exam": "E",
+  "ksa": "206",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Use constraints metadata element",
+  "prompt": "Which metadata element tells a user the legal terms, license or restrictions that apply to using a dataset?",
+  "options": [
+   "Use constraints (license and restrictions)",
+   "Lineage (sources and processing history)",
+   "Spatial reference (coordinate system and datum)",
+   "Attribute definitions (the data dictionary)"
+  ],
+  "answer": 0,
+  "explanation": "Use and access constraints state the license and restrictions. Lineage, spatial reference and attribute definitions describe provenance, location framework and field meaning."
+ },
+ {
+  "slot": "E-2-15",
+  "exam": "E",
+  "ksa": "207",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Unix timestamp meaning",
+  "prompt": "A sensor log stores event times as Unix timestamps. What does such a value represent?",
+  "options": [
+   "Elapsed seconds since 1970-01-01 00:00:00 UTC",
+   "Elapsed seconds since local midnight on the day of the event",
+   "Elapsed days since 1900-01-01 in the local time zone",
+   "Elapsed seconds since the sensor was last powered on"
+  ],
+  "answer": 0,
+  "explanation": "A Unix timestamp counts seconds from the epoch 1970-01-01 00:00:00 UTC, so it is independent of local time zones."
+ },
+ {
+  "slot": "E-2-16",
+  "exam": "E",
+  "ksa": "208",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Choosing an OGC service for grids",
+  "prompt": "A water agency wants partners to request subsets of its elevation grid, receiving the actual cell values rather than a picture, for areas the partners choose, through an open standard interface. Which OGC service is the BEST fit?",
+  "options": [
+   "Web Map Service (WMS)",
+   "Web Map Tile Service (WMTS)",
+   "Web Coverage Service (WCS)",
+   "Catalogue Service for the Web (CSW)"
+  ],
+  "answer": 2,
+  "explanation": "WCS returns coverage data such as gridded elevations, with subsetting. WMS and WMTS return rendered images, and CSW searches metadata catalogs.",
+  "reference": "https://www.ogc.org/standards/wcs/"
+ },
+ {
+  "slot": "E-2-17",
+  "exam": "E",
+  "ksa": "201",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Surface model with breaklines",
+  "prompt": "A stormwater team models a road corridor in which curbs, ditch edges and a retaining wall create abrupt breaks in slope only 0.3 to 1 m wide. Surveyors supply dense points and line features along those edges. Which surface representation is the BEST choice?",
+  "options": [
+   "A 10 m raster DEM interpolated from the surveyed points, to keep processing simple and uniform",
+   "A TIN with the surveyed edges as breaklines, so triangle edges follow the slope breaks",
+   "Contour lines at 1 m intervals derived from a regional 30 m DEM for the whole area",
+   "A raster of slope classes aggregated to 30 m cells to remove local noise from the corridor"
+  ],
+  "answer": 1,
+  "explanation": "A TIN can force triangle edges along breaklines, preserving sharp features that are narrower than raster cells. Coarse rasters or aggregated products smooth away the very features that control drainage."
+ },
+ {
+  "slot": "E-2-18",
+  "exam": "E",
+  "ksa": "202",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Selecting the right spatial predicate",
+  "prompt": "A county wants every parcel that a proposed pipeline route touches in any way, including parcels where the route only runs along a shared parcel edge or ends exactly on a boundary. Which spatial predicate between the route line and the parcel polygons is BEST?",
+  "options": [
+   "Crosses (interior crossing only)",
+   "Within (route inside a parcel)",
+   "Overlaps (same-dimension overlap)",
+   "Intersects (any shared point)"
+  ],
+  "answer": 3,
+  "explanation": "Intersects is true when the geometries share any point, including boundary-only contact. Crosses and within need interior interaction, and overlaps applies only to geometries of the same dimension."
+ },
+ {
+  "slot": "E-2-19",
+  "exam": "E",
+  "ksa": "203",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Biased omissions after geocoding",
+  "prompt": "Address points were created by geocoding a customer list, and the 15 percent of records that failed to match were silently dropped; unmatched addresses are mostly rural. An analyst will compute service demand per square mile by district. What is the MOST significant quality concern?",
+  "options": [
+   "Positional accuracy of the matched points will fall because of the dropped records in the list",
+   "Logical consistency fails because failed matches break the topology rules defined for the layer",
+   "Non-random omission will bias rural demand low, so the dropped records need assessing",
+   "Temporal validity is lost because failed geocodes carry no collection timestamp at all"
+  ],
+  "answer": 2,
+  "explanation": "Dropping unmatched records that cluster in rural areas is a completeness problem with spatial bias, which understates demand there. Dropped records do not change the positions of the matched points."
+ },
+ {
+  "slot": "E-2-20",
+  "exam": "E",
+  "ksa": "204",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Balancing spatial and temporal resolution",
+  "prompt": "A project must track weekly crop-stage changes in 40 ha fields through a cloudy growing season. Which imagery option BEST balances spatial and temporal resolution?",
+  "options": [
+   "10 m multispectral satellite imagery with a 5-day revisit",
+   "0.3 m aerial imagery flown once each year in late summer",
+   "1 km daily satellite imagery from a coarse-resolution sensor",
+   "30 m satellite imagery with a 16-day revisit period each"
+  ],
+  "answer": 0,
+  "explanation": "A 10 m pixel resolves 40 ha fields and a 5-day revisit allows weekly cloud-free coverage. Annual aerial imagery is too infrequent, 1 km pixels are larger than the fields, and 16 days is too sparse under cloud."
+ },
+ {
+  "slot": "E-2-21",
+  "exam": "E",
+  "ksa": "205",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Reliability of land-cover change",
+  "prompt": "Two land-cover maps of one region, 2015 and 2023, each have about 90 percent overall accuracy, so roughly 10 percent of each map's area may be misclassified. A cell-by-cell comparison reports that 6 percent of the area changed class. What is the BEST way to interpret this result?",
+  "options": [
+   "Reliable as reported, because maps that are each 90 percent accurate support any comparison between their dates",
+   "Corrected by subtracting each map's 10 percent error rate, which leaves no real change in the region",
+   "Reportable as 6 percent change with a 90 percent confidence interval taken directly from the map accuracies",
+   "Unreliable until validated, because misclassification in either map can produce apparent change of that size"
+  ],
+  "answer": 3,
+  "explanation": "Errors in both maps combine in a cell-by-cell comparison, so misclassification alone can create apparent change comparable to or larger than 6 percent. Change accuracy must be assessed with its own reference sample. Overall accuracy is not a confidence interval and cannot be subtracted."
+ },
+ {
+  "slot": "E-2-22",
+  "exam": "E",
+  "ksa": "206",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Controlled vocabulary for discoverability",
+  "prompt": "An agency harvests metadata from 12 departments into one catalog. Searches for road data miss many records because departments label them roads, streets, transportation or highways. Which action BEST improves discoverability?",
+  "options": [
+   "Convert each record's abstract to uppercase so text matching is consistent across all records",
+   "Require keywords from a shared controlled vocabulary and a common metadata template across all departments",
+   "Delete the keyword field and rely on full-text searches of the underlying attribute tables of each dataset",
+   "Add each department's most frequent synonyms to every record's lineage statement as free text"
+  ],
+  "answer": 1,
+  "explanation": "A controlled vocabulary with a consistent template makes records findable regardless of local terms. Changing case or stuffing synonyms into lineage does not standardize the discovery elements."
+ },
+ {
+  "slot": "E-2-23",
+  "exam": "E",
+  "ksa": "207",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Interpolating positions in time",
+  "prompt": "A fleet tracker logs one position per minute. An incident occurred at 10:14:30, between fixes logged at 10:14:00 and 10:15:00. Which approach is MOST appropriate to estimate the vehicle location at the incident time?",
+  "options": [
+   "Use the 10:14:00 fix, since a position cannot be known between two consecutive logged fixes",
+   "Interpolate between the two bracketing fixes in proportion to elapsed time",
+   "Use the average of all fixes logged that day, to reduce the effect of noise",
+   "Use the 10:15:00 fix, since the incident would have been logged by that time"
+  ],
+  "answer": 1,
+  "explanation": "Interpolating between the bracketing fixes, here halfway, estimates the position at the event time while the uncertainty is documented. Using one endpoint or the daily mean ignores the elapsed-time information."
+ },
+ {
+  "slot": "E-2-24",
+  "exam": "E",
+  "ksa": "208",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Content standard versus format standard",
+  "prompt": "Twelve counties send address data to a state agency as a mix of shapefiles and GeoPackages, but field names, code lists and address-component definitions differ, so the layers cannot be merged. Which action BEST addresses the root cause?",
+  "options": [
+   "Require every county to deliver one file format, since a common format standardizes the content",
+   "Publish each county layer through a WFS so that the county schemas become identical automatically",
+   "Require ISO 19115 metadata records for every county layer, which will then align the field names",
+   "Adopt a shared data content standard defining attributes and domains, and require counties to conform"
+  ],
+  "answer": 3,
+  "explanation": "The mismatch is in content and schema, so a common data content standard is needed. File format, service interfaces and metadata records do not force counties to use the same fields and code lists."
+ },
+ {
+  "slot": "F-2-01",
+  "exam": "F",
+  "ksa": "201",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Boundary of an open polyline",
+  "prompt": "In the diagram, B is a single open polyline with the endpoints and vertices labeled. Under the OGC simple feature geometry model, what is the boundary of line B?",
+  "options": [
+   "The two endpoints E1 and E2",
+   "All five labeled points, E1, V1, V2, V3 and E2",
+   "The empty set, since a line has no boundary",
+   "The whole line from E1 to E2, including every segment"
+  ],
+  "answer": 0,
+  "explanation": "The boundary of an open linestring is its two endpoints. The boundary is empty only for a closed line, such as a ring, and intermediate vertices are part of the interior.",
+  "figure": "<svg viewBox=\"0 0 620 300\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><polyline points=\"40,230 100,140 170,200 240,120 300,180\" fill=\"none\" stroke=\"#1f4e79\" stroke-width=\"2.5\"/><polygon points=\"360,60 480,80 470,180 380,200\" fill=\"#e2f0d9\" stroke=\"#2d5f1e\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"230\" r=\"5\" fill=\"#222\" stroke=\"#222\"/><circle cx=\"300\" cy=\"180\" r=\"5\" fill=\"#222\" stroke=\"#222\"/><circle cx=\"100\" cy=\"140\" r=\"5\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"200\" r=\"5\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"120\" r=\"5\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"22\" y=\"255\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >E1</text><text x=\"305\" y=\"205\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >E2</text><text x=\"88\" y=\"125\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >V1</text><text x=\"172\" y=\"224\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >V2</text><text x=\"228\" y=\"105\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >V3</text><text x=\"105\" y=\"280\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Line B (open, not closed)</text><text x=\"405\" y=\"135\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Polygon C</text><text x=\"340\" y=\"240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Filled dot = endpoint of B</text><text x=\"340\" y=\"260\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Open dot = intermediate vertex of B</text></svg>",
+  "reference": "https://www.ogc.org/standards/sfa/"
+ },
+ {
+  "slot": "F-2-02",
+  "exam": "F",
+  "ksa": "202",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Proximity assignment to Thiessen polygon",
+  "prompt": "Rainfall at location X is to be taken from the station whose Thiessen (proximal) polygon contains X, using the straight-line distances shown in the diagram. Which station applies?",
+  "options": [
+   "Station B",
+   "Station C",
+   "Station A",
+   "Stations A and B equally"
+  ],
+  "answer": 2,
+  "explanation": "A Thiessen polygon contains every location closer to its station than to any other, and X is closest to A (95 m versus 110 m and 114 m). X is not on a bisector, so no tie exists.",
+  "figure": "<svg viewBox=\"0 0 620 300\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><line x1=\"190\" y1=\"140\" x2=\"100\" y2=\"110\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"140\" x2=\"300\" y2=\"110\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"140\" x2=\"200\" y2=\"250\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><rect x=\"91\" y=\"101\" width=\"18\" height=\"18\" fill=\"#dbeafe\" stroke=\"#1f4e79\" stroke-width=\"2\"/><text x=\"96\" y=\"96\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"291\" y=\"101\" width=\"18\" height=\"18\" fill=\"#dbeafe\" stroke=\"#1f4e79\" stroke-width=\"2\"/><text x=\"296\" y=\"96\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"191\" y=\"241\" width=\"18\" height=\"18\" fill=\"#dbeafe\" stroke=\"#1f4e79\" stroke-width=\"2\"/><text x=\"196\" y=\"236\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" font-weight=\"bold\">C</text><circle cx=\"190\" cy=\"140\" r=\"6\" fill=\"#f5b0b0\" stroke=\"#7a1f1f\" stroke-width=\"2\"/><text x=\"200\" y=\"144\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >X</text><text x=\"135\" y=\"112\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >XA = 95 m</text><text x=\"212\" y=\"104\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >XB = 114 m</text><text x=\"206\" y=\"198\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >XC = 110 m</text><text x=\"330\" y=\"40\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >A, B, C: rain gauge stations</text><text x=\"330\" y=\"58\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >X: location to be assigned</text><text x=\"330\" y=\"250\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Labels give true straight-line</text><text x=\"330\" y=\"268\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >distances from X to each station</text></svg>"
+ },
+ {
+  "slot": "F-2-03",
+  "exam": "F",
+  "ksa": "203",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Horizontal accuracy at 95 percent confidence",
+  "prompt": "A horizontal accuracy test gives RMSEx = 3.0 m and RMSEy = 3.0 m. Using RMSEr = sqrt(RMSEx^2 + RMSEy^2) and the NSSDA relation Accuracy_r = 1.7308 x RMSEr (for RMSEx close to RMSEy), what is the horizontal accuracy at the 95 percent confidence level?",
+  "options": [
+   "About 4.2 m",
+   "About 5.9 m",
+   "About 8.3 m",
+   "About 7.3 m"
+  ],
+  "answer": 3,
+  "explanation": "RMSEr = sqrt(9 + 9) = 4.243 m, and 1.7308 x 4.243 = 7.34 m. The value 4.2 m is only RMSEr, 5.9 m wrongly uses 1.96 x 3, and 8.3 m wrongly uses 1.96 x 4.243."
+ },
+ {
+  "slot": "F-2-04",
+  "exam": "F",
+  "ksa": "204",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Pixel size and pixels per hectare",
+  "prompt": "A pushbroom sensor images a swath 60 km wide using 12,000 pixels across the track. Assuming square pixels of uniform size, about how many pixels cover one hectare (10,000 m2)?",
+  "options": [
+   "100 pixels",
+   "400 pixels",
+   "1,600 pixels",
+   "2,500 pixels"
+  ],
+  "answer": 1,
+  "explanation": "Pixel size = 60,000 m / 12,000 = 5 m, so one pixel covers 25 m2 and 10,000 / 25 = 400 pixels. A count of 100 would need 10 m pixels and 2,500 would need 2 m pixels."
+ },
+ {
+  "slot": "F-2-05",
+  "exam": "F",
+  "ksa": "205",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Monte Carlo versus analytical propagation",
+  "prompt": "Which statements correctly compare Monte Carlo simulation with first-order analytical error propagation for a derived spatial product? Select all that apply.",
+  "options": [
+   "Monte Carlo repeats the analysis many times with randomly perturbed inputs and summarizes the spread of the outputs.",
+   "First-order propagation needs thousands of model runs, whereas Monte Carlo simulation needs only one.",
+   "Monte Carlo simulation returns a single exact error value, so no distribution of outputs is produced.",
+   "First-order propagation linearizes the model, so it can be inaccurate when the model is strongly nonlinear."
+  ],
+  "answers": [
+   0,
+   3
+  ],
+  "explanation": "Monte Carlo samples input errors repeatedly to build an output distribution, while first-order propagation uses a linear approximation of the model. The other two statements reverse or misstate how each method works."
+ },
+ {
+  "slot": "F-2-06",
+  "exam": "F",
+  "ksa": "206",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Metadata standard versus profile",
+  "prompt": "Which statement correctly contrasts a metadata standard with a metadata profile of that standard?",
+  "options": [
+   "A profile replaces the base standard with an unrelated element set that need not map back to it",
+   "A profile is one completed metadata record that describes a single dataset in full detail",
+   "A profile tailors the base standard to a community, for example by making elements mandatory",
+   "A profile applies only to raster data, whereas the base standard covers only vector data"
+  ],
+  "answer": 2,
+  "explanation": "A profile constrains or extends a base standard, for example by requiring elements that are optional in the base, while staying conformant with it. It is not a single completed record."
+ },
+ {
+  "slot": "F-2-07",
+  "exam": "F",
+  "ksa": "207",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Fixed-station series versus trajectory",
+  "prompt": "Which statement correctly contrasts a time series at a fixed river gauge with the trajectory of a tagged animal?",
+  "options": [
+   "The gauge series varies in value at one fixed place, whereas the trajectory records changing positions in time order",
+   "The gauge series records changing locations at ordered times, whereas the trajectory varies in value at one fixed place",
+   "Both record a fixed location, but only the trajectory carries timestamps with its values",
+   "Neither can store time directly, so both need a separate layer for each moment recorded"
+  ],
+  "answer": 0,
+  "explanation": "A station series fixes the place and lets the measured value change with time, while a trajectory is a sequence of time-ordered positions. Both normally carry timestamps."
+ },
+ {
+  "slot": "F-2-08",
+  "exam": "F",
+  "ksa": "208",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "KML versus GML",
+  "prompt": "Which statement correctly contrasts KML and GML, both OGC standards?",
+  "options": [
+   "KML mainly describes how features are displayed in earth browsers, whereas GML models and exchanges features with schemas",
+   "KML defines application schemas for exchanging features, whereas GML is mainly a display format for earth browsers and globes",
+   "KML is a binary raster image format, whereas GML is a plain-text vector format for features",
+   "KML stores only raster imagery, whereas GML stores only attribute tables without any geometry"
+  ],
+  "answer": 0,
+  "explanation": "KML emphasizes presentation of placemarks and styles in earth browsers, and GML is a general XML grammar for modeling and exchanging features. Both are XML and both carry geometry.",
+  "reference": "https://www.ogc.org/standards/gml/"
+ },
+ {
+  "slot": "F-2-09",
+  "exam": "F",
+  "ksa": "201",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Field model versus object model",
+  "prompt": "Which statement correctly distinguishes the field (continuous) model of geographic space from the discrete object model?",
+  "options": [
+   "A field represents only entities with sharp boundaries, whereas the object model assigns a value to every location in the area",
+   "A field can be stored only as vector polygons, whereas the object model can be stored only as raster cells",
+   "A field assigns a value to every location, such as elevation, whereas objects are distinct bounded entities such as buildings",
+   "A field is used only for nominal data, whereas the object model is used only for ratio data"
+  ],
+  "answer": 2,
+  "explanation": "Fields (elevation, temperature) have a value at every point, while objects (buildings, parcels) are identifiable entities. Either model can be implemented in raster or vector form."
+ },
+ {
+  "slot": "F-2-10",
+  "exam": "F",
+  "ksa": "202",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Meaning of disjoint",
+  "prompt": "Two polygons are described as disjoint. What does this mean?",
+  "options": [
+   "Their interiors do not overlap but they share boundary points",
+   "They share no points at all, neither interior nor boundary",
+   "One lies completely inside the other without touching its boundary",
+   "Their boundaries cross but neither polygon contains the other"
+  ],
+  "answer": 1,
+  "explanation": "Disjoint means the intersection of the two geometries is empty. Sharing a boundary is touching, full enclosure is within or contains, and crossing boundaries means overlap."
+ },
+ {
+  "slot": "F-2-11",
+  "exam": "F",
+  "ksa": "203",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Sources of positional uncertainty",
+  "prompt": "Which factors can contribute to positional uncertainty in a newly created vector layer? Select all that apply.",
+  "options": [
+   "GNSS multipath or weak satellite geometry during field collection",
+   "Packaging the finished layer in a lossless ZIP archive",
+   "Digitizing from a small-scale source map",
+   "A coordinate transformation built from few, poorly distributed control points"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Measurement conditions, source map scale and weak transformation control all add positional error. Lossless compression restores the file exactly and cannot alter coordinates."
+ },
+ {
+  "slot": "F-2-12",
+  "exam": "F",
+  "ksa": "204",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Spectral resolution",
+  "prompt": "Which statement about spectral resolution is TRUE?",
+  "options": [
+   "A sensor with fewer, wider bands has finer spectral resolution because each band collects more energy overall in total",
+   "Spectral resolution is the ground size of one pixel in each band recorded by the sensor over time as it passes",
+   "Spectral resolution is the number of days between repeat observations of the same area by the same satellite",
+   "A hyperspectral sensor records many narrow, contiguous bands, giving finer spectral resolution"
+  ],
+  "answer": 3,
+  "explanation": "Spectral resolution refers to the number and narrowness of wavelength bands. Pixel ground size is spatial resolution and revisit interval is temporal resolution."
+ },
+ {
+  "slot": "F-2-13",
+  "exam": "F",
+  "ksa": "205",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Error versus uncertainty",
+  "prompt": "Which statement correctly distinguishes error from uncertainty in geospatial data?",
+  "options": [
+   "Uncertainty is the exact difference from the true value, whereas error is the doubt about how correct a value is",
+   "Error describes random effects only, whereas uncertainty describes systematic effects only in a measurement",
+   "Error is the difference between a recorded value and the true value, whereas uncertainty is doubt about it",
+   "Error applies only to coordinates, whereas uncertainty applies only to attribute values in a dataset"
+  ],
+  "answer": 2,
+  "explanation": "Error is a deviation from truth, which is usually not exactly known, so uncertainty is stated as a quantified doubt about the value. Both concepts apply to random and systematic effects and to positions and attributes."
+ },
+ {
+  "slot": "F-2-14",
+  "exam": "F",
+  "ksa": "206",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Spatial extent metadata",
+  "prompt": "Which information does the spatial extent (bounding coordinates) in a metadata record describe?",
+  "options": [
+   "The geographic area covered by the dataset",
+   "The accuracy of the dataset's coordinates",
+   "The date range over which the data were collected",
+   "The total number of features in the dataset"
+  ],
+  "answer": 0,
+  "explanation": "Bounding coordinates state where the data apply, which supports search and map-based discovery. Accuracy, collection dates and feature counts are separate elements."
+ },
+ {
+  "slot": "F-2-15",
+  "exam": "F",
+  "ksa": "207",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Temporal interval representation",
+  "prompt": "A zoning designation applied to a parcel from March 1, 2015 until June 30, 2018. Which temporal representation describes this?",
+  "options": [
+   "A single time instant at the start of the zoning",
+   "A cyclic time pattern repeating each year",
+   "A time-zone offset applied to the parcel",
+   "A time interval (period) with a start and an end"
+  ],
+  "answer": 3,
+  "explanation": "A state that persists over a span is stored as an interval bounded by start and end times. An instant records a single moment, and cyclic or offset values do not describe duration."
+ },
+ {
+  "slot": "F-2-16",
+  "exam": "F",
+  "ksa": "208",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Standard for 3D city models",
+  "prompt": "A city wants to exchange semantically rich 3D building models, with building parts, attributes and several levels of detail, among partners using different software. Which open standard is the BEST fit?",
+  "options": [
+   "GeoTIFF (an OGC standard for georeferenced raster imagery)",
+   "CityGML (an OGC standard for 3D city models)",
+   "KML (an OGC standard for display in earth browsers)",
+   "GeoJSON (a JSON format for simple 2D feature collections)"
+  ],
+  "answer": 1,
+  "explanation": "CityGML defines a semantic data model for 3D city objects, with thematic classes and levels of detail. The others are for raster imagery, display, or plain 2D features.",
+  "reference": "https://www.ogc.org/standards/citygml/"
+ },
+ {
+  "slot": "F-2-17",
+  "exam": "F",
+  "ksa": "201",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Linear referencing for road conditions",
+  "prompt": "A highway department tracks pavement ratings that change every few hundred meters along 800 km of routes and are updated each year. Which data model is the MOST maintainable?",
+  "options": [
+   "Splitting every road centerline into fixed pieces and copying the geometry each year",
+   "Linearly referenced routes with measures and a separate event table of ratings",
+   "A 1 m raster with the rating burned into the cells that follow each road centerline",
+   "A point layer of condition sites, digitized again with new coordinates each year"
+  ],
+  "answer": 1,
+  "explanation": "Linear referencing stores each rating as a from-to measure on one route, so yearly updates change only the event table. Copying geometry or rasterizing roads multiplies maintenance and loses network semantics."
+ },
+ {
+  "slot": "F-2-18",
+  "exam": "F",
+  "ksa": "202",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Preventing sliver polygons",
+  "prompt": "A soils layer and a county layer were digitized independently along a shared river boundary, and overlaying them creates thousands of thin sliver polygons. Which approach BEST prevents the problem?",
+  "options": [
+   "Delete every polygon below a set area after the overlay so that the slivers disappear",
+   "Raise the output precision of the overlay so the two boundaries fit more closely together",
+   "Smooth both boundaries with a generalization tool before overlaying them with each other, and rerun",
+   "Build both layers from one shared boundary source, or snap them with a cluster tolerance"
+  ],
+  "answer": 3,
+  "explanation": "Slivers result from two different representations of one boundary, so the fix is to make them coincident. Deleting small polygons discards real area, and extra precision or smoothing leaves the boundaries different."
+ },
+ {
+  "slot": "F-2-19",
+  "exam": "F",
+  "ksa": "203",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Edge matching and code harmonization",
+  "prompt": "A statewide road layer was assembled from 20 county datasets. Roads break and offset at county lines, and the same class is coded Local in some counties and 3 in others. Which approach BEST addresses the problem?",
+  "options": [
+   "Edge-match features at county lines and map all counties to one coded-value domain, then verify",
+   "Raise the stated positional accuracy value so that users will expect larger offsets at county lines",
+   "Delete the county boundary features so that the breaks are no longer visible on the map",
+   "Convert all road codes to text and leave the offset roads for each user to reconcile"
+  ],
+  "answer": 0,
+  "explanation": "Edge matching resolves the geometric discontinuities between adjacent county datasets, and a single coded-value domain resolves the inconsistent attribute coding; both are consistency defects that are fixed and then verified. The other options hide or defer the problems."
+ },
+ {
+  "slot": "F-2-20",
+  "exam": "F",
+  "ksa": "204",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Lidar point density limits cell size",
+  "prompt": "A lidar survey averages 2 points per square meter, an average spacing of about 0.7 m. A client asks for a 0.25 m DEM to detect curbs. Which is the BEST assessment?",
+  "options": [
+   "A 0.25 m grid is justified, because a cell size can always be set below the average point spacing in lidar",
+   "Bicubic resampling on the 0.25 m grid will create genuine curb detail that the lidar points simply lack",
+   "A 0.25 m grid would be mostly interpolated, so use a cell near the point spacing or acquire denser lidar",
+   "A 0.25 m grid is acceptable if the vertical accuracy is reported as 0.25 m for the finished DEM product"
+  ],
+  "answer": 2,
+  "explanation": "Raster detail cannot exceed what the sampling supports; cells much smaller than the point spacing are mostly interpolated values. Resampling cannot add real curb detail, and cell size does not set vertical accuracy."
+ },
+ {
+  "slot": "F-2-21",
+  "exam": "F",
+  "ksa": "205",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Validating crowdsourced reports",
+  "prompt": "A city collects pothole reports from residents through a mobile app. Reports include duplicates, positions off by tens of meters, and some false entries. Which validation approach is MOST appropriate before using them for crew dispatch?",
+  "options": [
+   "Accept all reports, since the large volume of crowdsourced data will cancel out the individual errors in each one",
+   "Reject any report not submitted by a city employee, whatever its location, timing or content may be",
+   "Snap every report to the nearest address point and then treat each snapped report as a verified one",
+   "Combine automated checks and duplicate clustering with comparison to trusted road data and field samples"
+  ],
+  "answer": 3,
+  "explanation": "Crowdsourced data need layered validation: rules and clustering for duplicates, comparison with authoritative data and sample verification. Volume does not remove false entries, and snapping alone does not verify anything."
+ },
+ {
+  "slot": "F-2-22",
+  "exam": "F",
+  "ksa": "206",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Documenting privacy displacement",
+  "prompt": "A health agency publishes disease-case points that were randomly displaced by up to 500 m to protect privacy. Which metadata practice is BEST?",
+  "options": [
+   "Omit any mention of the displacement so that users cannot infer or estimate the original locations at all",
+   "Document that displacement was applied, its maximum distance and limits on use, without secret parameters",
+   "Publish the random seed and original coordinates in the lineage so the process is fully reproducible",
+   "State the positional accuracy as that of the original GPS receiver used to collect the case locations"
+  ],
+  "answer": 1,
+  "explanation": "Common metadata practice for geomasked data is to disclose that displacement was applied and its magnitude so users can judge fitness, while withholding parameters that would let the original locations be recovered. Hiding the displacement or quoting the receiver accuracy would mislead users."
+ },
+ {
+  "slot": "F-2-23",
+  "exam": "F",
+  "ksa": "207",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Recording uncertain occurrence time",
+  "prompt": "Burglary reports often give only a window, such as between 22:00 and 02:00. A crime analyst designs the incident table. Which treatment is BEST for the occurrence time?",
+  "options": [
+   "Store the report time as the occurrence time, since the reporting time is always recorded exactly and reliably",
+   "Store only the window midpoint as an exact time, without flagging that the value is an estimate at all",
+   "Store the start and end of the possible window and analyze with methods that allow for the uncertainty",
+   "Discard every incident whose exact time is unknown from the incident dataset before any analysis is run"
+  ],
+  "answer": 2,
+  "explanation": "Recording the interval preserves what is actually known and lets analysis handle the uncertainty. A report time is not the occurrence time, and an unflagged midpoint or deleting records misrepresents or biases the data."
+ },
+ {
+  "slot": "F-2-24",
+  "exam": "F",
+  "ksa": "208",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "WMS 1.3.0 axis order",
+  "prompt": "A web client requests a map from a WMS 1.3.0 server with CRS=EPSG:4326 and a BBOX written as min longitude, min latitude, max longitude, max latitude. The image shows the wrong place. What is the MOST likely cause and fix?",
+  "options": [
+   "WMS 1.3.0 uses latitude then longitude order for EPSG:4326, so reorder the BBOX or request CRS:84",
+   "The server ignores BBOX under version 1.3.0, so tiles must be requested through WMTS instead of WMS",
+   "EPSG:4326 is a projected system measured in meters, so the BBOX needs to be supplied in meters",
+   "The BBOX must be sent in Web Mercator because EPSG:4326 cannot be used in WMS requests"
+  ],
+  "answer": 0,
+  "explanation": "WMS 1.3.0 follows the authority axis order, which is latitude, longitude for EPSG:4326, while CRS:84 defines longitude, latitude. EPSG:4326 is geographic (degrees) and allowed in WMS.",
+  "reference": "https://www.ogc.org/standards/wms/"
+ }
+]

@@ -1,0 +1,26 @@
+:root[data-theme=dark]{color-scheme:dark;--ink:#e0ebe5;--paper:#101a1a;--line:#31433e;--muted:#a5b9af;--green:#225e53;--lime:#d9eab8;--red:#ffac9c}
+[data-theme=dark] .sidebar,[data-theme=dark] .card,[data-theme=dark] .stat,[data-theme=dark] .study-card,[data-theme=dark] .bank-item,[data-theme=dark] .flashcard,[data-theme=dark] .empty,[data-theme=dark] .pill,[data-theme=dark] .skip{background:#192725}
+[data-theme=dark] a,[data-theme=dark] .brandmark,[data-theme=dark] button.text{color:#bad9ba}
+[data-theme=dark] button,[data-theme=dark] .button,[data-theme=dark] input,[data-theme=dark] select,[data-theme=dark] textarea{background:#20322d;color:#e0ebe5;border-color:#40584c}
+[data-theme=dark] button:hover:not(:disabled),[data-theme=dark] .button:hover,[data-theme=dark] nav a:hover{background:#2b4438}
+[data-theme=dark] .primary{background:#2b6a55;color:#fff;border-color:#49876c}
+[data-theme=dark] .light{background:#d9eab8;color:#173b3b;border-color:#d9eab8}
+[data-theme=dark] .hero{background:#17453e}
+[data-theme=dark] .plan,[data-theme=dark] .callout,[data-theme=dark] .note{background:#22362b;border-color:#3b523e;color:#c3d7bc}
+[data-theme=dark] .tag,[data-theme=dark] .tag.dark,[data-theme=dark] nav a.active,[data-theme=dark] .study-card .tile-icon,[data-theme=dark] .nav-count,[data-theme=dark] .timer{background:#304b39;color:#d3e6c4}
+[data-theme=dark] .tag.orange{background:#513a2a;color:#f4c59c}
+[data-theme=dark] .option.selected,[data-theme=dark] .option.correct,[data-theme=dark] .answer-box{background:#263e30;color:#d8ebd2;border-color:#71a878}
+[data-theme=dark] .option.wrong,[data-theme=dark] .answer-box.wrong,[data-theme=dark] .error-banner{background:#442c27;border-color:#bf8b70;color:#f3d8c6}
+[data-theme=dark] .answer-box p{color:#d3e4ca}
+[data-theme=dark] .bar,[data-theme=dark] .progress{background:#304036}
+[data-theme=dark] .score-ring div{background:#192725}
+[data-theme=dark] .question-nav button.answered{background:#35543a}
+[data-theme=dark] .topbar b,[data-theme=dark] .side-bottom,[data-theme=dark] nav a,[data-theme=dark] .plan-list li{color:#b5c9bb}
+[data-theme=dark] .lab-map{background:#263b30;border-color:#41583e}
+[data-theme=dark] .lab-map text{fill:#d9ead1}
+.theme-toggle{font-size:11px;padding:8px 12px;flex-shrink:0}.topbar{gap:12px}.topbar>.pill{margin-left:auto}
+@media(max-width:760px){.section-heading{gap:12px;flex-wrap:wrap}.side-bottom{display:block;margin-top:12px;padding:0 8px}.side-bottom>p,.side-bottom>.local-dot{display:none}.side-bottom>a{margin:0;font-size:11px}.side-bottom{font-size:0}.field{min-width:0}.topbar{justify-content:space-between}.stats,.study-options,.two-col,.grid-main{min-width:0}.card,.stat,.study-card{min-width:0}.option{min-height:48px}.shell,main{min-width:0}input,select,textarea{max-width:100%}.rating{flex-wrap:wrap}.rating button{min-width:65px}}
+@media(max-width:359px){.study-options{grid-template-columns:1fr}.study-card{display:grid;grid-template-columns:40px 1fr;column-gap:12px}.study-card .tile-icon{grid-row:1/3;margin-bottom:0}.study-card p{margin:4px 0}.study-card .arrow{display:none}.stats{gap:8px}.stat{padding:14px}.hero-copy{padding:21px}.hero h2{font-size:23px}.toolbar{align-items:stretch}.toolbar>.field{flex-basis:100%;min-width:0}}
+@media(min-width:761px) and (max-width:1024px){.sidebar{width:180px;padding:27px 10px}.shell{margin-left:180px}.brand{font-size:20px;gap:7px}.brandmark{font-size:30px}nav a{padding:12px 10px;font-size:12px}.topbar{padding:0 22px}.topbar>span:first-child{display:none}.two-col{grid-template-columns:1fr}.question{max-width:100%}.page-head{flex-wrap:wrap}}
+@media print{[data-theme=dark]{--ink:#173b3b;--paper:#fff;--muted:#52665a;--line:#ddd;color-scheme:light}[data-theme=dark] .card,[data-theme=dark] .bank-item{background:white;color:#173b3b}}
+

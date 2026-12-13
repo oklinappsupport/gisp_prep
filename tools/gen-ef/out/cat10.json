@@ -1,0 +1,450 @@
+[
+ {
+  "slot": "E-10-01",
+  "exam": "E",
+  "ksa": "1001",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Storage requirement under backup policy",
+  "prompt": "A data-management policy requires the original dataset plus two independent backup copies, and each stored copy must be provisioned at 120 percent of its data size to allow for growth. A project dataset is 250 GB. How much storage must be provisioned in total?",
+  "options": [
+   "600 GB",
+   "750 GB",
+   "900 GB",
+   "1,000 GB"
+  ],
+  "answer": 2,
+  "explanation": "Three copies (original plus two backups) x 250 GB = 750 GB; provisioning each at 120 percent gives 750 x 1.2 = 900 GB. 750 GB omits the growth allowance, and 600 GB wrongly counts only two copies."
+ },
+ {
+  "slot": "E-10-02",
+  "exam": "E",
+  "ksa": "1002",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Anonymization versus pseudonymization",
+  "prompt": "Which statement correctly compares anonymization with pseudonymization of personal location records?",
+  "options": [
+   "Both terms mean the same thing, because removing names always makes re-identification impossible",
+   "Pseudonymization swaps identifiers for codes that a key can reverse; anonymization is not reasonably reversible",
+   "Anonymization keeps a lookup table for re-linking, while pseudonymization permanently destroys every identifier",
+   "Pseudonymization is needed only for aggregated data, while anonymization is needed only for point data"
+  ],
+  "answer": 1,
+  "explanation": "Pseudonymized data can be re-linked to individuals by whoever holds the key, so it still carries privacy risk; truly anonymized data cannot reasonably be re-identified. Removing names alone does not guarantee anonymity."
+ },
+ {
+  "slot": "E-10-03",
+  "exam": "E",
+  "ksa": "1003",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Quality assurance versus quality control",
+  "prompt": "Which statement correctly compares quality assurance (QA) with quality control (QC) in a GIS project?",
+  "options": [
+   "QA inspects finished products to find defects, while QC defines the process standards used to prevent them",
+   "QA and QC are the same activity, differing only in whether staff or an outside reviewer performs it",
+   "QA applies only to the final delivery, while QC applies only to data acquired from third-party sources",
+   "QA focuses on process steps that prevent defects, while QC tests actual outputs to detect defects"
+  ],
+  "answer": 3,
+  "explanation": "QA is process-oriented and aims to prevent errors (standards, training, procedures); QC is product-oriented and detects errors by testing outputs. The first option reverses the two terms."
+ },
+ {
+  "slot": "E-10-04",
+  "exam": "E",
+  "ksa": "1004",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "How professions use GIS",
+  "prompt": "Which statements accurately describe how different professions use GIS? Select all that apply.",
+  "options": [
+   "Public health agencies map case locations against environmental sources to look for spatial clusters",
+   "Archaeologists use terrain, hydrology, and known-site data to model where undiscovered sites are likely",
+   "Transportation engineers use GIS mainly to print static maps, because network analysis requires software outside GIS",
+   "Foresters use GIS to replace field inventory, because stand polygons already hold measured tree volumes"
+  ],
+  "answers": [
+   0,
+   1
+  ],
+  "explanation": "Cluster mapping in public health and predictive site modeling in archaeology are established GIS applications. Network analysis (routing, accessibility) is a core GIS function used by transportation engineers, and stand polygons are planning units that still depend on field inventory for measured volumes."
+ },
+ {
+  "slot": "E-10-05",
+  "exam": "E",
+  "ksa": "1005",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Certification versus licensure",
+  "prompt": "A hiring manager says, \"GISP is basically a license, so only GISPs may legally do GIS work here.\" Which statement BEST corrects this?",
+  "options": [
+   "GISP is a voluntary professional certification, not a government-issued license to practice",
+   "GISP is a state-issued license that is legally required for GIS work on public-sector projects",
+   "GISP is a vendor credential that certifies skill with one specific software platform only",
+   "GISP is a degree equivalent that legally replaces coursework in an accredited GIS program"
+  ],
+  "answer": 0,
+  "explanation": "GISP is a voluntary professional certification awarded to individuals by GISCI, the GIS Certification Institute, a nonprofit certifying body. It is not a government license, and holding it is not a legal requirement for doing GIS work. It is also not a vendor credential or an academic degree.",
+  "reference": "https://www.gisci.org/Want-to-be-a-GISP/Become-a-GISP"
+ },
+ {
+  "slot": "E-10-06",
+  "exam": "E",
+  "ksa": "1001",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of data classification policy",
+  "prompt": "An organization's data classification policy labels datasets as Public, Internal, or Confidential. What is the main purpose of such a policy?",
+  "options": [
+   "To rank datasets by how accurate and positionally precise they are before release",
+   "To set handling, sharing, and protection rules according to each dataset's sensitivity",
+   "To decide which coordinate reference system and datum each dataset must use in maps",
+   "To assign each dataset to whichever storage format gives it the smallest file size"
+  ],
+  "answer": 1,
+  "explanation": "Classification labels tie each dataset to required handling, access, and sharing controls based on sensitivity. It says nothing about accuracy, projection, or file format."
+ },
+ {
+  "slot": "E-10-07",
+  "exam": "E",
+  "ksa": "1002",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Data minimization in field collection",
+  "prompt": "A field-collection app has an optional phone-number field for respondents, but the analysis needs only neighborhood-level location. Which privacy principle suggests removing the field?",
+  "options": [
+   "Positional accuracy: every attribute should be captured at the highest possible precision",
+   "Data lineage: every field must be retained so the full history can be reconstructed",
+   "Data minimization: collect only the personal information needed for the stated purpose",
+   "Interoperability: every field should match the schema used by partner agencies"
+  ],
+  "answer": 2,
+  "explanation": "Data minimization limits collection to what the stated purpose requires, reducing privacy risk. Lineage and interoperability do not justify collecting unneeded personal data."
+ },
+ {
+  "slot": "E-10-08",
+  "exam": "E",
+  "ksa": "1003",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Project milestone definition",
+  "prompt": "In project management, what is a milestone?",
+  "options": [
+   "A running total of labor hours spent by the team to date",
+   "A written list of all datasets and software licenses a project uses",
+   "A formal meeting where the client may renegotiate the project budget",
+   "A schedule checkpoint marking a key deliverable or phase"
+  ],
+  "answer": 3,
+  "explanation": "A milestone is a significant point in the schedule, such as an approved deliverable or phase end, used to track progress. Hours spent and budget meetings are different management tools."
+ },
+ {
+  "slot": "E-10-09",
+  "exam": "E",
+  "ksa": "1004",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Shared authoritative road data across departments",
+  "prompt": "A county's 911 center, assessor, and public works department each maintain their own copy of road centerlines and often disagree on names and extents, and dispatch errors are occurring. Which approach is BEST?",
+  "options": [
+   "Designate one authoritative steward and shared master layer, with cross-department agreements for edits and updates",
+   "Let each department keep its copy and have dispatchers choose whichever layer looks most current each time",
+   "Replace all copies with the assessor's layer because tax records are the most legally important data",
+   "Merge the three layers into a single unversioned file and archive the originals without notifying departments"
+  ],
+  "answer": 0,
+  "explanation": "Different professions depend on the same road data, so one steward-maintained authoritative layer with agreed update responsibilities removes conflicts. Choosing by appearance or silently overwriting copies leaves the inconsistency or creates new ones."
+ },
+ {
+  "slot": "E-10-10",
+  "exam": "E",
+  "ksa": "1005",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Contributions to the profession in the GISP portfolio",
+  "prompt": "A GIS analyst who plans to apply for GISP certification has spent two years serving on the program committee of a regional GIS association and presenting at its annual conference. Under the GISP portfolio structure (Education, Experience, Contributions to the Profession), which category does this activity MOST directly support?",
+  "options": [
+   "Educational achievement, because conferences are formal degree-granting programs",
+   "Contributions to the profession, because it is service and sharing within the GIS community",
+   "Professional experience, because association work is counted as paid GIS employment",
+   "None of the portfolio categories, because only the exam is evaluated for certification"
+  ],
+  "answer": 1,
+  "explanation": "The initial GISP portfolio has three categories: Education, Experience, and Contributions to the Profession. Committee service and presenting within a professional association are contributions to the profession. Conferences are not degree programs, volunteer service is not paid GIS employment, and the portfolio is evaluated along with the exam.",
+  "reference": "https://www.gisci.org/Want-to-be-a-GISP/Become-a-GISP"
+ },
+ {
+  "slot": "E-10-11",
+  "exam": "E",
+  "ksa": "1001",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "topic": "External data policy and deadline pressure",
+  "prompt": "A data policy requires that external datasets used in agency deliverables come from an approved-sources list, with new sources vetted by a data steward. An analyst finds a useful crowdsourced layer that is not on the list, and a deadline is near. Which actions are consistent with the policy? Select all that apply.",
+  "options": [
+   "Submit the layer to the data steward for vetting and document the request",
+   "Use the layer in the draft and name its source only if a reviewer asks",
+   "Build the deliverable from an approved-list dataset now and revisit the crowdsourced layer after vetting",
+   "Ask a colleague to download it on a personal laptop so it is not an agency system action"
+  ],
+  "answers": [
+   0,
+   2
+  ],
+  "explanation": "Following the vetting process, or using an approved alternative meanwhile, respects the policy. Quietly using the unlisted layer or routing around the policy through a personal device circumvents it."
+ },
+ {
+  "slot": "E-10-12",
+  "exam": "E",
+  "ksa": "1002",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Publishing sensitive species locations",
+  "prompt": "A GIS analyst is asked to publish an interactive public map of every documented nest site of a protected raptor species at survey-grade coordinates. Biologists warn that poaching is a known threat. Which response BEST reflects professional ethics?",
+  "options": [
+   "Publish exact locations, because data from public-agency surveys are public records and must be released",
+   "Publish generalized locations publicly and restrict exact coordinates to vetted users under terms",
+   "Withhold the data entirely, even from the biologists and permitting staff who need it",
+   "Publish exact locations with a notice asking viewers not to disturb the nests"
+  ],
+  "answer": 1,
+  "explanation": "Ethical practice weighs foreseeable harm to protected resources against public benefit; generalizing public locations while restricting precise coordinates serves both. A notice does not prevent foreseeable poaching, a blanket release ignores the known harm, and total secrecy ignores legitimate public and professional need."
+ },
+ {
+  "slot": "F-10-01",
+  "exam": "F",
+  "ksa": "1001",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Sampling requirement under QA policy",
+  "prompt": "A QA policy requires inspecting 5 percent of the features in each layer, rounded up to a whole number, but never fewer than 40 features per layer. Layer A has 600 features and Layer B has 1,250 features. How many features must be inspected in total?",
+  "options": [
+   "103 features",
+   "93 features",
+   "63 features",
+   "125 features"
+  ],
+  "answer": 0,
+  "explanation": "Layer A: 5% x 600 = 30, below the minimum, so 40. Layer B: 5% x 1,250 = 62.5, rounded up to 63. Total 40 + 63 = 103; 93 wrongly ignores the per-layer minimum."
+ },
+ {
+  "slot": "F-10-02",
+  "exam": "F",
+  "ksa": "1002",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Disclaimer versus documented limitations",
+  "prompt": "Which statement correctly compares a liability disclaimer with documented data limitations?",
+  "options": [
+   "A disclaimer replaces the need to document limitations, since it shifts all responsibility to the user",
+   "Documented limitations are required only for datasets sold commercially, while disclaimers apply to public data",
+   "A disclaimer describes accuracy and fitness for use, while limitations only describe legal liability",
+   "Limitations tell users what the data can support, and a disclaimer does not excuse hiding known limits"
+  ],
+  "answer": 3,
+  "explanation": "Documenting known limitations lets users judge fitness for use; a disclaimer cannot substitute for honest disclosure of known weaknesses. The other options misassign the roles of the two."
+ },
+ {
+  "slot": "F-10-03",
+  "exam": "F",
+  "ksa": "1003",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Project risk versus issue",
+  "prompt": "Which statement correctly distinguishes a project risk from a project issue?",
+  "options": [
+   "A risk has already happened and needs immediate action, while an issue is only a hypothetical concern",
+   "A risk is a possible future event that may affect the project; an issue is a problem now occurring",
+   "A risk is any approved change to the project scope, while an issue is any approved change to the project budget",
+   "A risk applies to data quality problems only, while an issue applies to staffing and schedule problems only"
+  ],
+  "answer": 1,
+  "explanation": "A risk is an uncertain future event tracked and mitigated in advance; an issue is a risk that has materialized or a problem already affecting the project. The first option reverses them."
+ },
+ {
+  "slot": "F-10-04",
+  "exam": "F",
+  "ksa": "1004",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Realistic GIS tasks by profession",
+  "prompt": "Which pairings of a profession and a GIS task are realistic and appropriate? Select all that apply.",
+  "options": [
+   "Urban planners overlay zoning, parcel and transit layers to find where new housing could be accommodated",
+   "Emergency managers combine hazard footprints with population and facility layers to plan evacuations",
+   "Land surveyors treat a regional parcel layer as sufficient legal evidence of a boundary, so field survey is optional",
+   "Epidemiologists treat a GIS-derived hotspot as proof that a nearby facility caused the disease"
+  ],
+  "answers": [
+   0,
+   1
+  ],
+  "explanation": "Overlay of land-use and transit data for planning, and hazard-population overlays for evacuation, are standard applications. A regional parcel layer is not a legal boundary determination, and a hotspot shows spatial association only, not causation."
+ },
+ {
+  "slot": "F-10-05",
+  "exam": "F",
+  "ksa": "1005",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Role of a professional code of ethics",
+  "prompt": "Which statement BEST describes the role of the GISCI Code of Ethics for a GISP?",
+  "options": [
+   "It is a set of laws enforced by the courts against anyone who works with geospatial data",
+   "It is a technical specification describing how spatial data must be formatted and exchanged",
+   "It is a conduct standard that certificants agree to follow as a condition of holding the credential",
+   "It is a software license agreement that limits how certificants may redistribute GIS tools"
+  ],
+  "answer": 2,
+  "explanation": "The Code of Ethics sets professional conduct expectations that GISPs commit to follow as certificants; it is a professional commitment, not statute, not a data standard, and not a software license.",
+  "reference": "https://www.gisci.org/"
+ },
+ {
+  "slot": "F-10-06",
+  "exam": "F",
+  "ksa": "1001",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Policy versus procedure",
+  "prompt": "Which statement correctly distinguishes a policy from a procedure?",
+  "options": [
+   "A policy states required rules and why; a procedure gives the steps to carry them out",
+   "A policy lists the detailed steps in a single task, while a procedure states organization-wide goals",
+   "A policy applies only to software, while a procedure applies only to staff conduct",
+   "A policy is a contract with a client, while a procedure is an internal e-mail"
+  ],
+  "answer": 0,
+  "explanation": "Policies set what must be done and why; procedures describe how to do it step by step. The second option reverses them."
+ },
+ {
+  "slot": "F-10-07",
+  "exam": "F",
+  "ksa": "1002",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Informed consent for volunteered location data",
+  "prompt": "Volunteers contribute GPS tracks to a community mapping study. What does informed consent mean in this context?",
+  "options": [
+   "Volunteers are told the project exists only after their data have been published online",
+   "Volunteers are told what is collected and how it is used, and agree beforehand",
+   "Volunteers' data may be used freely because they carried the device voluntarily",
+   "Volunteers sign a form giving the project unlimited rights to use data in any way"
+  ],
+  "answer": 1,
+  "explanation": "Informed consent requires clear prior disclosure of what is collected and for what use, and the participant's agreement. Voluntary participation alone, or blanket unlimited rights, does not satisfy it."
+ },
+ {
+  "slot": "F-10-08",
+  "exam": "F",
+  "ksa": "1003",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of lessons-learned review",
+  "prompt": "What is the main purpose of a lessons-learned review at the end of a GIS project?",
+  "options": [
+   "To assign blame for any schedule delays to specific individual team members",
+   "To replace the formal documentation delivered to the client",
+   "To capture what worked and what did not for future projects",
+   "To reopen the requirements and add new features after client acceptance"
+  ],
+  "answer": 2,
+  "explanation": "A lessons-learned review records successes and problems to improve later projects. It is not for blame, does not replace deliverable documentation, and does not reopen accepted scope."
+ },
+ {
+  "slot": "F-10-09",
+  "exam": "F",
+  "ksa": "1004",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Geocoding quality for insurance underwriting",
+  "prompt": "An insurance underwriter uses a GIS flood-zone layer to price policies. Addresses were geocoded by street-segment interpolation, so some points fall up to 60 m from the actual buildings, including near zone boundaries. Which approach is BEST?",
+  "options": [
+   "Keep the interpolated points, since a 60 m offset never matters to underwriting",
+   "Move every point to its parcel centroid and treat the zone result as exact",
+   "Drop all properties within 60 m of any zone boundary from the analysis",
+   "Re-geocode to rooftop or building footprints and flag remaining near-boundary properties for review"
+  ],
+  "answer": 3,
+  "explanation": "Underwriting decisions depend on building-level location, so better geocoding plus review of boundary cases fits the profession's needs. Interpolated points and centroids can both place a building in the wrong zone, and dropping properties discards valid data."
+ },
+ {
+  "slot": "F-10-10",
+  "exam": "F",
+  "ksa": "1005",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Maintaining GISP certification",
+  "prompt": "A GISP certified three years ago must recertify with GISCI. Which approach BEST meets the recertification requirements?",
+  "options": [
+   "Retake the GISP technical exam, since certification lapses unless the exam is passed again",
+   "Submit a portfolio of 24 points from the last three years, all earned in the Experience category",
+   "Submit a portfolio of 24 points from the last three years, with at least 6 in Education and 6 in Contributions",
+   "Join a professional association, since active membership automatically renews the certification"
+  ],
+  "answer": 2,
+  "explanation": "GISP certification lasts three years. Recertification is portfolio-only, with no exam: 24 points earned over the previous three years, including at least 6 in Education and at least 6 in Contributions to the Profession. Experience is optional, so a portfolio built only on Experience would not meet the minimums, and association membership alone does not renew certification.",
+  "reference": "https://www.gisci.org/Already-a-GISP"
+ },
+ {
+  "slot": "F-10-11",
+  "exam": "F",
+  "ksa": "1001",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "topic": "Restricted data requested by a consultant",
+  "prompt": "Agency policy classifies a utility-asset layer as Restricted and requires a signed data-sharing agreement and data-owner approval before any Restricted data goes to an outside consultant. A consultant asks for the layer by email today. Which actions are appropriate? Select all that apply.",
+  "options": [
+   "Confirm with the data owner whether approval for this consultant's request has been granted",
+   "Send the layer now and ask the consultant to sign the agreement afterward",
+   "Check whether a signed data-sharing agreement already covers this consultant",
+   "Split the layer into several files so that none of them looks Restricted"
+  ],
+  "explanation": "Policy requires both the owner's approval and a signed agreement before release, so verifying each is correct. Sending first, or splitting the layer to avoid the classification, circumvents the policy.",
+  "answers": [
+   0,
+   2
+  ]
+ },
+ {
+  "slot": "F-10-12",
+  "exam": "F",
+  "ksa": "1002",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Using licensed data beyond license scope",
+  "prompt": "Facing a deadline, a colleague proposes copying a licensed commercial dataset into a second project whose budget has no license, saying nobody will check. Which response BEST reflects professional ethics?",
+  "options": [
+   "Agree, since the dataset is already inside the organization and costs no extra effort",
+   "Use it quietly for internal analysis only, never in anything delivered externally",
+   "Decline, then seek a license extension or approved alternative and inform a supervisor",
+   "Use it now and pay for the license only if the vendor audits the organization"
+  ],
+  "answer": 2,
+  "explanation": "Using data beyond the license terms violates the owner's rights regardless of detection; the ethical path is to obtain proper rights or an alternative. Internal-only use still exceeds the license."
+ }
+]

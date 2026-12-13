@@ -1,0 +1,409 @@
+[
+ {
+  "slot": "E-8-01",
+  "exam": "E",
+  "ksa": "801",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Resuming an interrupted download",
+  "prompt": "A script downloads a large DEM and resumes after a dropped connection:\nStep 1: HEAD https://data.example.org/dem.tif returns Content-Length: 800000000 and Accept-Ranges: bytes.\nStep 2: A GET saves 300000000 bytes to dem.tif.part before the connection drops.\nStep 3: The script sends GET with the header Range: bytes=300000000-.\nStep 4: The server replies with a status code and a body.\nWhich handling of the reply is BEST?",
+  "options": [
+   "Append any 200 or 206 body to the partial file, then compare the final size with Content-Length",
+   "Treat a 206 reply as an error, because a resumed download should always return status 200",
+   "Append the body if the status is 206; if it is 200, discard the partial file and write from the start",
+   "Append the body if the status is 200; if it is 206, discard the partial file and restart the download"
+  ],
+  "answer": 2,
+  "explanation": "206 Partial Content means the server honored the range, so the body holds the remaining bytes and is appended. A 200 means the server ignored the Range header and sent the whole file, so appending it would corrupt the result.",
+  "reference": "https://www.rfc-editor.org/rfc/rfc9110"
+ },
+ {
+  "slot": "E-8-02",
+  "exam": "E",
+  "ksa": "802",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Tracing if/elif logic over parcels",
+  "prompt": "parcels = [('R1', 450), ('R1', 800), ('R2', 300), ('C1', 900), ('R2', 1000)]\ntotal = 0\nfor zone, area in parcels:\n    if zone == 'R1' and area >= 500:\n        total += 1\n    elif zone == 'R2':\n        total += 2\nprint(total)\nWhat does the script print?",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "R1/450 fails the first test and is not R2, adding 0; R1/800 adds 1; R2/300 adds 2; C1/900 adds 0; R2/1000 skips the first test and adds 2. Total = 0 + 1 + 2 + 0 + 2 = 5."
+ },
+ {
+  "slot": "E-8-03",
+  "exam": "E",
+  "ksa": "803",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Purpose of re-ranking in iterative cycles",
+  "prompt": "A GIS team follows this workflow for each two-week cycle:\nStep 1: The product owner ranks a backlog of requested features.\nStep 2: The team commits to the top items that fit its capacity.\nStep 3: The team builds and tests those items, meeting briefly each day.\nStep 4: Working features are demonstrated to users at the end of the cycle.\nStep 5: The backlog is re-ranked using user feedback before the next cycle.\nWhat is the MAIN purpose of Step 5 in this approach?",
+  "options": [
+   "To lock the full requirements so that later cycles cannot change the scope",
+   "To replace the testing performed during Step 3 with user review",
+   "To document the final design for handover to operations staff",
+   "To fold user feedback and new priorities into the next cycle"
+  ],
+  "answer": 3,
+  "explanation": "This is an agile, iterative workflow; re-ranking after each demonstration lets feedback and shifting priorities shape the next increment. Locking requirements up front would describe a waterfall approach instead."
+ },
+ {
+  "slot": "E-8-04",
+  "exam": "E",
+  "ksa": "801",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Interpreting a WFS resultType=hits request",
+  "prompt": "A client sends this request to an OGC WFS 2.0 service:\nGET /wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=hydro:streams&resultType=hits\nWhat does the server return?",
+  "options": [
+   "A count of the stream features that match, without returning any geometries or attributes",
+   "Only the first ten stream features, returned with their geometry but no attribute values",
+   "The attribute schema of the streams layer, with no individual feature records",
+   "A rendered map image of all of the stream features drawn with the default style"
+  ],
+  "answer": 0,
+  "explanation": "With resultType=hits a WFS returns only the number of features that match the request (for example numberMatched), not the features themselves. DescribeFeatureType, not GetFeature, returns the schema.",
+  "reference": "https://www.ogc.org/standards/wfs/"
+ },
+ {
+  "slot": "E-8-05",
+  "exam": "E",
+  "ksa": "802",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Removing items while iterating a list",
+  "prompt": "layers = ['a', 'b_temp', 'c_temp', 'd']\nfor name in layers:\n    if name.endswith('_temp'):\n        layers.remove(name)\nprint(layers)\nWhat does the script print?",
+  "options": [
+   "['a', 'd']",
+   "['a', 'c_temp', 'd']",
+   "['a', 'b_temp', 'c_temp', 'd']",
+   "It raises an error because the list changes during the loop"
+  ],
+  "answer": 1,
+  "explanation": "Removing 'b_temp' at index 1 shifts 'c_temp' into index 1, but the loop moves on to index 2 ('d'), so 'c_temp' is never tested. Python does not raise an error here; it silently skips the item, leaving ['a', 'c_temp', 'd']."
+ },
+ {
+  "slot": "E-8-06",
+  "exam": "E",
+  "ksa": "803",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Thin client versus desktop application",
+  "prompt": "Which statement is TRUE when comparing a browser-based thin-client GIS application with an installed desktop (thick-client) application?",
+  "options": [
+   "A thin client runs all analysis on the user's workstation, so it needs no server connection",
+   "A thick client always receives updates automatically without any installation step",
+   "A thin client's application logic is deployed centrally, so one update reaches all users",
+   "A thick client cannot access data stored on a remote database server"
+  ],
+  "answer": 2,
+  "explanation": "In a thin-client design the logic lives on the server, so a single deployment updates every user. Thick clients usually need installation or patching on each machine, and they can read remote databases."
+ },
+ {
+  "slot": "E-8-07",
+  "exam": "E",
+  "ksa": "801",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "GET versus POST for large filters",
+  "prompt": "A web client sends a feature-service query whose filter contains a polygon with thousands of vertices. Which statement correctly compares sending it with HTTP GET versus HTTP POST?",
+  "options": [
+   "GET carries its parameters in the request body, so it has no practical size limit for large polygons",
+   "GET responses can never be cached by any browser, whereas POST responses are always cached by default",
+   "POST encrypts its parameters by itself, whereas GET sends them as readable text even over HTTPS",
+   "POST carries the parameters in the request body, avoiding URL length limits that can break a long GET"
+  ],
+  "explanation": "GET places parameters in the URL, and servers, proxies and browsers limit URL length, so a very long polygon can fail; POST sends the filter in the body. HTTPS, not the POST method, provides encryption, and GET parameters are protected by HTTPS equally.",
+  "answer": 3
+ },
+ {
+  "slot": "E-8-08",
+  "exam": "E",
+  "ksa": "802",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Key-based lookup data structure",
+  "prompt": "A script must quickly look up a county name from its five-digit county code. Which data structure is MOST suitable?",
+  "options": [
+   "A dictionary that maps each code to its county name",
+   "A tuple of county names stored in alphabetical order by name",
+   "A set that contains only the county codes, in no particular order",
+   "A single long string that joins together all of the county names"
+  ],
+  "answer": 0,
+  "explanation": "A dictionary (key-value mapping) retrieves a value directly from its key. A set holds the codes but no names, and a tuple or string would require searching or parsing."
+ },
+ {
+  "slot": "E-8-09",
+  "exam": "E",
+  "ksa": "803",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of interface wireframes",
+  "prompt": "What is the main purpose of creating wireframes or mockups early in the development of a web mapping application?",
+  "options": [
+   "To measure how the server performs under heavy user load",
+   "To generate the final production code automatically",
+   "To show the planned layout so users can give feedback before coding begins",
+   "To define the database schema for all feature classes"
+  ],
+  "answer": 2,
+  "explanation": "Wireframes are low-cost sketches of the interface that let stakeholders react to layout and functions before development effort is spent. Load measurement and schema design are separate activities."
+ },
+ {
+  "slot": "E-8-10",
+  "exam": "E",
+  "ksa": "801",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Blocked HTTP layer on an HTTPS page",
+  "prompt": "A county publishes a web map page over HTTPS. The page adds a partner agency's WMS layer using a URL that begins with http://. The same layer loads in a desktop GIS, but in browsers it never appears and the console reports a mixed-content error. What is the MOST likely cause and best fix?",
+  "options": [
+   "The service lacks EPSG:3857 support, so the layer should be reprojected to EPSG:4326 in the page",
+   "Browsers block insecure content on secure pages, so an HTTPS endpoint should be used for the WMS",
+   "The WMS request is timing out, so the timeout in the page code should be increased",
+   "The service omits CORS headers, so the partner should add them to the HTTP endpoint"
+  ],
+  "answer": 1,
+  "explanation": "A secure page that requests resources over plain http:// triggers mixed-content blocking (and where a browser tries to upgrade the request, an endpoint without HTTPS still fails); the fix is to use the service's HTTPS endpoint. CORS headers on an HTTP endpoint would not lift mixed-content blocking, and desktop success rules out a service fault."
+ },
+ {
+  "slot": "E-8-11",
+  "exam": "E",
+  "ksa": "802",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Validating volunteer CSV coordinates",
+  "prompt": "A Python script reads a CSV of field observations supplied by volunteers and builds point features. Some rows have blank coordinates, and others have latitudes such as 450. Which practices are APPROPRIATE? Select all that apply.",
+  "options": [
+   "Check that latitude falls within -90 to 90 and longitude within -180 to 180",
+   "Clamp out-of-range latitudes such as 450 to 90 so that every row still creates a point",
+   "Log rows that fail validation to a rejects report for follow-up instead of dropping them silently",
+   "Validate only the first 100 rows, since later rows are likely to be formatted the same way"
+  ],
+  "answers": [
+   0,
+   2
+  ],
+  "explanation": "Range checks catch impossible values such as 450, and a rejects report keeps failures visible so they can be corrected at the source. Clamping silently invents a coordinate, and checking only a sample lets bad rows reach the output."
+ },
+ {
+  "slot": "F-8-01",
+  "exam": "F",
+  "ksa": "801",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Handling a 307 redirect on POST",
+  "prompt": "Step 1: A client sends POST https://api.example.org/obs with a JSON body describing a new observation.\nStep 2: The server replies 307 Temporary Redirect with Location: https://api2.example.org/obs.\nStep 3: The client must now act on the redirect.\nWhich handling BEST preserves the client's intent?",
+  "options": [
+   "Send a GET to the new Location without the body, since every redirect changes POST into GET",
+   "Treat the 307 as a failure and report to the user that the observation was never created",
+   "Cache the new Location as the permanent address and skip the original URL in later requests",
+   "Re-send the same POST with the same body to the new Location, since 307 preserves method and body"
+  ],
+  "answer": 3,
+  "explanation": "A 307 tells the client to repeat the identical request, same method and body, at the temporary Location. Only some older 301/302 handling converts POST to GET, and 307 is temporary, so the new address should not be cached as permanent.",
+  "reference": "https://www.rfc-editor.org/rfc/rfc9110"
+ },
+ {
+  "slot": "F-8-02",
+  "exam": "F",
+  "ksa": "802",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Tracing a closed-ring vertex average",
+  "prompt": "pts = [(0, 0), (6, 0), (6, 6), (0, 6), (0, 0)]\ncx = sum(p[0] for p in pts) / len(pts)\ncy = sum(p[1] for p in pts) / len(pts)\nprint(cx, cy)\n\nThe list stores a closed square ring whose last vertex repeats the first. What does the script print?",
+  "options": [
+   "3.0 3.0",
+   "2.4 2.4",
+   "2.4 3.0",
+   "3.0 2.4"
+  ],
+  "explanation": "The x values sum to 0+6+6+0+0 = 12 and the y values to 0+0+6+6+0 = 12, and len(pts) is 5, so both averages are 12/5 = 2.4. The repeated closing vertex is counted twice, which is why the result is not the square's center (3.0, 3.0).",
+  "answer": 1
+ },
+ {
+  "slot": "F-8-03",
+  "exam": "F",
+  "ksa": "803",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Recognizing test-driven development",
+  "prompt": "A developer follows this workflow for each new function in a parcel-area tool:\nStep 1: Write a test that calls the function with a known input and expected area; run it and watch it fail.\nStep 2: Write only enough code to make the test pass.\nStep 3: Clean up the code and re-run the tests.\nWhich development approach is this, and what is its main benefit?",
+  "options": [
+   "Test-driven development; expected behavior is defined first and later changes are checked",
+   "Waterfall development; each phase is completed fully before the next phase begins",
+   "Rapid prototyping; a throwaway model is built and then discarded after the demonstration",
+   "User acceptance testing; end users approve the finished system just before release"
+  ],
+  "answer": 0,
+  "explanation": "Writing a failing test first, then minimal code, then refactoring is test-driven development; the tests specify behavior and guard later changes. Acceptance testing and waterfall do not work at this function-by-function level."
+ },
+ {
+  "slot": "F-8-04",
+  "exam": "F",
+  "ksa": "801",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Interpreting a WMS GetFeatureInfo request",
+  "prompt": "A client previously requested an 800 x 600 pixel WMS GetMap image and now sends:\nGET /wms?service=WMS&version=1.3.0&request=GetFeatureInfo&layers=wells&query_layers=wells&crs=EPSG:3857&bbox=-13650000,5700000,-13610000,5730000&width=800&height=600&i=400&j=300&info_format=text/plain\nWhat does the server return?",
+  "options": [
+   "A new map image of the wells layer centered on pixel 400, 300",
+   "The full attribute table of every feature in the wells layer",
+   "Text describing the wells feature(s) found at column 400, row 300 of that image",
+   "The bounding box coordinates converted into EPSG:4326"
+  ],
+  "answer": 2,
+  "explanation": "GetFeatureInfo asks about the map location identified by pixel (i, j) within the same bbox and image size as a GetMap request, and returns attribute information for features there. It does not return an image or the whole table.",
+  "reference": "https://www.ogc.org/standards/wms/"
+ },
+ {
+  "slot": "F-8-05",
+  "exam": "F",
+  "ksa": "802",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Tracing a polyline length loop",
+  "prompt": "A developer wants the full length of a line stored as vertex pairs:\npts = [(0, 0), (3, 4), (3, 10), (9, 18)]\ntotal = 0\nfor i in range(1, len(pts) - 1):\n    dx = pts[i + 1][0] - pts[i][0]\n    dy = pts[i + 1][1] - pts[i][1]\n    total += (dx ** 2 + dy ** 2) ** 0.5\nprint(total)\nWhat does the script print?",
+  "options": [
+   "21.0",
+   "16.0",
+   "10.0",
+   "It raises an IndexError"
+  ],
+  "answer": 1,
+  "explanation": "The loop starts at i = 1 and stops before the last index, so the first segment (0,0)-(3,4), length 5, is skipped. It adds 6.0 for (3,4)-(3,10) and 10.0 for (3,10)-(9,18), printing 16.0; the full length of 21.0 needs range(len(pts) - 1)."
+ },
+ {
+  "slot": "F-8-06",
+  "exam": "F",
+  "ksa": "803",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Unit testing compared with integration testing",
+  "prompt": "Which statement is TRUE when comparing unit tests and integration tests for a GIS web application?",
+  "options": [
+   "Unit tests check one function in isolation; integration tests check that parts such as the app and database work together",
+   "Unit tests check the whole system with real users; integration tests check single functions only",
+   "Integration tests are unnecessary when every unit test passes, since passing units guarantee a working whole system",
+   "Unit tests require a production database, whereas integration tests run without any external components"
+  ],
+  "answer": 0,
+  "explanation": "Unit tests isolate a small piece of code, while integration tests verify the interfaces between components. Passing unit tests do not prove components cooperate correctly, so integration testing is still needed."
+ },
+ {
+  "slot": "F-8-07",
+  "exam": "F",
+  "ksa": "801",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "WebSocket compared with HTTP polling",
+  "prompt": "A dispatch dashboard must show vehicle positions that change every few seconds. How does a WebSocket connection compare with repeated HTTP polling for this use?",
+  "options": [
+   "WebSocket requires the client to open a new connection for every update, just as polling does",
+   "Polling lets the server push updates to the client without the client sending any request",
+   "WebSocket can carry only raster images and cannot transmit coordinate data",
+   "WebSocket keeps one persistent connection so the server can push updates without repeated requests"
+  ],
+  "answer": 3,
+  "explanation": "A WebSocket stays open and allows the server to send updates as they occur, avoiding the overhead of repeated requests. Polling is client-initiated, and WebSocket messages can carry any data, including coordinates."
+ },
+ {
+  "slot": "F-8-08",
+  "exam": "F",
+  "ksa": "802",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Choosing a logical operator",
+  "prompt": "A script must select parcels whose land use is 'residential' and whose area exceeds 500 square meters. Which logical operator should join the two conditions?",
+  "options": [
+   "OR, which is true when either condition holds",
+   "AND, which is true only when both conditions hold",
+   "NOT, which reverses the result of one condition",
+   "XOR, which is true when exactly one condition holds"
+  ],
+  "answer": 1,
+  "explanation": "Both criteria must be satisfied for a parcel to be selected, which is the AND operator. OR would also select non-residential large parcels and small residential ones."
+ },
+ {
+  "slot": "F-8-09",
+  "exam": "F",
+  "ksa": "803",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Front end of a web mapping application",
+  "prompt": "Which statement BEST describes the front end of a web mapping application?",
+  "options": [
+   "The interface code in the browser that displays the map and handles input",
+   "The server software that stores the data and runs the spatial queries for every request",
+   "The database tables that hold the feature geometries and attributes used by the map",
+   "The network firewall that filters traffic before it reaches the application server"
+  ],
+  "answer": 0,
+  "explanation": "The front end is the client-side interface, typically HTML, CSS and JavaScript in the browser. Data storage and query processing belong to the back end."
+ },
+ {
+  "slot": "F-8-10",
+  "exam": "F",
+  "ksa": "801",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Long-running geoprocessing request timeouts",
+  "prompt": "A web app calls a server endpoint for a drive-time analysis that takes about four minutes. A gateway closes any HTTP request after 60 seconds, so users see an error even though the server finishes the job. Which redesign is BEST?",
+  "options": [
+   "Raise the browser timeout to ten minutes and keep using a single synchronous request",
+   "Have the client resend the request every minute until one of them returns a result",
+   "Change the request from POST to GET so that the gateway allows it more time",
+   "Submit a job, receive a 202 with a status URL, poll that URL, then fetch the result"
+  ],
+  "answer": 3,
+  "explanation": "An asynchronous job pattern returns quickly with 202 Accepted and a status location, so no single request outlives the gateway limit. Resending requests risks duplicate jobs, and changing the method does not alter the gateway timeout.",
+  "reference": "https://www.rfc-editor.org/rfc/rfc9110"
+ },
+ {
+  "slot": "F-8-11",
+  "exam": "F",
+  "ksa": "802",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Speeding up bulk geocoding scripts",
+  "prompt": "A Python script geocodes 20,000 addresses by calling a web geocoding API one at a time and takes many hours. The list contains many repeated addresses. Which changes would likely reduce run time while respecting the provider's terms? Select all that apply.",
+  "options": [
+   "Use the provider's batch endpoint, if offered, to send many addresses per request",
+   "Rotate several free API keys so that the per-key rate limit is never reached",
+   "Rewrite the loop as a list comprehension, since shorter code makes the requests run faster",
+   "Geocode each distinct address once and reuse that result for its duplicate rows"
+  ],
+  "answers": [
+   0,
+   3
+  ],
+  "explanation": "Batching cuts per-request overhead and de-duplicating avoids repeat calls, both within the provider's limits. Rotating keys to evade limits breaches the terms, and a list comprehension does not change the network wait that dominates run time."
+ }
+]

@@ -1,0 +1,590 @@
+[
+ {
+  "slot": "E-3-01",
+  "exam": "E",
+  "ksa": "301",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Identifying a classification method from breaks",
+  "prompt": "In the diagram, twelve values are plotted on a number line, the mean is marked, and a mapmaker has set two class breaks (dashed lines) to create three classes. Which classification method MOST likely produced these breaks?",
+  "options": [
+   "Quantile classification",
+   "Natural breaks (Jenks) classification",
+   "Equal interval classification",
+   "Standard deviation (mean-centered) classification"
+  ],
+  "answer": 1,
+  "explanation": "The breaks sit in the two large gaps between clusters, giving classes of 5, 4 and 3 values. Standard deviation breaks would be spaced symmetrically around the mean (15.75), but these lie 7.75 below and 10.75 above it. Quantile would give 4/4/4 (breaks near 5.5 and 12.5), and equal interval on 2-42 would break at 15.3 and 28.7, cutting through the clusters.",
+  "figure": "<svg viewBox='0 0 520 230' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='230' fill='#fff'/><text x='260' y='22' text-anchor='middle' font-family='sans-serif' font-size='14' fill='#222'>Twelve values on a number line, split into three classes</text><line x1='30' y1='110' x2='490' y2='110' stroke='#222' stroke-width='1.5'/><g stroke='#222'><line x1='30' y1='106' x2='30' y2='114'/><line x1='130' y1='106' x2='130' y2='114'/><line x1='230' y1='106' x2='230' y2='114'/><line x1='330' y1='106' x2='330' y2='114'/><line x1='430' y1='106' x2='430' y2='114'/></g><g font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'><text x='30' y='128'>0</text><text x='130' y='128'>10</text><text x='230' y='128'>20</text><text x='330' y='128'>30</text><text x='430' y='128'>40</text></g><g fill='#9ecae1' stroke='#222'><circle cx='50' cy='100' r='4'/><circle cx='60' cy='100' r='4'/><circle cx='70' cy='100' r='4'/><circle cx='80' cy='100' r='4'/><circle cx='90' cy='100' r='4'/><circle cx='130' cy='100' r='4'/><circle cx='140' cy='100' r='4'/><circle cx='150' cy='100' r='4'/><circle cx='160' cy='100' r='4'/><circle cx='430' cy='100' r='4'/><circle cx='440' cy='100' r='4'/><circle cx='450' cy='100' r='4'/></g><g stroke='#222' stroke-width='1.5' stroke-dasharray='5,4'><line x1='110' y1='62' x2='110' y2='122'/><line x1='295' y1='62' x2='295' y2='122'/></g><g font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle'><text x='110' y='56'>Break 1</text><text x='295' y='56'>Break 2</text><text x='70' y='164'>Class 1</text><text x='70' y='180'>5 values</text><text x='145' y='164'>Class 2</text><text x='145' y='180'>4 values</text><text x='440' y='164'>Class 3</text><text x='440' y='180'>3 values</text><text x='260' y='215' font-size='12'>Values: 2, 3, 4, 5, 6, 10, 11, 12, 13, 40, 41, 42</text></g><g fill='none' stroke='#222'><path d='M45 142 V148 H95 V142'/><path d='M125 142 V148 H165 V142'/><path d='M425 142 V148 H455 V142'/></g><path d='M187.5 95 l-5 -9 h10 z' fill='#222'/><text x='187.5' y='80' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#222'>Mean 15.75</text></svg>"
+ },
+ {
+  "slot": "E-3-02",
+  "exam": "E",
+  "ksa": "302",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Point label placement for a town",
+  "prompt": "The diagram shows four candidate positions (1 to 4) for the name label of Marlow, an inland town marked by the black dot, with a highway running through it and a river passing just south of it. Which position BEST follows standard cartographic practice for placing the label of a point symbol?",
+  "options": [
+   "Position 1",
+   "Position 2",
+   "Position 3",
+   "Position 4"
+  ],
+  "answer": 2,
+  "explanation": "Position 3 is the preferred upper-right position, it is unambiguously tied to the dot, and it overlaps no line. Positions 1 and 2 lie on the highway and position 4 covers the river; labels should not overlap other map features, and same-line or below placements are less preferred anyway.",
+  "figure": "<svg viewBox='0 0 520 340' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='340' fill='#fff'/><rect x='20' y='20' width='480' height='300' fill='#f3ead2' stroke='#222' stroke-width='1.5'/><path d='M20,290 C100,282 190,240 258,198 S400,215 500,262' fill='none' stroke='#5b9bd5' stroke-width='5'/><line x1='20' y1='170' x2='500' y2='170' stroke='#777' stroke-width='3'/><circle cx='260' cy='170' r='5' fill='#222'/><rect x='196' y='161' width='56' height='18' fill='none' stroke='#333' stroke-dasharray='3,2'/><text x='224' y='174' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>Marlow</text><rect x='268' y='161' width='56' height='18' fill='none' stroke='#333' stroke-dasharray='3,2'/><text x='296' y='174' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>Marlow</text><rect x='268' y='142' width='56' height='18' fill='none' stroke='#333' stroke-dasharray='3,2'/><text x='296' y='155' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>Marlow</text><rect x='232' y='181' width='56' height='18' fill='none' stroke='#333' stroke-dasharray='3,2'/><text x='260' y='194' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>Marlow</text><circle cx='176' cy='170' r='8' fill='#fff' stroke='#222'/><text x='176' y='174' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>1</text><circle cx='344' cy='170' r='8' fill='#fff' stroke='#222'/><text x='344' y='174' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>2</text><circle cx='344' cy='151' r='8' fill='#fff' stroke='#222'/><text x='344' y='155' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>3</text><circle cx='308' cy='190' r='8' fill='#fff' stroke='#222'/><text x='308' y='194' font-family='sans-serif' font-size='12' fill='#222' text-anchor='middle'>4</text><text x='60' y='162' font-family='sans-serif' font-size='13' fill='#222' font-style='italic'>Highway</text><text x='420' y='250' font-family='sans-serif' font-size='13' fill='#222' font-style='italic'>River</text></svg>"
+ },
+ {
+  "slot": "E-3-03",
+  "exam": "E",
+  "ksa": "303",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Reading a closed depression on contours",
+  "prompt": "In the diagram, point P lies inside the innermost closed contour. Contours are labeled in meters, the contour interval is 10 m, and no other contour lines are drawn. Which statement about the elevation of P is correct?",
+  "options": [
+   "It is above 370 m and below 380 m",
+   "It is above 380 m and below 390 m",
+   "It is exactly 380 m, because P is inside the 380 m line",
+   "It is above 400 m and below 410 m"
+  ],
+  "answer": 0,
+  "explanation": "Labels decrease inward (400, 390, 380), so the closed contours outline a depression. With a 10 m interval and no 370 m contour inside the 380 m line, P must be below 380 m but above 370 m.",
+  "figure": "<svg viewBox='0 0 520 310' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='310' fill='#fff'/><text x='260' y='24' text-anchor='middle' font-family='sans-serif' font-size='14' fill='#222'>Contour interval = 10 m (labels in meters)</text><ellipse cx='260' cy='180' rx='200' ry='120' fill='#f2f2e6' stroke='#333' stroke-width='1.5'/><ellipse cx='260' cy='180' rx='130' ry='78' fill='#e8e8d8' stroke='#333' stroke-width='1.5'/><ellipse cx='260' cy='180' rx='60' ry='36' fill='#dcdcc8' stroke='#333' stroke-width='1.5'/><g fill='#fff'><rect x='243' y='52' width='34' height='16'/><rect x='243' y='94' width='34' height='16'/><rect x='243' y='136' width='34' height='16'/></g><g font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle'><text x='260' y='65'>400</text><text x='260' y='107'>390</text><text x='260' y='149'>380</text></g><circle cx='260' cy='185' r='4' fill='#222'/><text x='272' y='190' font-family='sans-serif' font-size='14' fill='#222'>P</text></svg>"
+ },
+ {
+  "slot": "E-3-04",
+  "exam": "E",
+  "ksa": "304",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Apparent slope under vertical exaggeration",
+  "prompt": "A 3D scene displays terrain with a vertical exaggeration of 2. A hillside whose true slope is 25 degrees is shown in the scene. At about what angle will the hillside appear?",
+  "options": [
+   "13 degrees",
+   "25 degrees",
+   "43 degrees",
+   "50 degrees"
+  ],
+  "answer": 2,
+  "explanation": "Exaggeration multiplies rise but not run, so the apparent tangent doubles: tan 25 = 0.466, x 2 = 0.933, and arctan(0.933) is about 43 degrees. Doubling the angle (50 degrees) is the tempting error because angles do not scale linearly; 13 degrees comes from dividing instead of multiplying."
+ },
+ {
+  "slot": "E-3-05",
+  "exam": "E",
+  "ksa": "301",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Density class after unit conversion",
+  "prompt": "A tract has 6,600 residents on 12 km2. A choropleth map of population density uses these legend classes in persons per square mile: under 500; 500 to 1,000; 1,000 to 1,500; over 1,500. Use 1 mi2 = 2.59 km2. In which class is the tract shaded?",
+  "options": [
+   "Under 500 persons per mi2",
+   "500 to 1,000 persons per mi2",
+   "1,000 to 1,500 persons per mi2",
+   "Over 1,500 persons per mi2"
+  ],
+  "answer": 2,
+  "explanation": "Density is 6,600 / 12 = 550 persons per km2. Converting to square miles multiplies by 2.59 (a mi2 is larger): 550 x 2.59 = 1,424.5, which is in the 1,000 to 1,500 class. Using 550 directly would wrongly give 500 to 1,000."
+ },
+ {
+  "slot": "E-3-06",
+  "exam": "E",
+  "ksa": "302",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Graticule versus reference grid",
+  "prompt": "A map layout will show both a graticule and a projected reference grid (such as UTM grid lines). Which statement correctly distinguishes them?",
+  "options": [
+   "A graticule has evenly spaced lines in projected meters, while a reference grid always follows meridians and parallels on the map",
+   "A reference grid can only be drawn on a globe, while a graticule is drawn only on flat maps in a projected coordinate system",
+   "The two are identical on any projection and differ only in the units used to label the lines on the map",
+   "A graticule shows meridians and parallels, which may appear curved, while a reference grid has evenly spaced lines in map units"
+  ],
+  "answer": 3,
+  "explanation": "A graticule is built from lines of latitude and longitude, which curve or converge on many projections. A reference grid is a set of evenly spaced lines in projected map coordinates, so it forms a square mesh."
+ },
+ {
+  "slot": "E-3-07",
+  "exam": "E",
+  "ksa": "303",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Hypsometric tints versus contour lines",
+  "prompt": "Which statement BEST compares hypsometric (layer) tints with contour lines for representing terrain on a map?",
+  "options": [
+   "Tints show general elevation zones at a glance, while contours let readers estimate elevations and slope steepness",
+   "Tints give the exact elevation at every location, while contours show only broad elevation zones for the whole map",
+   "Contours need a light source direction to be drawn, while tints do not use any elevation data at all in their design",
+   "Tints and contours convey the same information, but tints can only be printed in a single gray hue on paper maps"
+  ],
+  "answer": 0,
+  "explanation": "Tints classify elevation into colored bands, so they give a quick regional impression but not precise values. Contours trace equal elevation, so readers can interpolate heights and judge slope from line spacing."
+ },
+ {
+  "slot": "E-3-08",
+  "exam": "E",
+  "ksa": "304",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Draping imagery over terrain",
+  "prompt": "In a 3D scene, what does draping an orthophoto over a digital elevation model accomplish?",
+  "options": [
+   "It converts the image's pixel values into elevation values for the terrain surface",
+   "It permanently reprojects the elevation model into the image's coordinate system and grid",
+   "It replaces the elevation model's cell size with the image's pixel size",
+   "It displays the image on the terrain surface so imagery and relief appear together"
+  ],
+  "answer": 3,
+  "explanation": "Draping texture-maps the image onto the 3D surface, so the visible colors come from the image while the shape comes from the elevation model. It does not change either dataset's values, projection, or resolution."
+ },
+ {
+  "slot": "E-3-09",
+  "exam": "E",
+  "ksa": "301",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Rainbow ramps for sequential data",
+  "prompt": "A designer proposes a full-spectrum rainbow color ramp for a continuous sequential variable such as median household income. What is the MOST significant cartographic problem with this choice?",
+  "options": [
+   "Rainbow ramps can be displayed on screens but cannot be reproduced on any printing press",
+   "Hue steps have no intuitive low-to-high order and uneven lightness, so magnitudes are hard to judge",
+   "Rainbow ramps always need a diverging midpoint to be legible, which income data cannot supply",
+   "Readers cannot tell more than two hues apart on a single thematic map, whatever the lightness"
+  ],
+  "answer": 1,
+  "explanation": "Ordered data are best shown with a ramp in which lightness changes steadily. A rainbow has no natural order of hues and its perceived brightness jumps unevenly, so equal data differences look unequal."
+ },
+ {
+  "slot": "E-3-10",
+  "exam": "E",
+  "ksa": "302",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Figure-ground relationship",
+  "prompt": "In map design, what does the figure-ground relationship describe?",
+  "options": [
+   "How clearly the mapped subject stands out from its background",
+   "The ratio between a distance on the map and the same distance on the ground",
+   "The balance of map elements within the margins of the layout",
+   "The order in which layers are drawn from bottom to top in the layout"
+  ],
+  "answer": 0,
+  "explanation": "Figure-ground is the visual separation of the thematic subject (figure) from the base map and background (ground), achieved with contrast, color, and line weight. Balance and draw order are separate design concerns."
+ },
+ {
+  "slot": "E-3-11",
+  "exam": "E",
+  "ksa": "303",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Index contours",
+  "prompt": "What is an index contour on a topographic map?",
+  "options": [
+   "The contour that marks the highest elevation of all those shown on the map sheet",
+   "A dashed line showing where elevations are uncertain or estimated",
+   "A heavier, labeled contour drawn at regular multiples of the contour interval",
+   "A line connecting points that have the same slope steepness across the sheet"
+  ],
+  "answer": 2,
+  "explanation": "Index contours are bolder lines, typically every fifth contour, that carry elevation labels so readers can count the intermediate contours. Dashed lines are supplementary or approximate contours, a different symbol."
+ },
+ {
+  "slot": "E-3-12",
+  "exam": "E",
+  "ksa": "304",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Tower sight-line analysis in a 3D scene",
+  "prompt": "A city planner must decide whether a proposed 60 m tower would block the sight line from a downtown plaza to a historic dome. Many existing buildings stand between the two. Which approach is BEST?",
+  "options": [
+   "Run a viewshed from the plaza on a bare-earth DEM and check whether the dome's cell is visible",
+   "Buffer the tower footprint by its height in 2D and check whether the buffer reaches the dome",
+   "Calculate slope and aspect of the terrain beneath the tower and under the dome to compare them",
+   "Run a 3D line-of-sight check in a scene that includes the existing buildings and the tower"
+  ],
+  "answer": 3,
+  "explanation": "Blocking depends on the heights of everything along the line, so the analysis needs a 3D scene with existing buildings and the proposed tower. A bare-earth DEM ignores the buildings, and a 2D buffer or slope analysis does not test a sight line."
+ },
+ {
+  "slot": "E-3-13",
+  "exam": "E",
+  "ksa": "301",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Overplotting of millions of points",
+  "prompt": "A city's open-data portal holds 2 million taxi pick-up points. At city scale the point map is a solid blotch, and the agency wants readers to see where pick-up density is highest. Which approach is BEST?",
+  "options": [
+   "Aggregate pick-ups into hexagonal bins and shade each bin by count",
+   "Shrink every point to one pixel and keep a single color so that the overall extent still shows",
+   "Color each pick-up by the fare paid on that trip using a rainbow ramp",
+   "Keep every point but enlarge the symbols and add a drop shadow to each"
+  ],
+  "answer": 0,
+  "explanation": "Binning turns overplotted points into a density surface that can be classified and read; the bin size changes the apparent pattern, so it should be stated on the map. Single pixels, fare colors, or larger symbols still overplot and do not show density."
+ },
+ {
+  "slot": "E-3-14",
+  "exam": "E",
+  "ksa": "302",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Label hierarchy on a road map",
+  "prompt": "A regional road map labels every city in the same size and weight of type, so readers cannot tell the state capital from a small village. Which change BEST applies cartographic hierarchy?",
+  "options": [
+   "Set every city name in bold capital letters so that none of them is overlooked",
+   "Vary type size and weight by city importance, such as a population rank",
+   "Reduce every label to the smallest legible size to free up map space",
+   "Keep one size but add a halo to every label so that all names are equally prominent"
+  ],
+  "answer": 1,
+  "explanation": "Visual hierarchy means more important features get more prominent type. Scaling size and weight by rank lets readers sort places at a glance, while making all labels alike (bold, small, or haloed) preserves the flat look."
+ },
+ {
+  "slot": "E-3-15",
+  "exam": "E",
+  "ksa": "303",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Jagged contours from a lidar DEM",
+  "prompt": "A 1 m lidar DEM is used to generate 2 ft contours for a 1:24,000 map. The lines come out jagged and cluttered with tiny closed loops. Which is the BEST way to improve legibility?",
+  "options": [
+   "Keep the DEM as it is and thicken the contour lines until the small loops merge together",
+   "Export the map at a higher print resolution so the small loops can be told apart",
+   "Smooth or resample the DEM to suit the map scale, then derive contours at a suitable interval",
+   "Convert the contour lines to polygons and dissolve them by elevation value on the map"
+  ],
+  "answer": 2,
+  "explanation": "Very fine surface detail is noise at 1:24,000. Generalizing the surface (smoothing or resampling) and choosing an interval suited to the scale yields clean contours. Thickening lines, raising print resolution, or dissolving polygons does not remove the detail."
+ },
+ {
+  "slot": "E-3-16",
+  "exam": "E",
+  "ksa": "304",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Reliable public 3D scene practices",
+  "prompt": "A city will publish an interactive 3D scene of a proposed stadium for public comment. Which practices will improve the scene's reliability and interpretability? Select all that apply.",
+  "options": [
+   "Render the stadium with richer textures than its surroundings so that it stands out",
+   "State any vertical exaggeration applied to the terrain and models in the scene",
+   "Remove the surrounding buildings so the proposal is the only object in view",
+   "Use a fixed sun angle and report the date and time it represents when shadows are shown"
+  ],
+  "answers": [
+   1,
+   3
+  ],
+  "explanation": "Disclosing vertical exaggeration and the date and time behind shadows keeps the scene honest and checkable. Richer textures on only the proposal bias judgment, and removing the context buildings hides the scale relationships reviewers need."
+ },
+ {
+  "slot": "F-3-01",
+  "exam": "F",
+  "ksa": "301",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Equal intervals on skewed data",
+  "prompt": "The diagram shows a histogram of the rates for 50 counties, already divided by the equal-interval class breaks planned for a choropleth map. What is the MOST likely effect on the finished map?",
+  "options": [
+   "Each class will cover about ten counties, so the map will look evenly shaded across all five colors used",
+   "The two darkest classes will hold most counties, so the map will look uniformly dark in tone overall",
+   "Most counties will share the lightest class, hiding their differences while a few outliers stand out",
+   "Small differences among most counties will be spread across all classes, so they look exaggerated here"
+  ],
+  "answer": 2,
+  "explanation": "The histogram shows 38 of 50 counties (76 percent) in the 0 to 20 class, with only 5 across the top three classes. Equal intervals on skewed data leave the majority nearly one shade; quantiles or natural breaks would separate them.",
+  "figure": "<svg viewBox='0 0 520 260' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='260' fill='#fff'/><text x='260' y='22' text-anchor='middle' font-family='sans-serif' font-size='14' fill='#222'>Rates for 50 counties, equal-interval classes</text><line x1='60' y1='200' x2='480' y2='200' stroke='#222' stroke-width='1.5'/><g stroke='#222'><rect x='70' y='48' width='70' height='152' fill='#deebf7'/><rect x='150' y='172' width='70' height='28' fill='#c6dbef'/><rect x='230' y='188' width='70' height='12' fill='#9ecae1'/><rect x='310' y='196' width='70' height='4' fill='#6baed6'/><rect x='390' y='196' width='70' height='4' fill='#3182bd'/></g><g font-family='sans-serif' font-size='13' fill='#222' text-anchor='middle'><text x='105' y='42'>38</text><text x='185' y='166'>7</text><text x='265' y='182'>3</text><text x='345' y='190'>1</text><text x='425' y='190'>1</text><text x='105' y='218'>0 to 20</text><text x='185' y='218'>20 to 40</text><text x='265' y='218'>40 to 60</text><text x='345' y='218'>60 to 80</text><text x='425' y='218'>80 to 100</text><text x='105' y='236'>Class 1</text><text x='185' y='236'>Class 2</text><text x='265' y='236'>Class 3</text><text x='345' y='236'>Class 4</text><text x='425' y='236'>Class 5</text></g><text x='20' y='44' font-family='sans-serif' font-size='12' fill='#222'>Counties</text></svg>"
+ },
+ {
+  "slot": "F-3-02",
+  "exam": "F",
+  "ksa": "302",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Labeling a long narrow lake",
+  "prompt": "The diagram shows four candidate placements (1 to 4) for the name of Lake Meridian, a long, narrow lake. Which placement BEST follows standard cartographic practice for labeling an area feature?",
+  "options": [
+   "Placement 1",
+   "Placement 2",
+   "Placement 3",
+   "Placement 4"
+  ],
+  "answer": 3,
+  "explanation": "Placement 4 sets the name inside the shoreline and along the long axis of the lake, so it reads as the lake's name. Placement 1 crosses the shore, 2 sits off the water, and 3 is parallel but outside the lake, so it reads as a separate feature.",
+  "figure": "<svg viewBox='0 0 520 340' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='340' fill='#fff'/><g transform='translate(10,10)'><rect width='240' height='155' fill='#fff' stroke='#222'/><ellipse cx='120' cy='80' rx='90' ry='26' transform='rotate(-20 120 80)' fill='#bfe0f5' stroke='#222'/><text x='120' y='85' text-anchor='middle' font-family='sans-serif' font-size='13' fill='#222'>LAKE MERIDIAN</text><circle cx='16' cy='16' r='9' fill='#fff' stroke='#222'/><text x='16' y='20' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#222'>1</text></g><g transform='translate(270,10)'><rect width='240' height='155' fill='#fff' stroke='#222'/><ellipse cx='120' cy='80' rx='90' ry='26' transform='rotate(-20 120 80)' fill='#bfe0f5' stroke='#222'/><text x='130' y='30' text-anchor='middle' font-family='sans-serif' font-size='13' fill='#222'>LAKE MERIDIAN</text><circle cx='16' cy='16' r='9' fill='#fff' stroke='#222'/><text x='16' y='20' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#222'>2</text></g><g transform='translate(10,175)'><rect width='240' height='155' fill='#fff' stroke='#222'/><ellipse cx='120' cy='80' rx='90' ry='26' transform='rotate(-20 120 80)' fill='#bfe0f5' stroke='#222'/><text x='120' y='133' text-anchor='middle' transform='rotate(-20 120 128)' font-family='sans-serif' font-size='13' fill='#222'>LAKE MERIDIAN</text><circle cx='16' cy='16' r='9' fill='#fff' stroke='#222'/><text x='16' y='20' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#222'>3</text></g><g transform='translate(270,175)'><rect width='240' height='155' fill='#fff' stroke='#222'/><ellipse cx='120' cy='80' rx='90' ry='26' transform='rotate(-20 120 80)' fill='#bfe0f5' stroke='#222'/><text x='120' y='85' text-anchor='middle' transform='rotate(-20 120 80)' font-family='sans-serif' font-size='13' fill='#222'>LAKE MERIDIAN</text><circle cx='16' cy='16' r='9' fill='#fff' stroke='#222'/><text x='16' y='20' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#222'>4</text></g></svg>"
+ },
+ {
+  "slot": "F-3-03",
+  "exam": "F",
+  "ksa": "303",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Slope and aspect from a DEM window",
+  "prompt": "The diagram shows elevations in meters for a 3 x 3 window of a DEM with 10 m cells; north is up. Which description fits the highlighted center cell?",
+  "options": [
+   "50 percent slope, facing west",
+   "25 percent slope, facing east",
+   "50 percent slope, facing east",
+   "50 degree slope, facing east"
+  ],
+  "answer": 2,
+  "explanation": "Elevation falls from 60 m on the west column to 50 m on the east column, 20 m apart: dz/dx = (50 - 60) / 20 = -0.5, so a 50 percent slope (about 27 degrees) that faces downslope, east. Aspect is the downslope direction, not the uphill side.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='260' y='28' text-anchor='middle' font-family='sans-serif' font-size='14' fill='#222'>DEM window, elevations in meters (cell size 10 m)</text><g stroke='#222' stroke-width='1.5'><rect x='100' y='60' width='70' height='70' fill='#f4f4f4'/><rect x='170' y='60' width='70' height='70' fill='#f4f4f4'/><rect x='240' y='60' width='70' height='70' fill='#f4f4f4'/><rect x='100' y='130' width='70' height='70' fill='#f4f4f4'/><rect x='170' y='130' width='70' height='70' fill='#fff3b0'/><rect x='240' y='130' width='70' height='70' fill='#f4f4f4'/><rect x='100' y='200' width='70' height='70' fill='#f4f4f4'/><rect x='170' y='200' width='70' height='70' fill='#f4f4f4'/><rect x='240' y='200' width='70' height='70' fill='#f4f4f4'/></g><g font-family='sans-serif' font-size='16' fill='#222' text-anchor='middle'><text x='135' y='100'>60</text><text x='205' y='100'>55</text><text x='275' y='100'>50</text><text x='135' y='170'>60</text><text x='205' y='170'>55</text><text x='275' y='170'>50</text><text x='135' y='240'>60</text><text x='205' y='240'>55</text><text x='275' y='240'>50</text></g><line x1='400' y1='160' x2='400' y2='110' stroke='#222' stroke-width='2'/><polygon points='400,98 392,114 408,114' fill='#222'/><text x='400' y='90' text-anchor='middle' font-family='sans-serif' font-size='15' fill='#222'>N</text></svg>"
+ },
+ {
+  "slot": "F-3-04",
+  "exam": "F",
+  "ksa": "304",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Z multiplier for units and exaggeration",
+  "prompt": "A 3D scene stores x and y coordinates in meters but building heights in feet. The scene must display a vertical exaggeration of 2 relative to true proportions. What multiplier should be applied to the stored height values? (1 ft = 0.3048 m)",
+  "options": [
+   "0.1524",
+   "0.6096",
+   "2.0",
+   "6.5617"
+  ],
+  "answer": 1,
+  "explanation": "Feet must first become meters (x 0.3048), and the exaggeration of 2 then doubles that: 0.3048 x 2 = 0.6096. A multiplier of 2.0 ignores the unit mismatch, and 6.5617 (2 x 3.2808) converts in the wrong direction."
+ },
+ {
+  "slot": "F-3-05",
+  "exam": "F",
+  "ksa": "301",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Weighted rate for merged units",
+  "prompt": "Two census tracts are merged into one unit for a choropleth. Tract X has 4,000 residents and a poverty rate of 8 percent; tract Y has 1,000 residents and a poverty rate of 28 percent. What poverty rate should the merged unit show?",
+  "options": [
+   "10 percent",
+   "12 percent",
+   "14 percent",
+   "18 percent"
+  ],
+  "answer": 1,
+  "explanation": "Weight by population: X has 4,000 x 0.08 = 320 people in poverty and Y has 1,000 x 0.28 = 280, so 600 of 5,000 = 12 percent. The simple average (8 + 28) / 2 = 18 percent ignores the very different populations."
+ },
+ {
+  "slot": "F-3-06",
+  "exam": "F",
+  "ksa": "302",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Raster versus vector basemap tiles",
+  "prompt": "A web-mapping team must choose between pre-rendered raster tiles and vector tiles for a basemap that users will restyle and view on high-density displays. Which statement is TRUE?",
+  "options": [
+   "Raster tiles can be restyled in the client without regeneration because their pixels retain feature attributes",
+   "Raster tiles stay sharp at any display density because they store feature geometry rather than pixels",
+   "Vector tiles deliver geometry and attributes, so the client can restyle them and keep lines crisp",
+   "Vector tiles are always smaller than raster tiles, whatever the density of the features inside them"
+  ],
+  "answer": 2,
+  "explanation": "Vector tiles deliver geometry and attributes that the client draws with its own style, so styling can change and lines stay sharp on any display. Raster tiles are fixed pictures; 'always smaller' is false for very dense data."
+ },
+ {
+  "slot": "F-3-07",
+  "exam": "F",
+  "ksa": "303",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Hillshade versus slope raster",
+  "prompt": "Which statement correctly compares a hillshade raster with a slope raster derived from the same DEM?",
+  "options": [
+   "Hillshade values are slope in degrees and can be used directly in suitability models",
+   "Slope values change with the sun's position, while hillshade values do not change",
+   "Both rasters change values when the illumination direction is rotated to another azimuth",
+   "Slope is a property of the terrain, while hillshade shifts with sun azimuth and altitude"
+  ],
+  "answer": 3,
+  "explanation": "Slope is computed only from the elevation surface, so it is the same whatever the viewing setup. Hillshade is a simulated brightness that depends on the chosen sun azimuth and altitude, so it is for visualization, not as a slope measure."
+ },
+ {
+  "slot": "F-3-08",
+  "exam": "F",
+  "ksa": "304",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "2.5D surface versus true 3D",
+  "prompt": "What is the key difference between a 2.5D terrain surface and true 3D geometry?",
+  "options": [
+   "A 2.5D surface holds one z value per x,y location, while true 3D can hold several at one x,y",
+   "A 2.5D surface stores time as its third dimension, while true 3D geometry stores elevation as its third value",
+   "A 2.5D surface cannot be shown in perspective views, while true 3D geometry can always be shown in them",
+   "True 3D geometry can only be stored as rasters, while 2.5D surfaces can only be stored as vector features"
+  ],
+  "answer": 0,
+  "explanation": "A terrain surface is single-valued in z, so it cannot represent overhangs, caves, or building interiors. True 3D geometry (such as multipatches or meshes) can place several z values over the same x,y. Both can be drawn in perspective."
+ },
+ {
+  "slot": "F-3-09",
+  "exam": "F",
+  "ksa": "301",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Perceptual scaling of circle symbols",
+  "prompt": "Why do some cartographers apply perceptual (Flannery) scaling to proportional circle symbols instead of strict area scaling?",
+  "options": [
+   "Strict area scaling cannot be calculated for values that are not whole numbers",
+   "Readers overestimate large circle areas, so large circles are drawn smaller than strict scaling",
+   "Readers tend to underestimate larger circle areas, so larger circles are drawn somewhat bigger",
+   "It converts counts to rates before sizing the circles, so that the map is normalized"
+  ],
+  "answer": 2,
+  "explanation": "Studies of size perception show readers judge larger circles as smaller than their true area ratio. Perceptual scaling enlarges bigger circles to compensate. It does not normalize data and applies to any numeric values."
+ },
+ {
+  "slot": "F-3-10",
+  "exam": "F",
+  "ksa": "302",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Typography for water feature names",
+  "prompt": "By cartographic convention, how are names of hydrographic features such as rivers and lakes usually set on a general reference map?",
+  "options": [
+   "In bold upright capitals colored black",
+   "In italic lettering, commonly colored blue",
+   "In outlined type matching the road color",
+   "In the same style as populated place names"
+  ],
+  "answer": 1,
+  "explanation": "Conventional typography uses italic type, usually blue, for water features so they read as a different class from upright type used for settlements and administrative names."
+ },
+ {
+  "slot": "F-3-11",
+  "exam": "F",
+  "ksa": "303",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Meaning of a DEM cell value",
+  "prompt": "In a raster digital elevation model (DEM), what does each cell value represent?",
+  "options": [
+   "An estimate of the surface elevation at the cell's location",
+   "The steepness of the ground between the cell and its neighbors",
+   "The compass direction that the cell's ground surface faces",
+   "The number of survey points that fall inside the cell"
+  ],
+  "answer": 0,
+  "explanation": "A DEM stores an elevation (z) estimate for each cell. Slope and aspect are derived products calculated from neighboring cells, not the stored values."
+ },
+ {
+  "slot": "F-3-12",
+  "exam": "F",
+  "ksa": "304",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Mapping assets across building floors",
+  "prompt": "A hospital facilities team needs to find equipment across eight floors. A single plan view stacks every floor's rooms on top of each other, which makes the map unreadable. Which solution is BEST?",
+  "options": [
+   "Give rooms and equipment a floor attribute and view them in a 3D scene or one level at a time",
+   "Flatten all floors into one 2D layer and rely on transparency to separate the overlapping rooms and items",
+   "Give each floor a different hue within the single plan view and add a legend explaining the floors",
+   "Replace the rooms with a density heat map of equipment counts for the whole building"
+  ],
+  "answer": 0,
+  "explanation": "Giving features a floor or Z attribute lets users view one level at a time or browse the stack in 3D. Flattening, hue coding, or heat maps keep the overlap or discard the locations of individual items."
+ },
+ {
+  "slot": "F-3-13",
+  "exam": "F",
+  "ksa": "301",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Dasymetric mapping for uneven population",
+  "prompt": "A county choropleth of population density looks low everywhere in a mountain county because 95 percent of residents live in one valley town, while the rest is national forest. The agency wants a surface that better reflects where people actually live. Which technique is BEST?",
+  "options": [
+   "Switch the classification from natural breaks to equal interval and keep the existing county polygons as they are",
+   "Aggregate the data to larger regions, such as the whole state, to smooth out the apparent contrast",
+   "Dasymetric mapping that reallocates county population to populated areas using land cover or buildings",
+   "Replace density with raw totals but shade the same county polygons in the same colors as before"
+  ],
+  "answer": 2,
+  "explanation": "Dasymetric mapping uses ancillary data, such as land cover or building footprints, to confine population to inhabited areas. Changing classes, enlarging units, or switching to totals leaves the uniform-density assumption within the polygon."
+ },
+ {
+  "slot": "F-3-14",
+  "exam": "F",
+  "ksa": "302",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Generalizing a coastline for a small scale",
+  "prompt": "A 1:24,000 coastline layer is placed on a 1:1,000,000 state map. Its detail clutters the map and the layer draws slowly. Which is the BEST response?",
+  "options": [
+   "Keep the detailed coastline and reduce the line width until the small details effectively disappear",
+   "Reproject the coastline to a geographic coordinate system to reduce its detail at this smaller scale",
+   "Buffer the coastline by 1 km and display only the outline of that buffer instead of the coastline",
+   "Create a simplified, smoothed version suited to the target scale that keeps the coast's main shape"
+  ],
+  "answer": 3,
+  "explanation": "Cartographic generalization (simplification and smoothing) removes detail that cannot be shown at the target scale while keeping the overall shape. Thinner lines, reprojection, and buffering do not generalize the geometry properly."
+ },
+ {
+  "slot": "F-3-15",
+  "exam": "F",
+  "ksa": "303",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "DEM vertical error versus flood increment",
+  "prompt": "A planner maps coastal flooding for a 0.5 m storm-surge increase using a 10 m DEM whose stated vertical RMSE is 1.5 m. Which statement is MOST accurate?",
+  "options": [
+   "The vertical error is three times the surge increment, so the mapped boundary is unreliable",
+   "The 10 m cell size guarantees that the 0.5 m increase is resolved on the flood map",
+   "The vertical error cancels out when the DEM is converted into flood extent polygons",
+   "The result is reliable because the RMSE is smaller than the horizontal cell size"
+  ],
+  "answer": 0,
+  "explanation": "RMSE of 1.5 m is 3 times the 0.5 m change being mapped (1.5 / 0.5), so the signal is below the elevation noise. Cell size is horizontal, so it says nothing about vertical accuracy, and errors do not cancel."
+ },
+ {
+  "slot": "F-3-16",
+  "exam": "F",
+  "ksa": "304",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Choosing 2D over 3D for parcel lookup",
+  "prompt": "A county assessor will publish parcel values on a public lookup site that residents will use on older phones and desktops. Which factors support choosing a 2D map over a 3D scene? Select all that apply.",
+  "options": [
+   "Parcel boundaries and values must be compared and measured without perspective distortion",
+   "A 3D scene cannot display attribute values such as parcel value in any form",
+   "Older devices may lack the graphics capacity to render a 3D scene smoothly",
+   "A 2D map removes the need for a defined coordinate system for the parcel data"
+  ],
+  "answers": [
+   0,
+   2
+  ],
+  "explanation": "Plan views keep a consistent scale for measuring and comparing parcels, and they run on modest hardware. 3D scenes can display attributes, and a 2D map still needs a coordinate system."
+ }
+]

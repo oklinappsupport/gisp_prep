@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS profiles (key TEXT PRIMARY KEY, name TEXT NOT NULL, revision INTEGER NOT NULL, state TEXT NOT NULL, updated TEXT);
+CREATE TABLE IF NOT EXISTS sessions (token TEXT PRIMARY KEY, key TEXT NOT NULL, name TEXT NOT NULL, expires INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS sessions_expires ON sessions (expires);
+CREATE TABLE IF NOT EXISTS history (key TEXT NOT NULL, revision INTEGER NOT NULL, state TEXT NOT NULL, updated TEXT, PRIMARY KEY (key, revision));

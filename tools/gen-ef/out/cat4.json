@@ -1,0 +1,663 @@
+[
+ {
+  "slot": "E-4-01",
+  "exam": "E",
+  "ksa": "401",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Identifying a digitizing connectivity error",
+  "prompt": "In the diagram, line A was digitized to meet line B at a road intersection, and both lines are intended to be part of one routable network. Which statement correctly names the error shown and its consequence?",
+  "options": [
+   "Overshoot: A extends past B, leaving a dangling stub that creates a false node on the road centerline",
+   "Undershoot: A stops short of B, so the two lines share no node and network tracing cannot pass from A to B",
+   "Sliver: A and B enclose a narrow polygon with no real-world meaning, which inflates area totals in the layer",
+   "Duplicate vertex: A repeats a vertex near its end, which reverses the direction of travel along that line"
+  ],
+  "answer": 1,
+  "explanation": "The last vertex of A lies short of B, leaving a gap at the intended junction, which is an undershoot; without a shared node the network is disconnected there. An overshoot would show A crossing beyond B, which the diagram does not show.",
+  "figure": "<svg viewBox=\"0 0 520 300\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"#ffffff\"/><line x1=\"40\" y1=\"170\" x2=\"480\" y2=\"170\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"48\" y=\"195\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Line B (road centerline)</text><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"148\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"272\" y=\"70\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Line A (side street)</text><circle cx=\"260\" cy=\"148\" r=\"5\" fill=\"#ffd9d9\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"272\" y=\"146\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">last vertex of A</text><circle cx=\"260\" cy=\"170\" r=\"14\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"280\" y=\"232\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">dashed circle = intended junction on B</text><line x1=\"238\" y1=\"148\" x2=\"238\" y2=\"170\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"233\" y1=\"148\" x2=\"243\" y2=\"148\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"233\" y1=\"170\" x2=\"243\" y2=\"170\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"202\" y=\"163\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">gap</text></svg>"
+ },
+ {
+  "slot": "E-4-02",
+  "exam": "E",
+  "ksa": "402",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Interpreting a GNSS sky plot",
+  "prompt": "The diagram is a sky plot of the five satellites tracked by a GNSS receiver at the center during a field data collection session. Which is the MOST likely implication for the position solution at this time?",
+  "options": [
+   "Geometry is strong because five satellites exceed the four required, so DOP is not a concern here",
+   "Geometry is strong because the satellites are spread across a mix of elevations, which always gives low DOP",
+   "Geometry is weak (high DOP): the satellites cluster in one sector, so the opposite direction is poorly constrained",
+   "Geometry cannot be judged from satellite directions, since only the number of satellites controls DOP"
+  ],
+  "answer": 2,
+  "explanation": "Satellite geometry depends on how widely the satellites are spread in azimuth and elevation, and here all five lie in the north-east sector, which gives a high DOP and weak constraint toward the south-west. A count above four does not guarantee good geometry.",
+  "figure": "<svg viewBox=\"0 0 520 320\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"320\" fill=\"#ffffff\"/><circle cx=\"200\" cy=\"160\" r=\"130\" fill=\"#f4f4f4\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"160\" r=\"86.7\" fill=\"none\" stroke=\"#777\" stroke-width=\"1\"/><circle cx=\"200\" cy=\"160\" r=\"43.3\" fill=\"none\" stroke=\"#777\" stroke-width=\"1\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"290\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"70\" y1=\"160\" x2=\"330\" y2=\"160\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"195\" y=\"24\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\">N</text><text x=\"195\" y=\"306\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\">S</text><text x=\"336\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\">E</text><text x=\"52\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\">W</text><text x=\"204\" y=\"200\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#444\">60° elev.</text><text x=\"204\" y=\"243\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#444\">30° elev.</text><circle cx=\"208.8\" cy=\"110.2\" r=\"7\" fill=\"#cfe3ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"218.8\" y=\"114.2\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">G1</text><circle cx=\"253.9\" cy=\"83.1\" r=\"7\" fill=\"#cfe3ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"263.9\" y=\"87.1\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">G2</text><circle cx=\"227.7\" cy=\"136.8\" r=\"7\" fill=\"#cfe3ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"237.7\" y=\"140.8\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">G3</text><circle cx=\"267.9\" cy=\"135.3\" r=\"7\" fill=\"#cfe3ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"277.9\" y=\"139.3\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">G4</text><circle cx=\"206.1\" cy=\"146.9\" r=\"7\" fill=\"#cfe3ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"216.1\" y=\"150.9\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">G5</text><circle cx=\"200\" cy=\"160\" r=\"3\" fill=\"#222\"/><text x=\"350\" y=\"120\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Sky plot (view from above)</text><text x=\"350\" y=\"142\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Center = receiver</text><text x=\"350\" y=\"164\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Outer circle = horizon</text><text x=\"350\" y=\"186\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Five satellites tracked</text></svg>"
+ },
+ {
+  "slot": "E-4-03",
+  "exam": "E",
+  "ksa": "403",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Foot definition error in batch conversion",
+  "prompt": "A script converts State Plane eastings from US survey feet to metres using the factor 0.3048 (international foot) instead of 1200/3937 (US survey foot, about 0.3048006). For an easting of 2,000,000 ft, about how large is the resulting positional error?",
+  "options": [
+   "12 m",
+   "1.2 m",
+   "0.12 m",
+   "0.01 m"
+  ],
+  "answer": 1,
+  "explanation": "The factors differ by 0.3048006096 − 0.3048 = 6.096e-7 m per foot, so 2,000,000 ft × 6.096e-7 = about 1.22 m (609,601.22 m versus 609,600.00 m). The error is only about 2 ppm, but it grows with coordinate magnitude."
+ },
+ {
+  "slot": "E-4-04",
+  "exam": "E",
+  "ksa": "404",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Lidar point density from flight parameters",
+  "prompt": "A lidar mission records one return per pulse at 200,000 pulses/s. Ground speed is 50 m/s and each swath is 800 m wide. Flight lines are spaced 640 m apart, so adjacent swaths overlap by 160 m (20% sidelap). Counting every return from both overlapping swaths and assuming uniform spacing and no pulse loss, what is the average point density over the project area (ignoring ends and edges)?",
+  "options": [
+   "6.25 points/m²",
+   "4.00 points/m²",
+   "5.00 points/m²",
+   "7.50 points/m²"
+  ],
+  "answer": 0,
+  "explanation": "Each flight line advances over a 640 m wide strip of project area, so the area covered is 640 × 50 = 32,000 m²/s. Density = 200,000 / 32,000 = 6.25 points/m². Dividing by the full 800 m swath gives 5.0, which ignores the extra points collected in the overlap."
+ },
+ {
+  "slot": "E-4-05",
+  "exam": "E",
+  "ksa": "405",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Volunteered versus authoritative data",
+  "prompt": "A planning team is comparing volunteered geographic information (VGI) with authoritative agency data for a regional inventory. Which statement is TRUE?",
+  "options": [
+   "A large number of contributors guarantees VGI positional accuracy that exceeds that of authoritative data",
+   "VGI is always more current than authoritative data, so its lineage needs no review before it is used",
+   "Authoritative data is always more accurate than VGI at every location, so VGI has no valid use here",
+   "VGI often lacks a uniform capture specification, so completeness and attributes vary by contributor and area"
+  ],
+  "answer": 3,
+  "explanation": "VGI generally lacks a single enforced collection specification, so coverage and tagging can be uneven and must be assessed. Contributor count does not guarantee accuracy, and VGI is not always more current or always worse than agency data."
+ },
+ {
+  "slot": "E-4-06",
+  "exam": "E",
+  "ksa": "401",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Point mode versus stream mode digitizing",
+  "prompt": "An operator is deciding between point mode and stream mode when digitizing winding stream centerlines from imagery. Which statement correctly compares the two?",
+  "options": [
+   "Stream mode records vertices automatically at set intervals, which can add redundant vertices on straight reaches",
+   "Stream mode lets the operator choose each vertex, which guarantees the fewest vertices needed for the line shape",
+   "Point mode records vertices at fixed time or distance intervals, whereas stream mode records only operator-chosen corners",
+   "Point mode requires a digitizing tablet, whereas stream mode can only be used for on-screen digitizing"
+  ],
+  "answer": 0,
+  "explanation": "In stream mode vertices are captured automatically by distance or time, so straight segments collect unnecessary vertices unless the line is later generalized. In point mode the operator decides where each vertex goes."
+ },
+ {
+  "slot": "E-4-07",
+  "exam": "E",
+  "ksa": "402",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "Post-processed static versus RTK GNSS",
+  "prompt": "A survey firm is choosing between post-processed static GNSS observations and real-time kinematic (RTK) collection for different field tasks. Which statements are TRUE? Select all that apply.",
+  "options": [
+   "RTK needs no reference station or correction source because the rover resolves the carrier-phase ambiguities alone",
+   "Post-processed static work uses long occupation sessions and is suited to establishing high-accuracy control points",
+   "Post-processed static results are available instantly in the field, whereas RTK results exist only after office processing",
+   "RTK gives corrected positions in the field in real time but depends on a working data link to a base or network"
+  ],
+  "answers": [
+   1,
+   3
+  ],
+  "explanation": "Static sessions are processed after the survey and suit control work, while RTK delivers corrected positions immediately but requires a base or network and a communication link. RTK does depend on corrections, and the real-time and post-processed roles are not reversed."
+ },
+ {
+  "slot": "E-4-08",
+  "exam": "E",
+  "ksa": "403",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Creating points from a coordinate table",
+  "prompt": "A spreadsheet lists longitude and latitude columns for 500 monitoring wells, and a script will automatically convert it to point features. Which information is REQUIRED to place the points correctly?",
+  "options": [
+   "A spatial index built on the spreadsheet file",
+   "The coordinate reference system of the X/Y values",
+   "A topology rule set applied to the well points",
+   "A raster cell size assigned to the well locations"
+  ],
+  "answer": 1,
+  "explanation": "Coordinate values only have meaning relative to a stated datum and coordinate system, so the script must be told what they are. Spatial indexes, topology rules and cell sizes do not locate the points."
+ },
+ {
+  "slot": "E-4-09",
+  "exam": "E",
+  "ksa": "404",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Temporal resolution of a sensor",
+  "prompt": "Which sensor characteristic describes how often a satellite can image the same location?",
+  "options": [
+   "Spectral resolution",
+   "Spatial resolution",
+   "Radiometric resolution",
+   "Temporal resolution"
+  ],
+  "answer": 3,
+  "explanation": "Temporal resolution (revisit interval) is how frequently the same area is imaged. Spatial resolution is pixel size, spectral resolution is band number and width, and radiometric resolution is the number of brightness levels recorded."
+ },
+ {
+  "slot": "E-4-10",
+  "exam": "E",
+  "ksa": "405",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Meaning of open data",
+  "prompt": "Which description BEST defines open data as used in geospatial data acquisition?",
+  "options": [
+   "Data that has been edited by volunteers and therefore carries no formal license of any kind",
+   "Data stored in a nonproprietary file format, which may be used or resold without any permission",
+   "Data that anyone may freely access, use, and redistribute, subject at most to conditions such as attribution",
+   "Data that is publicly viewable on a web map, whether or not copying it is allowed by its owner"
+  ],
+  "answer": 2,
+  "explanation": "Open data is defined by its licensing: anyone can access, use, modify and share it, with at most conditions like attribution or share-alike. Being viewable online or stored in a nonproprietary format does not make data open."
+ },
+ {
+  "slot": "E-4-11",
+  "exam": "E",
+  "ksa": "401",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Accuracy limits of digitized features",
+  "prompt": "Which statement about the positional accuracy of features digitized from a source map or image is TRUE?",
+  "options": [
+   "Digitized features cannot be more accurate than their source, and operator interpretation adds further error",
+   "Digitizing on screen at a very large zoom makes features more accurate than the source image",
+   "Adding more vertices to a digitized line raises its accuracy beyond that of the source",
+   "Storing coordinates in a projected system rather than geographic coordinates removes source error"
+  ],
+  "answer": 0,
+  "explanation": "Digitizing transcribes what the source shows, so source error is inherited and operator interpretation and placement add to it. Zooming in, adding vertices, or changing coordinate systems cannot create accuracy the source lacks."
+ },
+ {
+  "slot": "E-4-12",
+  "exam": "E",
+  "ksa": "402",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Meaning of ground truth",
+  "prompt": "In remote sensing projects, what does the term ground truth refer to?",
+  "options": [
+   "The lowest elevation value recorded under tree canopy in a lidar dataset after filtering returns",
+   "The distance on the ground that is represented by one pixel of a satellite or aerial image",
+   "The coordinate offset between an image and its orthorectified version after relief is removed",
+   "Field observations or measurements used to calibrate or verify what imagery shows"
+  ],
+  "answer": 3,
+  "explanation": "Ground truth means reference observations collected on the surface, such as field measurements, used to train, calibrate or check image interpretation. Pixel footprint is spatial resolution and a coordinate offset is a registration error."
+ },
+ {
+  "slot": "E-4-13",
+  "exam": "E",
+  "ksa": "403",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Quality control after contour vectorization",
+  "prompt": "A county converts 400 scanned 1:24,000 topographic sheets by automated line tracing to create contour lines. The output has gaps where contour labels interrupted lines and no elevation attributes. Which is the BEST approach?",
+  "options": [
+   "Accept the traced lines as they are, because automated tracing is consistent across all sheets",
+   "Treat tracing as a first pass, then repair gaps, assign elevations, and check against spot elevations",
+   "Discard the traced output and manually digitize every contour, since automation cannot assist",
+   "Rescan the sheets at a higher resolution, which will remove label gaps and attach elevations"
+  ],
+  "answer": 1,
+  "explanation": "Automated tracing is efficient but cannot interpret labels, so a semi-automated workflow with editing, attribution and independent checks is needed. Rescanning improves pixels but does not understand text or supply attribute values."
+ },
+ {
+  "slot": "E-4-14",
+  "exam": "E",
+  "ksa": "404",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Archived imagery for historical change",
+  "prompt": "A county must document when a forest block was cleared at some point between 1990 and 2010 for a land-use history report, and no field records exist. Which data source is MOST appropriate?",
+  "options": [
+   "A new tasking of 0.3 m commercial satellite imagery acquired this month over the forest block",
+   "A fresh airborne lidar survey flown this season to measure the present canopy height there",
+   "Crowdsourced street-level photographs that residents have uploaded during the last few years",
+   "Archived multi-date satellite imagery covering 1990 to 2010, compared as a time series"
+  ],
+  "explanation": "Only imagery that was acquired during the period can show when the clearing occurred, and a consistent archive allows dates to be compared. New acquisitions and recent photos show present conditions, not the past.",
+  "answer": 3
+ },
+ {
+  "slot": "E-4-15",
+  "exam": "E",
+  "ksa": "405",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Unlicensed shapefile of unknown origin",
+  "prompt": "An analyst finds a floodplain shapefile in a public code repository. It has no license file and no metadata, and the client plans to publish a derived product. Which is the BEST approach?",
+  "options": [
+   "Identify the originator and get written permission first, since no license does not mean public domain",
+   "Use the data and add a disclaimer, since a disclaimer removes any copyright responsibility for the derived product",
+   "Use the data only after reprojecting and generalizing it, which makes the result a new original work",
+   "Use the data and cite the repository address, because public availability means reuse is allowed"
+  ],
+  "answer": 0,
+  "explanation": "Without a license the default is that rights are reserved, so provenance and permission must be confirmed before publishing derivatives. Public access, a disclaimer, or simple processing does not grant reuse rights."
+ },
+ {
+  "slot": "E-4-16",
+  "exam": "E",
+  "ksa": "401",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Handling digitizer registration shift",
+  "prompt": "During a session on a digitizing tablet, an operator notices the paper map was bumped. Control points now appear offset from their registered positions. What is the BEST next step?",
+  "options": [
+   "Continue digitizing, since the coordinates already collected will be corrected during later editing of the layer",
+   "Rotate the map by eye until it looks aligned, then continue without recording a new registration",
+   "Digitize more vertices on each line to absorb the offset in the final dataset for the project",
+   "Re-register the map to its control points, confirm the registration error is acceptable, and recheck recent features"
+  ],
+  "answer": 3,
+  "explanation": "A shifted map invalidates the tablet-to-ground transformation, so it must be re-registered and its error checked, and features captured since the shift must be verified. Eyeballing the fit or adding vertices does not restore it."
+ },
+ {
+  "slot": "E-4-17",
+  "exam": "E",
+  "ksa": "402",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Ellipsoid versus orthometric heights in field work",
+  "prompt": "Crews collected culvert inverts across an 80 km corridor with GNSS receivers that record ellipsoid heights. The client requires orthometric (NAVD 88) heights. Which is the BEST approach?",
+  "options": [
+   "Subtract a single constant measured at one benchmark from every ellipsoid height",
+   "Treat ellipsoid heights as orthometric heights, since both measure height above the same surface",
+   "Apply a geoid model to convert the ellipsoid heights to orthometric heights",
+   "Reproject the points to the state plane system, which converts heights to NAVD 88"
+  ],
+  "answer": 2,
+  "explanation": "Orthometric height H is ellipsoid height h minus geoid height N, and N varies across a corridor of this length, so a geoid model is needed. A single constant is valid only over a small area, and a horizontal reprojection does not change heights.",
+  "reference": "https://www.ngs.noaa.gov/GEOID/"
+ },
+ {
+  "slot": "E-4-18",
+  "exam": "E",
+  "ksa": "403",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Preparing vector data for GeoJSON export",
+  "prompt": "A projected state plane polygon layer is exported to GeoJSON for a web application, and in the web map the polygons appear far from their true location. What is the BEST way to avoid this in the conversion workflow?",
+  "options": [
+   "Export the layer with its state plane coordinates and rely on the file extension to describe them",
+   "Reproject the data to geographic WGS 84 longitude/latitude as part of the export",
+   "Simplify the polygons before export so that coordinate values are small enough for web use",
+   "Convert the polygons to a raster first, since GeoJSON cannot hold vector geometry"
+  ],
+  "answer": 1,
+  "explanation": "GeoJSON coordinates are expected in WGS 84 longitude and latitude, so projected coordinates must be transformed during conversion or they will plot in the wrong place. Simplification and rasterizing do not change the coordinate system.",
+  "reference": "https://datatracker.ietf.org/doc/html/rfc7946"
+ },
+ {
+  "slot": "F-4-01",
+  "exam": "F",
+  "ksa": "401",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Out-of-sequence vertex capture in a polygon",
+  "prompt": "In the diagram, an operator digitized one rectangular parcel by clicking its four corners, numbered in capture order, and then closed the polygon. Which statement correctly identifies the error and its consequence?",
+  "options": [
+   "Corners were captured out of sequence, so edges cross at X and the polygon is invalid with ambiguous area",
+   "A duplicate vertex at X splits the parcel into two valid rectangles, so its area is counted twice in the layer",
+   "A sliver gap at X exists between the parcel and its neighbor, so a boundary clean-up is the needed fix",
+   "An undershoot at corner 4 leaves the polygon unclosed, so it is stored as a line with no area at all"
+  ],
+  "answer": 0,
+  "explanation": "Capturing corners in the order 1, 2, 3, 4 produces a self-intersecting figure that crosses at X, so the geometry is invalid and its area is not reliably defined. The ring is closed, so this is not an undershoot.",
+  "figure": "<svg viewBox=\"0 0 620 300\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><rect x=\"0\" y=\"0\" width=\"620\" height=\"300\" fill=\"#ffffff\"/><polygon points=\"120,60 320,200 320,60 120,200\" fill=\"#e3f0ff\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"120\" cy=\"60\" r=\"4\" fill=\"#222\"/><circle cx=\"320\" cy=\"200\" r=\"4\" fill=\"#222\"/><circle cx=\"320\" cy=\"60\" r=\"4\" fill=\"#222\"/><circle cx=\"120\" cy=\"200\" r=\"4\" fill=\"#222\"/><text x=\"98\" y=\"56\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">1</text><text x=\"328\" y=\"218\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">2</text><text x=\"328\" y=\"56\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">3</text><text x=\"98\" y=\"218\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">4</text><circle cx=\"220\" cy=\"130\" r=\"9\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"236\" y=\"126\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">X</text><text x=\"360\" y=\"100\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Numbers 1-4 = order in which</text><text x=\"360\" y=\"118\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">the operator captured vertices</text><text x=\"360\" y=\"150\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">X = where two edges cross</text><text x=\"360\" y=\"182\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Intended shape: one rectangle</text></svg>"
+ },
+ {
+  "slot": "F-4-02",
+  "exam": "F",
+  "ksa": "402",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Computing a feature position from an offset",
+  "prompt": "In the diagram, a crew with a good GNSS fix at P measures a laser distance and azimuth to a fence corner F that cannot be occupied. Using the values shown (sin 30° = 0.5, cos 30° = 0.866), what are the grid coordinates of F?",
+  "options": [
+   "E 500,086.6 m, N 4,200,050.0 m",
+   "E 500,050.0 m, N 4,199,913.4 m",
+   "E 499,950.0 m, N 4,200,086.6 m",
+   "E 500,050.0 m, N 4,200,086.6 m"
+  ],
+  "answer": 3,
+  "explanation": "With azimuth measured from north, ΔE = 100 × sin 30° = 50.0 m and ΔN = 100 × cos 30° = 86.6 m, both positive in this quadrant. Swapping sine and cosine would give the first option, which misplaces F.",
+  "figure": "<svg viewBox=\"0 0 520 300\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"#ffffff\"/><line x1=\"150\" y1=\"235\" x2=\"150\" y2=\"40\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"150,30 144,46 156,46\" fill=\"#222\"/><text x=\"158\" y=\"42\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Grid N</text><line x1=\"150\" y1=\"235\" x2=\"330\" y2=\"235\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"340,235 324,229 324,241\" fill=\"#222\"/><text x=\"336\" y=\"255\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">E</text><line x1=\"150\" y1=\"235\" x2=\"230.0\" y2=\"96.4\" stroke=\"#222\" stroke-width=\"2.5\" stroke-dasharray=\"6 3\"/><circle cx=\"150\" cy=\"235\" r=\"5\" fill=\"#222\"/><circle cx=\"230.0\" cy=\"96.4\" r=\"6\" fill=\"#ffd9d9\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"156\" y=\"270\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">P (receiver)</text><text x=\"242.0\" y=\"100.4359353944898\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">F (feature)</text><path d=\"M 150 195 A 40 40 0 0 1 170 200.4\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"152\" y=\"182\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">30°</text><text x=\"228\" y=\"170\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">distance 100 m</text><text x=\"360\" y=\"80\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">P: E 500,000 m</text><text x=\"360\" y=\"98\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">    N 4,200,000 m</text><text x=\"360\" y=\"130\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">Azimuth is measured</text><text x=\"360\" y=\"148\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">clockwise from grid north</text></svg>"
+ },
+ {
+  "slot": "F-4-03",
+  "exam": "F",
+  "ksa": "403",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Ground error from truncated decimal degrees",
+  "prompt": "A conversion script writes longitudes at latitude 60°N truncated (not rounded) to four decimal places. Taking one degree of latitude as 111.2 km and cos 60° = 0.5, what is the maximum east-west ground displacement this truncation can cause?",
+  "options": [
+   "11.1 m",
+   "2.8 m",
+   "5.6 m",
+   "22.2 m"
+  ],
+  "answer": 2,
+  "explanation": "A degree of longitude at 60°N is 111.2 km × 0.5 = 55.6 km, so 0.0001° = 5.56 m, and truncation can lose almost a full unit in the last place. Rounding would halve it to 2.8 m, and 11.1 m ignores the cosine of latitude."
+ },
+ {
+  "slot": "F-4-04",
+  "exam": "F",
+  "ksa": "404",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Lidar target elevation from range and angle",
+  "prompt": "An aircraft carries a lidar scanner 1,200 m above datum. A pulse with a measured range of 1,000 m travels 30° from vertical (nadir) to a ground target. Using cos 30° = 0.866, what is the approximate elevation of the target above datum?",
+  "options": [
+   "866 m",
+   "334 m",
+   "200 m",
+   "700 m"
+  ],
+  "answer": 1,
+  "explanation": "Only the vertical component of the range changes height: 1,000 × cos 30° = 866 m, so elevation = 1,200 − 866 = 334 m. Subtracting the full 1,000 m range gives 200 m, using sin 30° gives 700 m, and 866 m is the vertical drop, not the elevation."
+ },
+ {
+  "slot": "F-4-05",
+  "exam": "F",
+  "ksa": "405",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Explicit versus passive crowdsourcing",
+  "prompt": "An analyst is comparing explicit volunteered mapping with passive crowdsourced sources such as geotagged social media posts. Which statement correctly contrasts them?",
+  "options": [
+   "Explicit contributors deliberately create geographic content, whereas passive data is a by-product of other activity and carries distinct bias and privacy concerns",
+   "Explicit volunteered mapping always has uniform coverage across regions, whereas passive sources cover only major cities",
+   "Passive sources are free of sampling bias because every device user is included, unlike explicit volunteered mapping",
+   "Passive sources are drawn only from trained surveyors, whereas explicit contributions come from anonymous users"
+  ],
+  "answer": 0,
+  "explanation": "In explicit volunteered mapping people intentionally contribute geographic data, while passive data arises as a by-product of other activity and reflects who uses the platform, raising bias and privacy issues. Neither source gives uniform, unbiased coverage."
+ },
+ {
+  "slot": "F-4-06",
+  "exam": "F",
+  "ksa": "401",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Tablet versus heads-up digitizing",
+  "prompt": "A mapping unit is comparing hard-copy tablet digitizing with on-screen (heads-up) digitizing of a scanned map or imagery. Which statement is TRUE?",
+  "options": [
+   "Tablet digitizing allows any zoom level on screen, whereas heads-up digitizing is limited to one fixed scale for each map",
+   "Heads-up digitizing needs the paper map registered to the tablet surface, whereas tablet digitizing needs no registration",
+   "Heads-up digitizing lets the operator zoom and pan freely, whereas tablet digitizing is limited to the fixed scale of the paper source",
+   "Tablet digitizing removes the need for control points, because the puck reports ground coordinates directly"
+  ],
+  "answer": 2,
+  "explanation": "Tablet work is done on a fixed-scale paper map registered to the tablet, so the operator cannot zoom. On-screen digitizing is registered in software and the view can change scale, although source accuracy still limits the result."
+ },
+ {
+  "slot": "F-4-07",
+  "exam": "F",
+  "ksa": "402",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "topic": "GNSS constellations and multi-constellation receivers",
+  "prompt": "A field team is evaluating multi-constellation GNSS receivers for work near buildings and tree lines. Which statements are TRUE? Select all that apply.",
+  "options": [
+   "GLONASS is operated by Russia, and Galileo is operated by the European Union",
+   "A receiver that tracks several constellations can see more satellites above obstructions, which improves availability",
+   "Using several constellations removes the need for any correction method for centimeter-level accuracy",
+   "BeiDou is an augmentation service operated by the United States to improve GPS signals"
+  ],
+  "answers": [
+   0,
+   1
+  ],
+  "explanation": "GLONASS (Russia) and Galileo (EU) are independent global systems, and tracking more of them improves satellite availability near obstructions. More satellites do not remove the need for corrections for centimeter work, and BeiDou is China’s system.",
+  "reference": "https://www.gps.gov/systems/gnss/"
+ },
+ {
+  "slot": "F-4-08",
+  "exam": "F",
+  "ksa": "403",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Benefit of scripted data conversion",
+  "prompt": "What is the main benefit of automating a recurring data conversion with a scripted workflow rather than repeating the steps by hand?",
+  "options": [
+   "The converted data always has higher positional accuracy than the original source data used by the script",
+   "The workflow no longer needs any quality checks, since a script cannot make mistakes when it is run",
+   "The source data stops needing metadata, because the script itself holds all of the information about it",
+   "Processing is repeatable and consistent, and the steps are documented so they can be rerun"
+  ],
+  "answer": 3,
+  "explanation": "Scripting makes a conversion repeatable and consistent and records the steps used, which supports reproducibility and lineage. It does not improve source accuracy or remove the need for QA and metadata."
+ },
+ {
+  "slot": "F-4-09",
+  "exam": "F",
+  "ksa": "404",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Oblique imagery use",
+  "prompt": "Which type of aerial imagery is BEST suited to viewing the sides of buildings, such as facades?",
+  "options": [
+   "Vertical imagery acquired with the camera axis pointing at nadir",
+   "Oblique imagery taken with the camera tilted from vertical",
+   "Thermal imagery recorded in the infrared portion of the spectrum",
+   "Orthoimagery that has had relief displacement removed from it"
+  ],
+  "answer": 1,
+  "explanation": "Oblique images are taken with the camera tilted, so they show building sides. Vertical and orthorectified images look straight down and show mostly roofs, and thermal imagery records temperature, not facade detail."
+ },
+ {
+  "slot": "F-4-10",
+  "exam": "F",
+  "ksa": "405",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Advantage of crowdsourced mapping",
+  "prompt": "Which is a recognized ADVANTAGE of crowdsourced geographic data?",
+  "options": [
+   "It can offer rapid updates and coverage in places where agencies lack resources to map",
+   "It follows a single enforced specification, which ensures uniform quality across contributors",
+   "It carries no license conditions of any kind, so any reuse of it is permitted",
+   "It has complete and even coverage in every region of the world, urban or rural"
+  ],
+  "answer": 0,
+  "explanation": "Large numbers of contributors can add and update features quickly, including in places that agencies do not map. Crowdsourced data lacks uniform quality control, usually has license terms, and its coverage is uneven."
+ },
+ {
+  "slot": "F-4-11",
+  "exam": "F",
+  "ksa": "401",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Purpose of a minimum mapping unit",
+  "prompt": "Why is a minimum mapping unit (MMU) specified before land cover polygons are digitized from imagery?",
+  "options": [
+   "It sets the coordinate precision with which each digitized vertex must be stored in the file",
+   "It fixes the maximum number of vertices allowed for each polygon boundary that is captured",
+   "It sets the scale at which the finished data may be displayed on a published web map",
+   "It defines the smallest feature to be captured, so detail is consistent among operators and areas"
+  ],
+  "answer": 3,
+  "explanation": "An MMU states the smallest area that will be mapped, which controls generalization and keeps interpretation consistent. It does not set coordinate precision, vertex counts or display scale."
+ },
+ {
+  "slot": "F-4-12",
+  "exam": "F",
+  "ksa": "402",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Position averaging at a field point",
+  "prompt": "A technician occupies a point with a handheld GNSS receiver and logs many position fixes over several minutes, then stores their average. What does this practice mainly reduce?",
+  "options": [
+   "Systematic bias, such as a datum mismatch with the project",
+   "The need to record metadata for the point afterwards",
+   "Random error in the position, though not systematic bias",
+   "Positional error caused by a wrong coordinate system setting"
+  ],
+  "answer": 2,
+  "explanation": "Averaging many fixes reduces random noise, but a bias shared by all fixes, such as a datum or reference-frame offset, is unchanged. A wrong coordinate system is a separate problem that averaging cannot fix."
+ },
+ {
+  "slot": "F-4-13",
+  "exam": "F",
+  "ksa": "403",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Schema validation in an automated import",
+  "prompt": "A nightly job loads a vendor CSV into a geodatabase by column position. After the vendor inserts a new column, the job runs without error but loads wrong values into several fields. Which is the BEST way to prevent this?",
+  "options": [
+   "Validate the incoming header and data types against an expected schema, and stop the job on any mismatch",
+   "Reload the table by hand each morning and compare a few records by eye for obvious problems",
+   "Increase the field lengths so every incoming value fits into the target fields without trimming",
+   "Run the job twice nightly so that any errors are overwritten by the later run of the job"
+  ],
+  "answer": 0,
+  "explanation": "Automated loads should check structure by field name and type and fail loudly when the source changes, so errors do not reach the database. Manual spot checks, longer fields or repeated runs do not catch misaligned columns."
+ },
+ {
+  "slot": "F-4-14",
+  "exam": "F",
+  "ksa": "404",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Imagery for neighborhood surface temperature",
+  "prompt": "A city wants to compare surface temperatures among neighborhoods to identify urban heat islands. Which acquisition is MOST appropriate?",
+  "options": [
+   "Panchromatic imagery that has high spatial resolution and fine detail",
+   "Thermal infrared imagery, ideally from a consistent time of day",
+   "True-color photographs taken at about noon on each acquisition day",
+   "A bare-earth lidar elevation model of the whole city area"
+  ],
+  "answer": 1,
+  "explanation": "Thermal infrared sensors record emitted energy that relates to surface temperature, and a consistent acquisition time keeps neighborhoods comparable. Panchromatic, true-color and elevation data do not measure temperature."
+ },
+ {
+  "slot": "F-4-15",
+  "exam": "F",
+  "ksa": "405",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Privacy in crowdsourced movement traces",
+  "prompt": "A city proposes to map trail usage by downloading crowdsourced GPS activity traces from a fitness app and publishing them at full detail. Which is the BEST approach?",
+  "options": [
+   "Publish the traces as downloaded from the app, since the users chose to share them publicly",
+   "Publish only the traces from the most active users of the app, who are more reliable",
+   "Publish the traces with their timestamps retained, to help other users verify the data",
+   "Review the terms and privacy constraints, then aggregate or anonymize the traces before publishing"
+  ],
+  "answer": 3,
+  "explanation": "Detailed traces can reveal individuals’ homes and routines, and app terms may limit reuse, so terms should be reviewed and the data aggregated or anonymized. Users’ sharing within an app does not authorize full-detail republishing."
+ },
+ {
+  "slot": "F-4-16",
+  "exam": "F",
+  "ksa": "401",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Consistency among photo-interpreters",
+  "prompt": "Two operators digitize forest stand boundaries from the same orthophoto and consistently disagree at gradual transitions. Which is the BEST approach?",
+  "options": [
+   "Average the two boundary versions into one line wherever the operators differ in position",
+   "Accept the more detailed version, since greater boundary detail is always more accurate",
+   "Write capture guidelines with example boundaries, train both operators, and apply an independent quality check",
+   "Switch to a coarser image so that the gradual transitions become less visible to them"
+  ],
+  "answer": 2,
+  "explanation": "Interpretive disagreement is reduced by explicit rules, shared examples, training and independent checks. Averaging lines has no basis in the ground, more detail is not necessarily more accurate, and coarser imagery loses information."
+ },
+ {
+  "slot": "F-4-17",
+  "exam": "F",
+  "ksa": "402",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Aliasing in systematic field sampling",
+  "prompt": "Soil samples are taken on a systematic 50 m grid in a field where drainage furrows repeat every 50 m. Which is the MOST likely concern, and what is the BEST remedy?",
+  "options": [
+   "Samples may be too numerous for the field, so use a coarser grid spaced at a multiple of 50 m",
+   "Samples may fall on the same phase of the furrow pattern, so randomize placement in each cell",
+   "Samples will be spatially independent of the furrows, so no change to the design is needed",
+   "Samples may miss the furrows entirely, so use only the grid points that fall on furrows"
+  ],
+  "answer": 1,
+  "explanation": "When grid spacing matches a periodic pattern, every sample can land on the same part of it, giving biased estimates; random placement within cells breaks the alignment. A coarser grid at a multiple of 50 m would keep the problem."
+ },
+ {
+  "slot": "F-4-18",
+  "exam": "F",
+  "ksa": "403",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Leading zeros lost in CSV conversion",
+  "prompt": "An automated conversion of a CSV of county FIPS codes (for example, 01001) turns them into integers (1001), and the later attribute join to county polygons fails. What is the BEST fix?",
+  "options": [
+   "Define the code field as text in the import schema so leading zeros are kept",
+   "Join on the polygon ObjectID instead, so that the county codes do not matter for the join",
+   "Store the codes as floating point numbers, which preserve any leading zeros",
+   "Delete the leading zeros from the polygon codes so that they match the integer table"
+  ],
+  "answer": 0,
+  "explanation": "Identifier codes are labels, not quantities, so the import schema should declare them as text so leading zeros survive; otherwise the join keys differ. Joining on an unrelated ID, using floats, or deleting zeros from one side all break or corrupt the key."
+ }
+]

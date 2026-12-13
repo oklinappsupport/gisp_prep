@@ -1,0 +1,14 @@
+# personal progress and deployment state (never commit)
+data/
+cloudflare/import-profiles.sql
+*.backup.sql
+.wrangler/
+.dev.vars
+# local working copies and generated output
+_backup*/
+_rewrite/
+exam-pages/
+node_modules/
+*.zip
+.DS_Store
+Thumbs.db

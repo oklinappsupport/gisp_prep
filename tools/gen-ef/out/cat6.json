@@ -1,0 +1,662 @@
+[
+ {
+  "slot": "E-6-01",
+  "exam": "E",
+  "ksa": "601",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Compound attribute query on parcels",
+  "prompt": "The diagram shows five parcels with their use and area. A query selects parcels with:\nuse <> 'Industrial' AND NOT (area < 400)\nWhich parcels does the query select?",
+  "options": [
+   "P1 and P3 only",
+   "P1, P3 and P4",
+   "P1, P3 and P5",
+   "P1, P2, P3 and P5"
+  ],
+  "answer": 2,
+  "explanation": "P1, P3 and P5 pass. P2 (300 m²) fails NOT(area < 400), and P4 is Industrial. P5 has exactly 400 m², so area < 400 is false and NOT makes it true; excluding P5 is the tempting error.",
+  "figure": "<svg viewBox=\"0 0 520 200\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"10\" y=\"24\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">Parcel layer attributes (use, area in m²)</text><rect x=\"10\" y=\"45\" width=\"92\" height=\"110\" fill=\"#e8eef5\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"56\" y=\"80\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#222\" text-anchor=\"middle\" font-weight=\"bold\">P1</text><text x=\"56\" y=\"108\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">Retail</text><text x=\"56\" y=\"132\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">800 m²</text><rect x=\"111\" y=\"45\" width=\"92\" height=\"110\" fill=\"#e8eef5\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"157\" y=\"80\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#222\" text-anchor=\"middle\" font-weight=\"bold\">P2</text><text x=\"157\" y=\"108\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">Retail</text><text x=\"157\" y=\"132\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">300 m²</text><rect x=\"212\" y=\"45\" width=\"92\" height=\"110\" fill=\"#e8eef5\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"258\" y=\"80\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#222\" text-anchor=\"middle\" font-weight=\"bold\">P3</text><text x=\"258\" y=\"108\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">Office</text><text x=\"258\" y=\"132\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">900 m²</text><rect x=\"313\" y=\"45\" width=\"92\" height=\"110\" fill=\"#e8eef5\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"359\" y=\"80\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#222\" text-anchor=\"middle\" font-weight=\"bold\">P4</text><text x=\"359\" y=\"108\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">Industrial</text><text x=\"359\" y=\"132\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">1,200 m²</text><rect x=\"414\" y=\"45\" width=\"92\" height=\"110\" fill=\"#e8eef5\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"460\" y=\"80\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#222\" text-anchor=\"middle\" font-weight=\"bold\">P5</text><text x=\"460\" y=\"108\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">Office</text><text x=\"460\" y=\"132\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">400 m²</text><text x=\"10\" y=\"185\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\" >Each rectangle is one parcel; attribute values are shown inside it.</text></svg>"
+ },
+ {
+  "slot": "E-6-02",
+  "exam": "E",
+  "ksa": "602",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Reclassifying a raster at class limits",
+  "prompt": "The diagram shows a 4 x 4 elevation raster and the reclassification rules to be applied. How many cells will be assigned to class 2?",
+  "options": [
+   "4 cells",
+   "5 cells",
+   "6 cells",
+   "8 cells"
+  ],
+  "answer": 2,
+  "explanation": "Class 2 holds values from 10 up to but below 25: 12, 10, 18, 24, 15 and 10, which is 6 cells. Counting only values strictly between 10 and 25 gives 4, and wrongly including the two cells of value 25 gives 8.",
+  "figure": "<svg viewBox='0 0 520 300' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='520' height='300' fill='#fff'/><text x='20' y='24' font-family='sans-serif' font-size='14' fill='#222' font-weight='bold'>Elevation raster (m), 4 x 4 cells</text><rect x='30' y='45' width='60' height='60' fill='#fff' stroke='#222'/><text x='60' y='81' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>4</text><rect x='90' y='45' width='60' height='60' fill='#fff' stroke='#222'/><text x='120' y='81' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>12</text><rect x='150' y='45' width='60' height='60' fill='#fff' stroke='#222'/><text x='180' y='81' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>25</text><rect x='210' y='45' width='60' height='60' fill='#fff' stroke='#222'/><text x='240' y='81' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>31</text><rect x='30' y='105' width='60' height='60' fill='#fff' stroke='#222'/><text x='60' y='141' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>9</text><rect x='90' y='105' width='60' height='60' fill='#fff' stroke='#222'/><text x='120' y='141' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>10</text><rect x='150' y='105' width='60' height='60' fill='#fff' stroke='#222'/><text x='180' y='141' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>18</text><rect x='210' y='105' width='60' height='60' fill='#fff' stroke='#222'/><text x='240' y='141' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>40</text><rect x='30' y='165' width='60' height='60' fill='#fff' stroke='#222'/><text x='60' y='201' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>24</text><rect x='90' y='165' width='60' height='60' fill='#fff' stroke='#222'/><text x='120' y='201' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>25</text><rect x='150' y='165' width='60' height='60' fill='#fff' stroke='#222'/><text x='180' y='201' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>7</text><rect x='210' y='165' width='60' height='60' fill='#fff' stroke='#222'/><text x='240' y='201' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>15</text><rect x='30' y='225' width='60' height='60' fill='#fff' stroke='#222'/><text x='60' y='261' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>3</text><rect x='90' y='225' width='60' height='60' fill='#fff' stroke='#222'/><text x='120' y='261' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>10</text><rect x='150' y='225' width='60' height='60' fill='#fff' stroke='#222'/><text x='180' y='261' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>26</text><rect x='210' y='225' width='60' height='60' fill='#fff' stroke='#222'/><text x='240' y='261' font-family='sans-serif' font-size='15' fill='#222' text-anchor='middle'>9</text><text x='300' y='70' font-family='sans-serif' font-size='14' fill='#222' font-weight='bold'>Reclassification rules</text><rect x='300' y='85' width='24' height='20' fill='#e8f1fa' stroke='#222'/><text x='334' y='100' font-family='sans-serif' font-size='14' fill='#222' >Below 10  : class 1</text><rect x='300' y='119' width='24' height='20' fill='#9ecae1' stroke='#222'/><text x='334' y='134' font-family='sans-serif' font-size='14' fill='#222' >10 to below 25  : class 2</text><rect x='300' y='153' width='24' height='20' fill='#4a86b8' stroke='#222'/><text x='334' y='168' font-family='sans-serif' font-size='14' fill='#222' >25 and above  : class 3</text><text x='300' y='210' font-family='sans-serif' font-size='13' fill='#222' >Each rule includes its lower</text><text x='300' y='228' font-family='sans-serif' font-size='13' fill='#222' >limit and excludes its upper limit.</text></svg>"
+ },
+ {
+  "slot": "E-6-03",
+  "exam": "E",
+  "ksa": "603",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Planar line buffer area with round caps",
+  "prompt": "A 1,000 m road centerline is buffered by 50 m in a projected coordinate system, using round end caps. What is the approximate buffer area?",
+  "options": [
+   "About 100,000 m²",
+   "About 107,854 m²",
+   "About 157,080 m²",
+   "About 78,540 m²"
+  ],
+  "answer": 1,
+  "explanation": "Straight section: 1,000 × (2 × 50) = 100,000 m². The two round caps form one full circle: π × 50² = 7,854 m². Total is about 107,854 m². Using only the rectangle ignores the caps."
+ },
+ {
+  "slot": "E-6-04",
+  "exam": "E",
+  "ksa": "604",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Boolean raster expression and cell area",
+  "prompt": "Two aligned rasters have 30 m cells. Raster A rows are (12 8 15) and (11 20 7); raster B rows are (3 6 4) and (2 4 1). The expression (A > 10) AND (B < 5) returns 1 where true. What total area is covered by cells with value 1?",
+  "options": [
+   "1,800 m²",
+   "2,700 m²",
+   "5,400 m²",
+   "3,600 m²"
+  ],
+  "answer": 3,
+  "explanation": "Cell by cell: row 1 gives true, false, true; row 2 gives true, true, false. That is 4 true cells. Each cell is 30 × 30 = 900 m², so 4 × 900 = 3,600 m²."
+ },
+ {
+  "slot": "E-6-05",
+  "exam": "E",
+  "ksa": "605",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Least-squares prediction from four sites",
+  "prompt": "Four sites record impervious cover x (tens of percent) and stream temperature rise y (°C): (1, 2), (2, 3), (3, 5), (4, 6). A least-squares line is fitted. What temperature rise does it predict at x = 5?",
+  "options": [
+   "7.0 °C",
+   "8.0 °C",
+   "7.5 °C",
+   "6.5 °C"
+  ],
+  "answer": 2,
+  "explanation": "Means are x = 2.5 and y = 4. Sxy = 3 + 0.5 + 0.5 + 3 = 7 and Sxx = 5, so slope = 1.4 and intercept = 4 − 1.4 × 2.5 = 0.5. Prediction: 0.5 + 1.4 × 5 = 7.5 °C. Extending the last two points gives 7.0, which is not the fitted line."
+ },
+ {
+  "slot": "E-6-06",
+  "exam": "E",
+  "ksa": "601",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Result of a GROUP BY with HAVING",
+  "prompt": "A view is defined as:\nSELECT zone, AVG(area_ha) AS mean_ha FROM parcels GROUP BY zone HAVING SUM(area_ha) > 9;\nThe area_ha values are: zone A = 2, 3, 5; zone B = 4, 4; zone C = 1, 2, 2, 6. Which rows does the view return?",
+  "options": [
+   "A with 3.33 and C with 2.75",
+   "A with 10 and C with 11",
+   "B with 4.00 only",
+   "A with 3.33, B with 4.00 and C with 2.75"
+  ],
+  "answer": 0,
+  "explanation": "Sums are A = 10, B = 8 and C = 11, so only A and C satisfy HAVING SUM > 9. The column returned is the average: A = 10/3 = 3.33 and C = 11/4 = 2.75, not the sums."
+ },
+ {
+  "slot": "E-6-07",
+  "exam": "E",
+  "ksa": "602",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Class assignment loop with unsorted breaks",
+  "prompt": "breaks = [20, 60, 40]   # intended class limits\ndef classify(value):\n    cls = 1\n    for b in breaks:\n        if value <= b:\n            break\n        cls += 1\n    return cls\nprint([classify(v) for v in [10, 50, 70]])\nWhat is printed, and what is the cause of any misclassification?",
+  "options": [
+   "[1, 3, 4]; all values are classified correctly",
+   "[1, 2, 4]; the break list is not ascending, so 50 leaves the loop early",
+   "[1, 2, 4]; 50 is wrong because the test should use < instead of <=",
+   "[1, 2, 4]; the output is correct because break order never matters here"
+  ],
+  "answer": 1,
+  "explanation": "10 stops at 20 (class 1). 50 passes 20 but stops at 60, giving class 2 instead of 3. 70 passes all three breaks (class 4). The early exit assumes ascending limits; changing <= to < would not alter 50."
+ },
+ {
+  "slot": "E-6-08",
+  "exam": "E",
+  "ksa": "603",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Choosing an overlay that keeps one layer",
+  "prompt": "Parcels and flood zones (both polygons) are overlaid. The result must keep every parcel in full, split by flood zone where they overlap, and must exclude flood-zone areas lying outside any parcel. Which overlay is BEST?",
+  "options": [
+   "Union of the two layers",
+   "Intersect of the two layers",
+   "Erase of flood zones from parcels",
+   "Identity with parcels as the input layer"
+  ],
+  "answer": 3,
+  "explanation": "Identity retains all input features and adds overlay attributes where they overlap. Union would also keep flood-zone areas outside parcels, and Intersect would discard the unflooded parts of parcels."
+ },
+ {
+  "slot": "E-6-09",
+  "exam": "E",
+  "ksa": "604",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Binary rasters: multiply versus add",
+  "prompt": "Two binary suitability rasters (1 = suitable, 0 = unsuitable) are combined cell by cell. Which statement is TRUE?",
+  "options": [
+   "Adding them gives 1 only where both are suitable",
+   "Multiplying them gives 1 where either is suitable",
+   "Multiplying gives 1 only where both are suitable; adding gives 2 there",
+   "Adding them gives 0 where both are suitable"
+  ],
+  "answer": 2,
+  "explanation": "Multiplication acts as a Boolean AND: the product is 1 only when both cells are 1. Addition gives 2 where both are suitable, 1 where only one is, and 0 where neither is."
+ },
+ {
+  "slot": "E-6-10",
+  "exam": "E",
+  "ksa": "605",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Central tendency for nominal data",
+  "prompt": "Which measure of central tendency is appropriate for a nominal attribute such as land-cover class?",
+  "options": [
+   "Arithmetic mean",
+   "Mode",
+   "Median",
+   "Geometric mean"
+  ],
+  "answer": 1,
+  "explanation": "The mode is the most frequent category and needs no ordering or arithmetic. The median needs ordered values, and the means need numeric data."
+ },
+ {
+  "slot": "E-6-11",
+  "exam": "E",
+  "ksa": "601",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Partial text matching in SQL",
+  "prompt": "A user wants every street whose name begins with 'Oak', such as Oak Ave and Oakwood Dr. Which SQL predicate does this?",
+  "options": [
+   "name LIKE 'Oak%'",
+   "name = 'Oak'",
+   "name LIKE '%Oak'",
+   "name IN ('Oak')"
+  ],
+  "answer": 0,
+  "explanation": "LIKE with the % wildcard after the text matches any name starting with Oak. Equality and IN match only the exact value 'Oak', and a leading % matches names that end with Oak."
+ },
+ {
+  "slot": "E-6-12",
+  "exam": "E",
+  "ksa": "602",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Why classify rates rather than counts",
+  "prompt": "Why are raw counts generally unsuitable for classification on a choropleth map of zones of different sizes?",
+  "options": [
+   "Counts cannot be divided into class intervals by any method",
+   "Raw counts always create more classes than rates would do",
+   "Class breaks are valid only for percentages or ratios",
+   "Zone size drives counts, so rates or densities compare fairly"
+  ],
+  "answer": 3,
+  "explanation": "Counts mostly reflect how large or populous a zone is, so classes would show size rather than intensity. Rates or densities normalize for that, and counts can be classified mechanically."
+ },
+ {
+  "slot": "E-6-13",
+  "exam": "E",
+  "ksa": "603",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "topic": "Interpolating rainfall from clustered gauges",
+  "prompt": "A hydrologist interpolates annual rainfall for a mountain basin from 40 gauges. Thirty-six gauges are in valleys below 800 m and only four are on ridges above 1,500 m. IDW is proposed for a 100 m surface. Which concerns are valid? Select all that apply.",
+  "options": [
+   "Ridge estimates rest on very few gauges and will be highly uncertain",
+   "IDW can estimate values above the highest or below the lowest gauge reading",
+   "Valley-clustered gauges may bias the surface toward valley conditions",
+   "Rainfall varies with elevation, so a method using elevation as a covariate may suit better"
+  ],
+  "answers": [
+   0,
+   2,
+   3
+  ],
+  "explanation": "Sparse ridge sampling, clustered sampling bias and the elevation dependence are all valid concerns. The second statement is false: IDW is a weighted average, so its estimates stay within the range of the observed values."
+ },
+ {
+  "slot": "E-6-14",
+  "exam": "E",
+  "ksa": "604",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Integer division in a raster ratio",
+  "prompt": "An analyst computes (NIR − Red) / (NIR + Red) in a raster calculator that keeps the input data type, using two integer bands. The output is almost entirely 0 with occasional 1 or −1, although a continuous index between −1 and 1 was expected. Which is the MOST likely cause and fix?",
+  "options": [
+   "Bilinear resampling was applied; reproject using nearest neighbor",
+   "The output cell size is too large; match the input cell size",
+   "Integer division truncates the ratio; convert the bands to float first",
+   "NoData cells were ignored; fill them with zeros before calculating"
+  ],
+  "answer": 2,
+  "explanation": "When both operands are integers, the division truncates fractional results, leaving 0 except when the ratio is exactly ±1. Converting the inputs to floating point preserves the fractions. Resampling or cell size would not cause this pattern."
+ },
+ {
+  "slot": "E-6-15",
+  "exam": "E",
+  "ksa": "605",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Clustered regression residuals",
+  "prompt": "An ordinary least squares model predicts tract home values from income and building age. A map of the residuals shows a significant positive Moran's I, with clusters of over- and under-predicted tracts. Which is the MOST appropriate response?",
+  "options": [
+   "Independence is violated; add missing predictors or use a spatial model",
+   "Clustered residuals are normal and need no change to the model",
+   "OLS p-values are unaffected, so the results can be kept as is",
+   "Delete the clustered tracts as outliers and refit the same model"
+  ],
+  "answer": 0,
+  "explanation": "Spatially autocorrelated residuals break the independence assumption, signalling a missing variable or spatial process; inference from OLS becomes unreliable. Deleting clustered tracts only hides the problem."
+ },
+ {
+  "slot": "E-6-16",
+  "exam": "E",
+  "ksa": "601",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Nearest-N selection versus fixed radius",
+  "prompt": "A dispatcher needs the five fire hydrants closest to an incident point, with data in a projected CRS in meters. A fixed 200 m radius selection returns 2 hydrants in one area and 14 in another. Which query approach is BEST?",
+  "options": [
+   "Enlarge the radius to 1,000 m so that at least five hydrants are always returned to the dispatcher",
+   "Select the hydrants in the incident's census tract and keep the first five rows that are listed",
+   "Order all hydrants by distance to the incident point and keep the first five rows of the result",
+   "Select the five hydrants whose attribute rows were most recently edited by the maintenance crew"
+  ],
+  "explanation": "A nearest-N query sorts by distance and keeps the first N rows (for example ORDER BY distance LIMIT 5), so it returns five wherever the incident is. A fixed radius returns too few or too many, and tract or edit-date filters ignore distance.",
+  "answer": 2
+ },
+ {
+  "slot": "E-6-17",
+  "exam": "E",
+  "ksa": "602",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Classifying change data around zero",
+  "prompt": "A map shows percentage population change from −18% to +32% in five classes, and its purpose is to distinguish places that lost population from those that grew. Which classification choice BEST supports that purpose?",
+  "options": [
+   "Quantile breaks so each class holds equal counts",
+   "Five equal-interval classes starting at the minimum",
+   "Automatic natural breaks, accepting wherever the breaks fall",
+   "Class breaks placed at 0, with a diverging color scheme"
+  ],
+  "answer": 3,
+  "explanation": "The message depends on the sign, so no class may straddle zero. Equal-interval classes from −18 in steps of 10 would put zero inside the −8 to 2 class, and quantile or automatic natural breaks fall wherever the data dictate, so they may do the same. Only a scheme with a break at 0 guarantees the loss/growth split."
+ },
+ {
+  "slot": "E-6-18",
+  "exam": "E",
+  "ksa": "603",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Propagating DEM error through a model",
+  "prompt": "A flood-extent model subtracts a DEM (stated vertical RMSE 0.5 m) from modeled water-surface elevations, then derives depth classes and affected parcels. Managers need to know how DEM error affects the parcel count. Which approach is MOST appropriate?",
+  "options": [
+   "Report the single-run result and cite the RMSE in the metadata",
+   "Add 0.5 m to the DEM and rerun once as the worst case",
+   "Run many realizations with simulated DEM error and summarize counts",
+   "Apply a focal mean to the depth classes to remove the error"
+  ],
+  "answer": 2,
+  "explanation": "Monte Carlo simulation propagates input error through a nonlinear, multi-step model and yields a distribution of outcomes. A single rerun gives one case with no spread, and smoothing does not quantify uncertainty."
+ },
+ {
+  "slot": "F-6-01",
+  "exam": "F",
+  "ksa": "601",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Distance-based selection by location",
+  "prompt": "The diagram shows five wells and a river, with a scale bar. Wells within 100 m of the river line are selected. Which wells are selected?",
+  "options": [
+   "A, C and E",
+   "A, D and E",
+   "A and E only",
+   "A, B and E"
+  ],
+  "answer": 3,
+  "explanation": "Measured to the nearest point of the line, A (about 67 m), B (about 92 m) and E (about 58 m) are inside 100 m. C is about 150 m away. D lies about 117 m beyond the river's end, so it is out even though it is level with the line.",
+  "figure": "<svg viewBox=\"0 0 520 280\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"10\" y=\"22\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">Wells A–E and a river (map units are meters; see scale bar)</text><line x1=\"60\" y1=\"170\" x2=\"360\" y2=\"170\" stroke=\"#2f5d8a\" stroke-width=\"4\"/><text x=\"200\" y=\"193\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" text-anchor=\"middle\">River</text><circle cx=\"120\" cy=\"130\" r=\"6\" fill=\"#e9c46a\" stroke=\"#222\"/><text x=\"130\" y=\"134\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">A</text><circle cx=\"200\" cy=\"225\" r=\"6\" fill=\"#e9c46a\" stroke=\"#222\"/><text x=\"210\" y=\"229\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">B</text><circle cx=\"280\" cy=\"80\" r=\"6\" fill=\"#e9c46a\" stroke=\"#222\"/><text x=\"290\" y=\"84\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">C</text><circle cx=\"430\" cy=\"170\" r=\"6\" fill=\"#e9c46a\" stroke=\"#222\"/><text x=\"440\" y=\"174\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">D</text><circle cx=\"330\" cy=\"205\" r=\"6\" fill=\"#e9c46a\" stroke=\"#222\"/><text x=\"340\" y=\"209\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">E</text><line x1=\"60\" y1=\"262\" x2=\"120\" y2=\"262\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"60\" y1=\"257\" x2=\"60\" y2=\"267\" stroke=\"#222\"/><line x1=\"120\" y1=\"257\" x2=\"120\" y2=\"267\" stroke=\"#222\"/><text x=\"60\" y=\"251\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\" >0</text><text x=\"104\" y=\"251\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\" >100 m</text><text x=\"150\" y=\"266\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\" >Selection rule: within 100 m of the river line</text></svg>"
+ },
+ {
+  "slot": "F-6-02",
+  "exam": "F",
+  "ksa": "602",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Legend class ranges and gaps",
+  "prompt": "The diagram shows a legend for a four-class rate map. Which statement describes the PRIMARY problem with the class ranges?",
+  "options": [
+   "Four classes are too many for readers to compare",
+   "The ranges leave gaps and overlap, so some values fit no class",
+   "The sequential color ramp should be replaced by a diverging ramp",
+   "The class widths must be equal, so another method is needed"
+  ],
+  "answer": 1,
+  "explanation": "Classes must be mutually exclusive and exhaustive. A value of 10.5 falls between 10 and 11, 20.4 falls between 20 and 21, and 30.0 belongs to both 21–30 and 30–40. The colors and class count are fine.",
+  "figure": "<svg viewBox=\"0 0 520 240\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"10\" y=\"24\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" font-weight=\"bold\">Legend: infection rate per 1,000 residents</text><rect x=\"30\" y=\"42\" width=\"50\" height=\"26\" fill=\"#e5f1e1\" stroke=\"#333\"/><text x=\"95\" y=\"60\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" >0 – 10</text><rect x=\"30\" y=\"76\" width=\"50\" height=\"26\" fill=\"#b7dcae\" stroke=\"#333\"/><text x=\"95\" y=\"94\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" >11 – 20</text><rect x=\"30\" y=\"110\" width=\"50\" height=\"26\" fill=\"#74b872\" stroke=\"#333\"/><text x=\"95\" y=\"128\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" >21 – 30</text><rect x=\"30\" y=\"144\" width=\"50\" height=\"26\" fill=\"#2f8a4a\" stroke=\"#333\"/><text x=\"95\" y=\"162\" font-family=\"sans-serif\" font-size=\"14\" fill=\"#222\" >30 – 40</text><text x=\"10\" y=\"205\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >Rate values in the data are decimals, for example 10.5, 20.4 and 30.0.</text><text x=\"10\" y=\"225\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\" >All values range from 0 to 40.</text></svg>"
+ },
+ {
+  "slot": "F-6-03",
+  "exam": "F",
+  "ksa": "603",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Joint accuracy of two overlaid layers",
+  "prompt": "A land-cover layer is correct for 90% of its area and a soils layer for 80% of its area. Assuming the errors are independent, about what share of a combined overlay is correct in both layers?",
+  "options": [
+   "About 72%",
+   "About 85%",
+   "About 80%",
+   "About 98%"
+  ],
+  "answer": 0,
+  "explanation": "For independent errors the joint probability is the product: 0.90 × 0.80 = 0.72. The overlay can be no more accurate than its weakest input. The 98% distractor is the chance that at least one layer is right."
+ },
+ {
+  "slot": "F-6-04",
+  "exam": "F",
+  "ksa": "604",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Rainfall volume from a depth raster",
+  "prompt": "A 2 × 2 raster of rainfall depth has 100 m × 100 m cells holding 20, 30, 40 and 10 mm. What is the total rainfall volume over the raster?",
+  "options": [
+   "100 m³",
+   "10,000 m³",
+   "1,000 m³",
+   "100,000 m³"
+  ],
+  "answer": 2,
+  "explanation": "The depths sum to 100 mm = 0.1 m. Each cell is 10,000 m², so volume = 0.1 × 10,000 = 1,000 m³. Equivalently, the mean of 25 mm is 0.025 m over 40,000 m²."
+ },
+ {
+  "slot": "F-6-05",
+  "exam": "F",
+  "ksa": "605",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Share of a normal distribution below a value",
+  "prompt": "A tract's rate is 78 per 10,000 in a region where rates are approximately normal with mean 60 and standard deviation 12. About what percentage of tracts have lower rates?",
+  "options": [
+   "About 84%",
+   "About 93%",
+   "About 97%",
+   "About 99%"
+  ],
+  "answer": 1,
+  "explanation": "z = (78 − 60) / 12 = 1.5. The standard normal cumulative probability at 1.5 is about 0.933, so roughly 93% of tracts are lower. 84% corresponds to z = 1, and about 97.7% to z = 2."
+ },
+ {
+  "slot": "F-6-06",
+  "exam": "F",
+  "ksa": "601",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Row count of a UNION view",
+  "prompt": "A view is defined as:\nSELECT site_id FROM inspections_2025 UNION SELECT site_id FROM inspections_2026;\nThe 2025 table holds site_id 1, 2, 3, 4, 5, 6 and the 2026 table holds 4, 5, 6, 7, 8. How many rows does the view return?",
+  "options": [
+   "3",
+   "11",
+   "9",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "UNION removes duplicates, so the result is the distinct ids 1 through 8, which is 8 rows. UNION ALL would keep all 6 + 5 = 11 rows."
+ },
+ {
+  "slot": "F-6-07",
+  "exam": "F",
+  "ksa": "602",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "CASE reclassification and NULL handling",
+  "prompt": "SELECT parcel_id,\n  CASE WHEN slope_pct < 5 THEN 'Flat'\n       WHEN slope_pct <= 15 THEN 'Moderate'\n       ELSE 'Steep' END AS slope_class\nFROM parcels;\nFour parcels have slope_pct of 3, 15, 15.5 and NULL. Which result is correct, and what does it imply?",
+  "options": [
+   "Flat, Moderate, Steep, Steep; the unknown slope is silently counted as Steep",
+   "Flat, Moderate, Steep, NULL; the unknown slope is left unclassified",
+   "Flat, Steep, Steep, Steep; the value 15 falls in the upper class",
+   "Flat, Moderate, Steep, and an error, because CASE cannot test NULL values"
+  ],
+  "answer": 0,
+  "explanation": "WHEN tests on NULL evaluate to unknown, so they are skipped and the ELSE branch applies: the NULL parcel becomes Steep. 15 satisfies <= 15 and is Moderate. A WHEN slope_pct IS NULL branch is needed to avoid this."
+ },
+ {
+  "slot": "F-6-08",
+  "exam": "F",
+  "ksa": "603",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Thiessen polygons versus IDW",
+  "prompt": "Which statement correctly contrasts Thiessen (proximity) polygons with IDW interpolation when estimating a variable from sample points?",
+  "options": [
+   "Both create smooth gradients, but only IDW relies on the sampled values",
+   "Thiessen blends several samples together, whereas IDW simply copies the nearest sample's value",
+   "Thiessen assigns the nearest sample's value in abrupt steps; IDW blends nearby samples gradually",
+   "Both copy the nearest sample's value, but IDW is limited to categorical data"
+  ],
+  "answer": 2,
+  "explanation": "Thiessen polygons assign every location the value of its closest point, producing a stepped surface with edges at polygon boundaries. IDW computes distance-weighted averages of nearby points for a gradual surface."
+ },
+ {
+  "slot": "F-6-09",
+  "exam": "F",
+  "ksa": "604",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Classifying map algebra operation types",
+  "prompt": "Which classification of map algebra operation types is correct?",
+  "options": [
+   "Reclassify is focal, slope is zonal, Euclidean distance is local",
+   "Reclassify is local, slope is focal, Euclidean distance is global",
+   "Reclassify is global, slope is local, Euclidean distance is focal",
+   "Reclassify is zonal, slope is global, Euclidean distance is local"
+  ],
+  "answer": 1,
+  "explanation": "Reclassify works cell by cell (local). Slope uses each cell's neighborhood (focal). Euclidean distance depends on source cells anywhere in the raster (global)."
+ },
+ {
+  "slot": "F-6-10",
+  "exam": "F",
+  "ksa": "605",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Interpreting a correlation coefficient",
+  "prompt": "A study finds r = −0.85 between distance from a transit station and nearby rent. Which interpretation is MOST appropriate?",
+  "options": [
+   "A strong inverse linear association; causation is not shown",
+   "Distance explains 85% of rent variation and causes the decline",
+   "A weak association because the coefficient is negative",
+   "Rent falls by 0.85 units for each kilometer of distance"
+  ],
+  "answer": 0,
+  "explanation": "An r of −0.85 means a strong negative linear association; it does not prove cause. Variance explained is r² = 0.72, not 85%, and r is not a regression slope."
+ },
+ {
+  "slot": "F-6-11",
+  "exam": "F",
+  "ksa": "601",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Listing unique values in SQL",
+  "prompt": "Which query returns each land-use code in a parcels table once, without repeats?",
+  "options": [
+   "SELECT landuse FROM parcels ORDER BY landuse",
+   "SELECT landuse FROM parcels WHERE landuse IS UNIQUE",
+   "SELECT COUNT(landuse) FROM parcels",
+   "SELECT DISTINCT landuse FROM parcels"
+  ],
+  "answer": 3,
+  "explanation": "DISTINCT removes duplicate rows from the result. ORDER BY only sorts, and COUNT returns one number. IS UNIQUE is not a valid standard SQL predicate."
+ },
+ {
+  "slot": "F-6-12",
+  "exam": "F",
+  "ksa": "602",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Numeric classification of nominal codes",
+  "prompt": "A parcels field holds land-use codes 1 to 4 that stand for Residential, Commercial, Industrial and Park. Why is a numeric classification method such as equal interval inappropriate for this field?",
+  "options": [
+   "Codes are labels, so numeric intervals and order have no meaning",
+   "Numeric methods need more than four distinct values to work",
+   "Equal interval can only be applied to floating-point fields",
+   "Integer fields cannot be divided into more than one class"
+  ],
+  "answer": 0,
+  "explanation": "The codes are nominal labels with no order or distance, so interval, quantile or standard deviation classes would group unrelated categories by arbitrary numbers. Categories should be treated as unique values (or grouped by meaning). The integer type itself is not the issue."
+ },
+ {
+  "slot": "F-6-13",
+  "exam": "F",
+  "ksa": "603",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "topic": "Requirements for drive-time service areas",
+  "prompt": "An agency will build 10-minute drive-time service areas around fire stations using a road network dataset. Which are required for a reliable result? Select all that apply.",
+  "options": [
+   "A 10 km straight-line radius used as the search limit for every station",
+   "An impedance attribute, such as travel time, on each road segment",
+   "Connectivity in which overpasses and underpasses do not join at crossings",
+   "One-way and turn restrictions where they affect travel"
+  ],
+  "answers": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "Travel time, correct connectivity and movement restrictions determine reachable network distance. A straight-line radius is not required and would ignore the network that the analysis is meant to follow."
+ },
+ {
+  "slot": "F-6-14",
+  "exam": "F",
+  "ksa": "604",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Combining rasters on different scales",
+  "prompt": "A suitability model adds a slope raster (0 to 45 degrees) and a distance-to-road raster (0 to 5,000 m) with weights of 0.5 each, using the raw cell values. The output depends almost entirely on road distance. What is the BEST correction?",
+  "options": [
+   "Switch the combination from a weighted sum to a focal mean using a 3 x 3 moving window on each cell",
+   "Reclassify both inputs to a common suitability scale, such as 1 to 10, before weighting",
+   "Reproject both rasters into a different projected CRS before the weighted sum is run on them again",
+   "Resample the slope raster to the cell size of the road-distance raster, and then add the two together"
+  ],
+  "explanation": "Raw values with very different ranges let the larger-valued layer dominate whatever the weights say, so each input must first be reclassified to a common scale and direction. Changing the CRS, cell size or window does not fix the unit mismatch.",
+  "answer": 1
+ },
+ {
+  "slot": "F-6-15",
+  "exam": "F",
+  "ksa": "605",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Collinear predictors in regression",
+  "prompt": "A regression of county pollution levels uses percent impervious surface and population density as predictors, and the two correlate at r = 0.95. The coefficients change sign when a few counties are removed. Which is the MOST appropriate response?",
+  "options": [
+   "Add more correlated predictors so the errors cancel",
+   "Report the coefficients as stable because R² is high",
+   "Standardize the response variable and keep both predictors",
+   "Check variance inflation and drop or combine one predictor"
+  ],
+  "answer": 3,
+  "explanation": "Highly collinear predictors make coefficient estimates unstable even when R² is high. Diagnosing with a variance inflation factor and removing or combining a predictor addresses it. Standardizing the response does not."
+ },
+ {
+  "slot": "F-6-16",
+  "exam": "F",
+  "ksa": "601",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Date queries on timestamp fields",
+  "prompt": "Inspection records use a timestamp field, and the date literal '2026-03-31' is read as midnight. The query WHERE inspected <= '2026-03-31' is meant to return everything through March 31 but misses records stamped 2026-03-31 14:30. Which fix is BEST?",
+  "options": [
+   "Use inspected = '2026-03-31' with the same field",
+   "Sort the table by inspected before running the query",
+   "Use inspected < '2026-04-01' to include the entire day",
+   "Use inspected > '2026-03-30' as the end-date test"
+  ],
+  "answer": 2,
+  "explanation": "A timestamp after midnight on March 31 is greater than the literal, so <= excludes it. Testing against the start of the next day (< '2026-04-01') captures the whole day, whereas the last option would also return April records."
+ },
+ {
+  "slot": "F-6-17",
+  "exam": "F",
+  "ksa": "602",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Supervised classification and accuracy checks",
+  "prompt": "An agency must map six legally defined land-cover classes from multispectral imagery. It has 40 field-verified training polygons per class and needs a defensible accuracy statement. Which workflow is MOST appropriate?",
+  "options": [
+   "Unsupervised clustering, then label the clusters without independent checks",
+   "Supervised classification, with held-out points for accuracy checks",
+   "A single-band threshold split into six equal-interval classes",
+   "Supervised classification evaluated only on the training polygons"
+  ],
+  "answer": 1,
+  "explanation": "Known classes with training data call for supervised classification, and an honest accuracy figure needs reference samples independent of training. Testing on the training polygons overstates accuracy."
+ },
+ {
+  "slot": "F-6-18",
+  "exam": "F",
+  "ksa": "603",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Study area effect on nearest-neighbor analysis",
+  "prompt": "Trees were mapped across a 2 km² forested island, but the analyst runs an average nearest-neighbor test using a 20 km² bounding rectangle that is mostly ocean, and the result indicates strong clustering. What is the MOST appropriate interpretation?",
+  "options": [
+   "The oversized area inflates clustering; use the island boundary",
+   "The result is valid because a bounding rectangle is the required default",
+   "Nearest-neighbor distances ignore area, so only the point count matters",
+   "Use an even larger rectangle so the clustering shows more clearly"
+  ],
+  "answer": 0,
+  "explanation": "The expected nearest-neighbor distance depends on density, which depends on the area used. A too-large area lowers density, raises the expected distance and makes observed points look clustered. Use the true habitat area."
+ }
+]

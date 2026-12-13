@@ -1,0 +1,1282 @@
+[
+ {
+  "cat": 1,
+  "ksa": "101",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "1-01"
+ },
+ {
+  "cat": 1,
+  "ksa": "102",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "1-02"
+ },
+ {
+  "cat": 1,
+  "ksa": "103",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "1-03"
+ },
+ {
+  "cat": 1,
+  "ksa": "104",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "1-04"
+ },
+ {
+  "cat": 1,
+  "ksa": "101",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "1-05"
+ },
+ {
+  "cat": 1,
+  "ksa": "102",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "1-06"
+ },
+ {
+  "cat": 1,
+  "ksa": "103",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "1-07"
+ },
+ {
+  "cat": 1,
+  "ksa": "104",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "1-08"
+ },
+ {
+  "cat": 1,
+  "ksa": "101",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "1-09"
+ },
+ {
+  "cat": 1,
+  "ksa": "102",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "1-10"
+ },
+ {
+  "cat": 1,
+  "ksa": "103",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "1-11"
+ },
+ {
+  "cat": 1,
+  "ksa": "104",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "1-12"
+ },
+ {
+  "cat": 1,
+  "ksa": "101",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "1-13"
+ },
+ {
+  "cat": 1,
+  "ksa": "102",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "1-14"
+ },
+ {
+  "cat": 1,
+  "ksa": "103",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "1-15"
+ },
+ {
+  "cat": 1,
+  "ksa": "104",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "1-16"
+ },
+ {
+  "cat": 2,
+  "ksa": "201",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-01"
+ },
+ {
+  "cat": 2,
+  "ksa": "202",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-02"
+ },
+ {
+  "cat": 2,
+  "ksa": "203",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-03"
+ },
+ {
+  "cat": 2,
+  "ksa": "204",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-04"
+ },
+ {
+  "cat": 2,
+  "ksa": "205",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "2-05"
+ },
+ {
+  "cat": 2,
+  "ksa": "206",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-06"
+ },
+ {
+  "cat": 2,
+  "ksa": "207",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-07"
+ },
+ {
+  "cat": 2,
+  "ksa": "208",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-08"
+ },
+ {
+  "cat": 2,
+  "ksa": "201",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "2-09"
+ },
+ {
+  "cat": 2,
+  "ksa": "202",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "2-10"
+ },
+ {
+  "cat": 2,
+  "ksa": "203",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "2-11"
+ },
+ {
+  "cat": 2,
+  "ksa": "204",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "2-12"
+ },
+ {
+  "cat": 2,
+  "ksa": "205",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-13"
+ },
+ {
+  "cat": 2,
+  "ksa": "206",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "2-14"
+ },
+ {
+  "cat": 2,
+  "ksa": "207",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "2-15"
+ },
+ {
+  "cat": 2,
+  "ksa": "208",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-16"
+ },
+ {
+  "cat": 2,
+  "ksa": "201",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "2-17"
+ },
+ {
+  "cat": 2,
+  "ksa": "202",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "2-18"
+ },
+ {
+  "cat": 2,
+  "ksa": "203",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "2-19"
+ },
+ {
+  "cat": 2,
+  "ksa": "204",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "2-20"
+ },
+ {
+  "cat": 2,
+  "ksa": "205",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "2-21"
+ },
+ {
+  "cat": 2,
+  "ksa": "206",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "2-22"
+ },
+ {
+  "cat": 2,
+  "ksa": "207",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "2-23"
+ },
+ {
+  "cat": 2,
+  "ksa": "208",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "2-24"
+ },
+ {
+  "cat": 3,
+  "ksa": "301",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "3-01"
+ },
+ {
+  "cat": 3,
+  "ksa": "302",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "3-02"
+ },
+ {
+  "cat": 3,
+  "ksa": "303",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "3-03"
+ },
+ {
+  "cat": 3,
+  "ksa": "304",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "3-04"
+ },
+ {
+  "cat": 3,
+  "ksa": "301",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "3-05"
+ },
+ {
+  "cat": 3,
+  "ksa": "302",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "3-06"
+ },
+ {
+  "cat": 3,
+  "ksa": "303",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "3-07"
+ },
+ {
+  "cat": 3,
+  "ksa": "304",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "3-08"
+ },
+ {
+  "cat": 3,
+  "ksa": "301",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "3-09"
+ },
+ {
+  "cat": 3,
+  "ksa": "302",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "3-10"
+ },
+ {
+  "cat": 3,
+  "ksa": "303",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "3-11"
+ },
+ {
+  "cat": 3,
+  "ksa": "304",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "3-12"
+ },
+ {
+  "cat": 3,
+  "ksa": "301",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "3-13"
+ },
+ {
+  "cat": 3,
+  "ksa": "302",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "3-14"
+ },
+ {
+  "cat": 3,
+  "ksa": "303",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "3-15"
+ },
+ {
+  "cat": 3,
+  "ksa": "304",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "3-16"
+ },
+ {
+  "cat": 4,
+  "ksa": "401",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-01"
+ },
+ {
+  "cat": 4,
+  "ksa": "402",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-02"
+ },
+ {
+  "cat": 4,
+  "ksa": "403",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "4-03"
+ },
+ {
+  "cat": 4,
+  "ksa": "404",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "4-04"
+ },
+ {
+  "cat": 4,
+  "ksa": "405",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-05"
+ },
+ {
+  "cat": 4,
+  "ksa": "401",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-06"
+ },
+ {
+  "cat": 4,
+  "ksa": "402",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "4-07"
+ },
+ {
+  "cat": 4,
+  "ksa": "403",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "4-08"
+ },
+ {
+  "cat": 4,
+  "ksa": "404",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "4-09"
+ },
+ {
+  "cat": 4,
+  "ksa": "405",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "4-10"
+ },
+ {
+  "cat": 4,
+  "ksa": "401",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-11"
+ },
+ {
+  "cat": 4,
+  "ksa": "402",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "4-12"
+ },
+ {
+  "cat": 4,
+  "ksa": "403",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "4-13"
+ },
+ {
+  "cat": 4,
+  "ksa": "404",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-14"
+ },
+ {
+  "cat": 4,
+  "ksa": "405",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "4-15"
+ },
+ {
+  "cat": 4,
+  "ksa": "401",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-16"
+ },
+ {
+  "cat": 4,
+  "ksa": "402",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "4-17"
+ },
+ {
+  "cat": 4,
+  "ksa": "403",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "4-18"
+ },
+ {
+  "cat": 5,
+  "ksa": "501",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-01"
+ },
+ {
+  "cat": 5,
+  "ksa": "502",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-02"
+ },
+ {
+  "cat": 5,
+  "ksa": "503",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-03"
+ },
+ {
+  "cat": 5,
+  "ksa": "504",
+  "style": "calculation",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "5-04"
+ },
+ {
+  "cat": 5,
+  "ksa": "501",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "5-05"
+ },
+ {
+  "cat": 5,
+  "ksa": "502",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-06"
+ },
+ {
+  "cat": 5,
+  "ksa": "503",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-07"
+ },
+ {
+  "cat": 5,
+  "ksa": "504",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-08"
+ },
+ {
+  "cat": 5,
+  "ksa": "501",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "5-09"
+ },
+ {
+  "cat": 5,
+  "ksa": "502",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "5-10"
+ },
+ {
+  "cat": 5,
+  "ksa": "503",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "5-11"
+ },
+ {
+  "cat": 5,
+  "ksa": "504",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "5-12"
+ },
+ {
+  "cat": 5,
+  "ksa": "501",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-13"
+ },
+ {
+  "cat": 5,
+  "ksa": "502",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "5-14"
+ },
+ {
+  "cat": 5,
+  "ksa": "503",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "5-15"
+ },
+ {
+  "cat": 5,
+  "ksa": "504",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "5-16"
+ },
+ {
+  "cat": 5,
+  "ksa": "501",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "5-17"
+ },
+ {
+  "cat": 5,
+  "ksa": "502",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "5-18"
+ },
+ {
+  "cat": 6,
+  "ksa": "601",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-01"
+ },
+ {
+  "cat": 6,
+  "ksa": "602",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-02"
+ },
+ {
+  "cat": 6,
+  "ksa": "603",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-03"
+ },
+ {
+  "cat": 6,
+  "ksa": "604",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-04"
+ },
+ {
+  "cat": 6,
+  "ksa": "605",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-05"
+ },
+ {
+  "cat": 6,
+  "ksa": "601",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-06"
+ },
+ {
+  "cat": 6,
+  "ksa": "602",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "6-07"
+ },
+ {
+  "cat": 6,
+  "ksa": "603",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-08"
+ },
+ {
+  "cat": 6,
+  "ksa": "604",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-09"
+ },
+ {
+  "cat": 6,
+  "ksa": "605",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "6-10"
+ },
+ {
+  "cat": 6,
+  "ksa": "601",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "6-11"
+ },
+ {
+  "cat": 6,
+  "ksa": "602",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "6-12"
+ },
+ {
+  "cat": 6,
+  "ksa": "603",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "slot": "6-13"
+ },
+ {
+  "cat": 6,
+  "ksa": "604",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "6-14"
+ },
+ {
+  "cat": 6,
+  "ksa": "605",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "6-15"
+ },
+ {
+  "cat": 6,
+  "ksa": "601",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "6-16"
+ },
+ {
+  "cat": 6,
+  "ksa": "602",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "6-17"
+ },
+ {
+  "cat": 6,
+  "ksa": "603",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "6-18"
+ },
+ {
+  "cat": 7,
+  "ksa": "701",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-01"
+ },
+ {
+  "cat": 7,
+  "ksa": "702",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-02"
+ },
+ {
+  "cat": 7,
+  "ksa": "703",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-03"
+ },
+ {
+  "cat": 7,
+  "ksa": "704",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-04"
+ },
+ {
+  "cat": 7,
+  "ksa": "701",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "7-05"
+ },
+ {
+  "cat": 7,
+  "ksa": "702",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-06"
+ },
+ {
+  "cat": 7,
+  "ksa": "703",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "7-07"
+ },
+ {
+  "cat": 7,
+  "ksa": "704",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-08"
+ },
+ {
+  "cat": 7,
+  "ksa": "701",
+  "style": "comparison",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "7-09"
+ },
+ {
+  "cat": 7,
+  "ksa": "702",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-10"
+ },
+ {
+  "cat": 7,
+  "ksa": "703",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "7-11"
+ },
+ {
+  "cat": 7,
+  "ksa": "704",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "7-12"
+ },
+ {
+  "cat": 7,
+  "ksa": "701",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "7-13"
+ },
+ {
+  "cat": 7,
+  "ksa": "702",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "7-14"
+ },
+ {
+  "cat": 7,
+  "ksa": "703",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "slot": "7-15"
+ },
+ {
+  "cat": 7,
+  "ksa": "704",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "7-16"
+ },
+ {
+  "cat": 8,
+  "ksa": "801",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "8-01"
+ },
+ {
+  "cat": 8,
+  "ksa": "802",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "8-02"
+ },
+ {
+  "cat": 8,
+  "ksa": "803",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "8-03"
+ },
+ {
+  "cat": 8,
+  "ksa": "801",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "8-04"
+ },
+ {
+  "cat": 8,
+  "ksa": "802",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "8-05"
+ },
+ {
+  "cat": 8,
+  "ksa": "803",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "8-06"
+ },
+ {
+  "cat": 8,
+  "ksa": "801",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "8-07"
+ },
+ {
+  "cat": 8,
+  "ksa": "802",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "8-08"
+ },
+ {
+  "cat": 8,
+  "ksa": "803",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "8-09"
+ },
+ {
+  "cat": 8,
+  "ksa": "801",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "8-10"
+ },
+ {
+  "cat": 8,
+  "ksa": "802",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "8-11"
+ },
+ {
+  "cat": 9,
+  "ksa": "901",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "9-01"
+ },
+ {
+  "cat": 9,
+  "ksa": "902",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "9-02"
+ },
+ {
+  "cat": 9,
+  "ksa": "903",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "9-03"
+ },
+ {
+  "cat": 9,
+  "ksa": "901",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "9-04"
+ },
+ {
+  "cat": 9,
+  "ksa": "902",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "9-05"
+ },
+ {
+  "cat": 9,
+  "ksa": "903",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "9-06"
+ },
+ {
+  "cat": 9,
+  "ksa": "901",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "9-07"
+ },
+ {
+  "cat": 9,
+  "ksa": "902",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "9-08"
+ },
+ {
+  "cat": 9,
+  "ksa": "903",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "9-09"
+ },
+ {
+  "cat": 9,
+  "ksa": "901",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "9-10"
+ },
+ {
+  "cat": 9,
+  "ksa": "902",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "9-11"
+ },
+ {
+  "cat": 10,
+  "ksa": "1001",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "10-01"
+ },
+ {
+  "cat": 10,
+  "ksa": "1002",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "10-02"
+ },
+ {
+  "cat": 10,
+  "ksa": "1003",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "10-03"
+ },
+ {
+  "cat": 10,
+  "ksa": "1004",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": true,
+  "slot": "10-04"
+ },
+ {
+  "cat": 10,
+  "ksa": "1005",
+  "style": "conceptual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "slot": "10-05"
+ },
+ {
+  "cat": 10,
+  "ksa": "1001",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "10-06"
+ },
+ {
+  "cat": 10,
+  "ksa": "1002",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "10-07"
+ },
+ {
+  "cat": 10,
+  "ksa": "1003",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "slot": "10-08"
+ },
+ {
+  "cat": 10,
+  "ksa": "1004",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "10-09"
+ },
+ {
+  "cat": 10,
+  "ksa": "1005",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "10-10"
+ },
+ {
+  "cat": 10,
+  "ksa": "1001",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "slot": "10-11"
+ },
+ {
+  "cat": 10,
+  "ksa": "1002",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "slot": "10-12"
+ }
+]

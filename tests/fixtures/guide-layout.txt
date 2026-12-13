@@ -1,0 +1,40 @@
+TABLE OF CONTENTS
+101 - UNDERSTANDING OF DATUMS ........ 5
+Sample Question ........ 6
+1 - CONCEPTUAL FOUNDATIONS
+101 - UNDERSTANDING OF DATUMS AND TEST TOPICS
+Intro paragraph about the topic for testing.
+KEY CONCEPTS AND TERMONOLOGY
+Test term one
+SAMPLE QUESTION
+Which test fixture value is the
+first option here?
+A) Fixture alpha that wraps
+onto a second line
+B) Fixture beta
+C) Fixture gamma
+D) Fixture delta
+Answer: A) Fixture alpha that wraps onto a second line
+Explanation: Alpha is first in this invented fixture.
+207 - TEMPORAL TEST DATA
+SAMPLE QUESTION
+Which of these invented items are temporal in this fixture?
+A) Item one
+B) Item two
+C) Item three
+D) Item four
+Answer: All the above, each is an invented temporal item.
+These are all made up for the parser test.
+1004. PROFESSIONAL TEST TOPIC
+KEY CONCEPTS AND TERMONOLOGY
+No sample question here.
+1005. ANOTHER PROFESSIONAL TEST TOPIC
+SAMPLE QUESTION
+What does this invented fixture ask?
+(A) Option one for fixture
+(B) Option two for fixture
+(C) Option three for fixture
+(D) Option four for fixture
+The answer is B). Because the fixture says so.
+APPENDICES
+A – EXAM BLUEPRINT

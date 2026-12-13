@@ -1,0 +1,586 @@
+[
+ {
+  "slot": "E-7-01",
+  "exam": "E",
+  "ksa": "701",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Join path across related tables",
+  "prompt": "Using the diagram, a report must list each inspection together with the district_name of the district containing the inspected parcel. Which join path is correct?",
+  "options": [
+   "Join INSPECTION directly to DISTRICT on inspection_id = district_id",
+   "Join INSPECTION to PARCEL on parcel_id, then PARCEL to DISTRICT on district_id",
+   "Join DISTRICT to PARCEL on parcel_id, then PARCEL to INSPECTION on apn",
+   "Use no join, because district_name can be read from the parcel_id value stored in INSPECTION"
+  ],
+  "answer": 1,
+  "explanation": "INSPECTION holds only a parcel_id foreign key and PARCEL holds the district_id foreign key, so the district is reached through two joins. A direct join on unrelated key columns would match unrelated rows.",
+  "figure": "<svg viewBox=\"0 0 520 210\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"520\" height=\"210\" fill=\"#fff\"/><rect x=\"15\" y=\"30\" width=\"140\" height=\"78\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"15\" y=\"30\" width=\"140\" height=\"28\" fill=\"#e8f0fa\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"85.0\" y=\"49\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#222\">DISTRICT</text><text x=\"23\" y=\"75\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">district_id (PK)</text><text x=\"23\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">district_name</text><rect x=\"190\" y=\"30\" width=\"140\" height=\"100\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"190\" y=\"30\" width=\"140\" height=\"28\" fill=\"#e8f0fa\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"260.0\" y=\"49\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#222\">PARCEL</text><text x=\"198\" y=\"75\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">parcel_id (PK)</text><text x=\"198\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">district_id (FK)</text><text x=\"198\" y=\"119\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">apn</text><rect x=\"365\" y=\"30\" width=\"140\" height=\"100\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"365\" y=\"30\" width=\"140\" height=\"28\" fill=\"#e8f0fa\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"435.0\" y=\"49\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#222\">INSPECTION</text><text x=\"373\" y=\"75\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">inspection_id (PK)</text><text x=\"373\" y=\"97\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">parcel_id (FK)</text><text x=\"373\" y=\"119\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">insp_date</text><line x1=\"155\" y1=\"80\" x2=\"190\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"80\" x2=\"365\" y2=\"80\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"158\" y=\"72\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">1</text><text x=\"176\" y=\"72\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">N</text><text x=\"333\" y=\"72\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">1</text><text x=\"351\" y=\"72\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"13\" fill=\"#222\">N</text><text x=\"260\" y=\"185\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">1 = one record, N = many records, PK = primary key, FK = foreign key</text></svg>"
+ },
+ {
+  "slot": "E-7-02",
+  "exam": "E",
+  "ksa": "702",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Estimating table row volume",
+  "prompt": "A designer is sizing a sensor table. 1,200 sensors each report one reading every 15 minutes, around the clock, and each reading is stored as one row. How many rows will the table receive in 30 days?",
+  "options": [
+   "3,456,000",
+   "345,600",
+   "1,728,000",
+   "34,560,000"
+  ],
+  "answer": 0,
+  "explanation": "Readings per sensor per day = 4 per hour x 24 = 96; per 30 days = 96 x 30 = 2,880; for all sensors 2,880 x 1,200 = 3,456,000. The 1,728,000 figure wrongly assumes 30-minute reporting."
+ },
+ {
+  "slot": "E-7-03",
+  "exam": "E",
+  "ksa": "703",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Savepoints and partial rollback",
+  "prompt": "BEGIN;\nUPDATE parcel SET status = 'Retired' WHERE id = 10;\nSAVEPOINT s1;\nUPDATE parcel SET status = 'Retired' WHERE id = 11;\nROLLBACK TO SAVEPOINT s1;\nUPDATE parcel SET status = 'Vacant' WHERE id = 12;\nCOMMIT;\n\nWhich parcel changes are stored after the COMMIT?",
+  "options": [
+   "Parcels 10, 11 and 12, because every update made before the COMMIT is kept",
+   "Parcel 12 only, because the rollback undoes every earlier statement",
+   "Parcels 10 and 12 only, because only the work after the savepoint is undone",
+   "None, because ROLLBACK TO SAVEPOINT cancels the entire transaction"
+  ],
+  "answer": 2,
+  "explanation": "Rolling back to a savepoint undoes only the work done after that savepoint (parcel 11); the earlier update to parcel 10 and the later update to parcel 12 are committed. It does not cancel the whole transaction."
+ },
+ {
+  "slot": "E-7-04",
+  "exam": "E",
+  "ksa": "704",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "SQL injection from string concatenation",
+  "prompt": "name = request.get('owner')\nsql = \"SELECT * FROM parcels WHERE owner = '\" + name + \"'\"\nrun(sql)\n\nA user submits the owner value:  x' OR '1'='1\nWhich statement is TRUE, and what is the BEST fix?",
+  "options": [
+   "The input is treated only as a name, so no rows return and no change is needed",
+   "The input returns every parcel; show generic error messages but keep the concatenated query and leave the rest unchanged",
+   "The input returns every parcel; block the word OR in submitted names",
+   "The input makes the condition always true and returns every parcel; bind the value as a query parameter"
+  ],
+  "answer": 3,
+  "explanation": "Concatenation lets the input rewrite the SQL logic, so the WHERE clause becomes true for every row. Parameterized queries keep data separate from code; blocklisting words or hiding errors leaves the flaw in place."
+ },
+ {
+  "slot": "E-7-05",
+  "exam": "E",
+  "ksa": "701",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "UNION, UNION ALL and EXCEPT row counts",
+  "prompt": "Table a(id) holds the rows 1, 2, 2, 3. Table b(id) holds the rows 2, 3, 3, 4. Three queries run:\nQ1: SELECT id FROM a UNION SELECT id FROM b;\nQ2: SELECT id FROM a UNION ALL SELECT id FROM b;\nQ3: SELECT id FROM a EXCEPT SELECT id FROM b;\n\nHow many rows do Q1, Q2 and Q3 return, respectively?",
+  "options": [
+   "4, 8, 1",
+   "8, 4, 1",
+   "4, 8, 2",
+   "4, 4, 1"
+  ],
+  "answer": 0,
+  "explanation": "UNION removes duplicates: {1,2,3,4} = 4 rows. UNION ALL keeps all 4 + 4 = 8 rows. EXCEPT also de-duplicates: {1,2,3} minus {2,3,4} = {1} = 1 row. Only EXCEPT ALL would return 2."
+ },
+ {
+  "slot": "E-7-06",
+  "exam": "E",
+  "ksa": "702",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Leading zeros lost in numeric key",
+  "prompt": "CREATE TABLE county (fips INTEGER PRIMARY KEY, name TEXT);\nINSERT INTO county VALUES (01001, 'Autauga');\n\nA join to a census file keyed on the five-character code '01001' finds no match for this row. Which design change BEST fixes the root cause?",
+  "options": [
+   "Define fips as BIGINT so that longer numeric codes can be stored without overflow in the column",
+   "Define fips as a fixed-length five-character text column and store the value as 01001",
+   "Keep INTEGER and ask users to type the leading zero when searching",
+   "Drop the primary key on fips so that duplicate codes are allowed"
+  ],
+  "answer": 1,
+  "explanation": "FIPS codes are identifiers, not quantities; an INTEGER column stores 1001 and drops the leading zero. A fixed-length text type preserves the code exactly. A larger numeric type or a dropped key does not restore the zero."
+ },
+ {
+  "slot": "E-7-07",
+  "exam": "E",
+  "ksa": "703",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Reconcile before posting a version",
+  "prompt": "A crew edited parcels in its own version, V_crew, for two weeks. The DEFAULT version has changed since V_crew was created, including edits to some of the same parcels. Assume a traditional versioned workflow in which reconcile merges the target version's changes into the edit version and exposes conflicts, and post copies the edit version's changes to the target. The planned workflow is:\n1. Finish edits in V_crew\n2. Post V_crew to DEFAULT\n3. Reconcile V_crew with DEFAULT\n4. Resolve any conflicts\n5. Compress the database\n\nWhich is the BEST correction to this workflow?",
+  "options": [
+   "Delete step 3, because posting automatically merges DEFAULT changes into V_crew",
+   "Run step 5 before step 2, so that compression removes the conflicts",
+   "Move steps 3 and 4 ahead of step 2 so that conflicts are resolved before posting",
+   "Replace step 2 with copying V_crew rows over DEFAULT so the crew edits always win"
+  ],
+  "answer": 2,
+  "explanation": "Reconciling brings DEFAULT changes into the edit version and exposes conflicts, which must be resolved before the posted result is valid. Posting does not merge in the other direction, and compression does not resolve edit conflicts."
+ },
+ {
+  "slot": "E-7-08",
+  "exam": "E",
+  "ksa": "704",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Column-level privileges and SELECT *",
+  "prompt": "Assume a DBMS that enforces standard SQL column-level privileges, where * is expanded to every column of the table before privileges are checked.\n\nGRANT SELECT (asset_id, asset_type, geom) ON asset TO web_reader;\n\nThe asset table also has a confidential owner_contact column, and web_reader has no other privileges on asset. The role runs:\nQuery 1: SELECT asset_id, geom FROM asset;\nQuery 2: SELECT * FROM asset;\n\nWhat happens?",
+  "options": [
+   "Both succeed, but owner_contact comes back as NULL in Query 2 and no permission error is ever raised",
+   "Both fail, because column grants have no effect without a table-level SELECT grant",
+   "Both succeed, because SELECT on any single column opens the whole table",
+   "Query 1 succeeds, but Query 2 fails with a permission error because it requests owner_contact"
+  ],
+  "answer": 3,
+  "explanation": "A column-level grant allows reading only the listed columns. SELECT * expands to every column, including one the role cannot read, so the whole statement is rejected rather than partly masked."
+ },
+ {
+  "slot": "E-7-09",
+  "exam": "E",
+  "ksa": "701",
+  "style": "comparison",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Attribute join versus spatial join",
+  "prompt": "Which statement correctly distinguishes an attribute join from a spatial join?",
+  "options": [
+   "An attribute join matches rows on shared key values, while a spatial join relates rows by geometry, such as within or intersects",
+   "An attribute join requires both tables to contain geometry, while a spatial join can be run on tables that have no geometry at all",
+   "An attribute join compares coordinate values between features, while a spatial join compares text values in a key field",
+   "An attribute join always changes feature geometry, while a spatial join only copies fields without altering anything"
+  ],
+  "answer": 0,
+  "explanation": "Attribute joins rely on matching values in a common field such as an ID. Spatial joins relate features by location, for example points within polygons, and need geometry on both sides."
+ },
+ {
+  "slot": "E-7-10",
+  "exam": "E",
+  "ksa": "702",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Planar versus geodetic column types",
+  "prompt": "A statewide asset layer is stored in WGS 84 longitude/latitude (SRID 4326). A designer compares two column types. Assume the planar type applies Cartesian formulas to the stored coordinate values and returns results in the units of the CRS, while the geodetic type calculates on the ellipsoid and returns meters. Which statement is TRUE for distance calculations?",
+  "options": [
+   "Both return meters, because the SRID 4326 definition converts degrees automatically",
+   "The geography column returns meters measured on the ellipsoid, while the planar column returns degrees",
+   "The planar column is more accurate over long distances because it ignores the curvature of the Earth's surface",
+   "Both return identical values, because exactly the same coordinates are stored in either type"
+  ],
+  "answer": 1,
+  "explanation": "A planar function treats the numbers as Cartesian, so distance in EPSG:4326 comes out in degrees. A geodetic type measures along the ellipsoid and reports meters. Ignoring curvature reduces, not improves, long-distance accuracy."
+ },
+ {
+  "slot": "E-7-11",
+  "exam": "E",
+  "ksa": "703",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "ACID durability",
+  "prompt": "Which ACID property guarantees that a committed edit remains saved even if the server loses power immediately afterward?",
+  "options": [
+   "Atomicity",
+   "Isolation",
+   "Durability",
+   "Consistency"
+  ],
+  "answer": 2,
+  "explanation": "Durability means committed changes persist, typically by writing to a transaction log on stable storage. Atomicity concerns all-or-nothing execution, and isolation concerns concurrent transactions."
+ },
+ {
+  "slot": "E-7-12",
+  "exam": "E",
+  "ksa": "704",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Authentication versus authorization",
+  "prompt": "A user logs in to the database successfully. The DBMS then determines which tables that user may read or update. What is this second step called?",
+  "options": [
+   "Authentication",
+   "Encryption",
+   "Auditing",
+   "Authorization"
+  ],
+  "answer": 3,
+  "explanation": "Authentication verifies who the user is; authorization decides what an authenticated identity is permitted to do. Auditing only records actions, and encryption protects data confidentiality."
+ },
+ {
+  "slot": "E-7-13",
+  "exam": "E",
+  "ksa": "701",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Dependencies before renaming a column",
+  "prompt": "A planner asks the DBA to rename parcel.zone_code to zoning_code. The column is referenced by a view feeding a published web layer, by a trigger, and by a nightly export script. Which is the BEST approach?",
+  "options": [
+   "Inventory dependent objects, test the rename and matching updates on a copy, then deploy them together",
+   "Rename the column in production now and repair the view, trigger and script as the errors appear",
+   "Rename the column and rely on the DBMS to rewrite the trigger body and the export script automatically",
+   "Add zoning_code and delete zone_code the same day, leaving users to rebuild whatever breaks"
+  ],
+  "answer": 0,
+  "explanation": "Views, triggers, scripts and published services reference column names, so the change must be coordinated across them and tested first. The DBMS does not rewrite external scripts or procedural code for you."
+ },
+ {
+  "slot": "E-7-14",
+  "exam": "E",
+  "ksa": "702",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Supertype and subtype asset tables",
+  "prompt": "An agency tracks hydrants, valves and meters. All share an ID, install date, status and location, but each type has about ten attributes of its own that need proper data types and NOT NULL rules. Agency-wide reports on the common fields are frequent. Assume type-specific rules must be enforced with ordinary column constraints, without conditional CHECK constraints or triggers. Which design is BEST?",
+  "options": [
+   "One wide table with a column for every type's attributes, leaving the columns that do not apply to an asset NULL",
+   "One base asset table for the common fields plus a one-to-one table of type-specific fields for each asset type",
+   "One table with all type-specific attributes stored as free text in a single notes column",
+   "Three unrelated tables that each repeat the common fields and share no base table"
+  ],
+  "answer": 1,
+  "explanation": "A base table serves agency-wide queries, while typed one-to-one tables let ordinary NOT NULL and data-type constraints enforce each type's rules. In a wide table, type-specific columns must stay nullable. Separate tables repeat common fields and complicate combined reports."
+ },
+ {
+  "slot": "E-7-15",
+  "exam": "E",
+  "ksa": "703",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "topic": "First steps diagnosing afternoon slowdowns",
+  "prompt": "Field editors report that the enterprise database becomes slow and edits time out every afternoon. As the DBA, which actions are appropriate first steps for diagnosing the problem? Select all that apply.",
+  "options": [
+   "Restart the database service every hour to clear the load",
+   "Check active sessions for long-running transactions and lock waits",
+   "Remove primary keys from the busiest tables to avoid key checks",
+   "Review execution plans of the slowest queries for missing index use"
+  ],
+  "answers": [
+   1,
+   3
+  ],
+  "explanation": "Blocking sessions and poor query plans are common, measurable causes of timeouts, so inspect them first. Scheduled restarts only hide the problem, and removing primary keys damages integrity without fixing the cause."
+ },
+ {
+  "slot": "E-7-16",
+  "exam": "E",
+  "ksa": "704",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Masking personal data in test copies",
+  "prompt": "A vendor developing a new editing application asks for a copy of the production parcel-owner database for testing. It contains names, phone numbers and mailing addresses. Which is the BEST approach?",
+  "options": [
+   "Supply the full production copy once the vendor signs a confidentiality agreement covering the test period",
+   "Supply only the empty table definitions, because realistic data is never useful for testing",
+   "Supply a copy with personal fields masked or replaced by synthetic values, keeping schema and geometry",
+   "Supply the full production copy through an unmanaged cloud folder with a view-only link"
+  ],
+  "answer": 2,
+  "explanation": "Masked or synthetic data meets the testing need while limiting exposure of personal information. An agreement alone still releases the real data, and empty tables prevent realistic geometry and volume testing."
+ },
+ {
+  "slot": "F-7-01",
+  "exam": "F",
+  "ksa": "701",
+  "style": "visual",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Spotting an orphaned foreign key",
+  "prompt": "In the diagram, permit.parcel_id is a foreign key referencing parcel.parcel_id. Which statement is TRUE?",
+  "options": [
+   "Permit 102 violates referential integrity because parcel 1 is already referenced by permit 101",
+   "Parcel 2 violates referential integrity because no permit references it",
+   "Permit 104 violates referential integrity because parcel 7 does not exist in PARCEL",
+   "Permit 103 violates referential integrity because it skips parcel 2"
+  ],
+  "answer": 2,
+  "explanation": "A foreign key value must match an existing primary key value, and parcel 7 is absent, leaving permit 104 orphaned. Several permits may reference one parcel, and a parcel with no permits is valid.",
+  "figure": "<svg viewBox=\"0 0 520 220\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"520\" height=\"220\" fill=\"#fff\"/><rect x=\"20\" y=\"25\" width=\"130\" height=\"122\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"25\" width=\"130\" height=\"28\" fill=\"#e8f0fa\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"85.0\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#222\">PARCEL</text><text x=\"28\" y=\"70\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">parcel_id (PK)</text><text x=\"28\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">1</text><text x=\"28\" y=\"114\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">2</text><text x=\"28\" y=\"136\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">3</text><rect x=\"300\" y=\"25\" width=\"200\" height=\"144\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"300\" y=\"25\" width=\"200\" height=\"28\" fill=\"#faf0dc\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"400.0\" y=\"44\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#222\">PERMIT</text><text x=\"308\" y=\"70\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">permit_id  |  parcel_id (FK)</text><text x=\"308\" y=\"92\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">101   |   1</text><text x=\"308\" y=\"114\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">102   |   1</text><text x=\"308\" y=\"136\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">103   |   3</text><text x=\"308\" y=\"158\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">104   |   7</text><line x1=\"300\" y1=\"88\" x2=\"150\" y2=\"88\" stroke=\"#222\" stroke-width=\"1.3\"/><line x1=\"300\" y1=\"110\" x2=\"150\" y2=\"88\" stroke=\"#222\" stroke-width=\"1.3\"/><line x1=\"300\" y1=\"132\" x2=\"150\" y2=\"132\" stroke=\"#222\" stroke-width=\"1.3\"/><line x1=\"300\" y1=\"154\" x2=\"215\" y2=\"154\" stroke=\"#222\" stroke-width=\"1.3\" stroke-dasharray=\"5,4\"/><text x=\"212\" y=\"158\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">no matching row</text><text x=\"260\" y=\"205\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#222\">Lines join each permit.parcel_id value to the parcel row it references</text></svg>"
+ },
+ {
+  "slot": "F-7-02",
+  "exam": "F",
+  "ksa": "702",
+  "style": "calculation",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Storage saved by a lookup table",
+  "prompt": "A parcel table of 2,000,000 rows stores a 40-byte land-use description in every row. A designer replaces it with a 2-byte code per parcel plus a lookup table of 60 codes, each row holding the 2-byte code and its 40-byte description. Ignoring indexes and row overhead, about how much storage does the change save?",
+  "options": [
+   "About 80 MB",
+   "About 38 MB",
+   "About 4 MB",
+   "About 76 MB"
+  ],
+  "answer": 3,
+  "explanation": "Before: 2,000,000 x 40 = 80,000,000 bytes. After: 2,000,000 x 2 = 4,000,000 plus 60 x 42 = 2,520, about 4,002,520 bytes. Saving is about 75,997,480 bytes, roughly 76 MB."
+ },
+ {
+  "slot": "F-7-03",
+  "exam": "F",
+  "ksa": "703",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Row lock wait on concurrent update",
+  "prompt": "Assume a DBMS that takes row-level write locks and holds them until the transaction ends. Two sessions run at the READ COMMITTED isolation level.\nSession A: BEGIN; UPDATE parcel SET owner = 'X' WHERE id = 5;   -- not yet committed\nSession B: UPDATE parcel SET owner = 'Y' WHERE id = 5;\n\nWhat happens to Session B's statement?",
+  "options": [
+   "It waits until Session A commits or rolls back, then proceeds",
+   "It completes immediately and Session A's change is discarded",
+   "It completes immediately and both owner values are kept in separate rows",
+   "It fails immediately and permanently because only the first editor may update a row"
+  ],
+  "answer": 0,
+  "explanation": "Session A holds a row lock on parcel 5 until its transaction ends, so B must wait; it then applies its update if A committed or the original row if A rolled back. Locks prevent silent overwrites of uncommitted changes."
+ },
+ {
+  "slot": "F-7-04",
+  "exam": "F",
+  "ksa": "704",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Storing passwords with salted slow hashes",
+  "prompt": "A custom GIS admin tool authenticates users with this pseudocode:\nstored = MD5(password)        # saved when the account is created\nIF MD5(input) == stored: GRANT ACCESS\n\nWhich change is the MOST appropriate to protect the stored credentials?",
+  "options": [
+   "Replace MD5 with unsalted SHA-256 so the stored hash is longer",
+   "Replace MD5 with a salted, deliberately slow password-hashing function such as bcrypt or Argon2",
+   "Encrypt the passwords reversibly with one application key stored in the application configuration file",
+   "Store the passwords as plain text in a table readable only by administrators"
+  ],
+  "answer": 1,
+  "explanation": "Salted, slow hashes resist rainbow tables and brute force if the table leaks. Unsalted fast hashes are still cracked quickly, and reversible encryption or plain text exposes every password if the key or table is stolen."
+ },
+ {
+  "slot": "F-7-05",
+  "exam": "F",
+  "ksa": "701",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Join counts when key values are NULL",
+  "prompt": "Table a(code) holds the values 'A', NULL, 'B'. Table b(code) holds the values 'A', NULL. Each query joins ON a.code = b.code.\n\nHow many rows do INNER JOIN, LEFT JOIN and FULL OUTER JOIN return, respectively?",
+  "options": [
+   "2, 3, 3",
+   "1, 3, 3",
+   "1, 3, 4",
+   "2, 3, 4"
+  ],
+  "answer": 2,
+  "explanation": "NULL = NULL is not true, so only A matches A. INNER: 1 row. LEFT: all 3 rows of a (A matched, NULL and B unmatched). FULL: those 3 plus the unmatched NULL row from b = 4 rows."
+ },
+ {
+  "slot": "F-7-06",
+  "exam": "F",
+  "ksa": "702",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Required columns and default dates",
+  "prompt": "CREATE TABLE inspection (\n  insp_id INTEGER PRIMARY KEY,\n  asset_id INTEGER,\n  inspector_id INTEGER,\n  insp_date DATE,\n  notes TEXT\n);\n\nEvery inspection must name an asset and an inspector, the date should default to the day the row is created, and notes stay optional. Which column definitions implement these rules?",
+  "options": [
+   "asset_id INTEGER, inspector_id INTEGER, insp_date DATE NOT NULL, notes TEXT",
+   "asset_id INTEGER NOT NULL, inspector_id INTEGER NOT NULL, insp_date DATE, notes TEXT NOT NULL",
+   "asset_id INTEGER UNIQUE, inspector_id INTEGER UNIQUE, insp_date DATE DEFAULT CURRENT_DATE, notes TEXT NOT NULL",
+   "asset_id INTEGER NOT NULL, inspector_id INTEGER NOT NULL, insp_date DATE DEFAULT CURRENT_DATE, notes TEXT"
+  ],
+  "answer": 3,
+  "explanation": "NOT NULL makes asset and inspector mandatory, DEFAULT CURRENT_DATE fills the date automatically, and leaving notes nullable keeps it optional. UNIQUE would wrongly allow only one inspection per asset or inspector."
+ },
+ {
+  "slot": "F-7-07",
+  "exam": "F",
+  "ksa": "703",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Point-in-time recovery after a bad DELETE",
+  "prompt": "At 10:15 a user ran DELETE FROM hydrant; with no WHERE clause, and it was committed. A full base backup was taken at 02:00 and transaction logs are archived continuously. Other staff made valid edits from 10:15 until the error was found at 10:40.\n\nWhich is the BEST recovery approach?",
+  "options": [
+   "Restore the 02:00 backup to a separate instance, replay logs to just before 10:15, then copy the rows back",
+   "Restore the 02:00 backup over production and accept the loss of every valid edit made since 02:00 in any table",
+   "Restore the 02:00 backup and replay logs through 10:40 so that all edits are preserved",
+   "Issue ROLLBACK on the committed DELETE, since the transaction logs are archived continuously"
+  ],
+  "answer": 0,
+  "explanation": "Point-in-time recovery on a separate instance restores the table as of 10:14 without losing valid edits elsewhere. Replaying logs through 10:40 reapplies the DELETE, and a committed transaction cannot be rolled back."
+ },
+ {
+  "slot": "F-7-08",
+  "exam": "F",
+  "ksa": "704",
+  "style": "sql-pseudocode-workflow",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "PUBLIC grants survive role revokes",
+  "prompt": "Assume standard SQL privilege semantics, in which PUBLIC denotes every user and a revoke removes only the privilege granted to the named grantee.\n\n1. GRANT SELECT ON permits TO PUBLIC;\n2. GRANT SELECT ON permits TO staff_role;\n3. REVOKE SELECT ON permits FROM staff_role;\n\nUser contractor_a belongs only to staff_role and has no direct grants. Can contractor_a run SELECT on permits after step 3?",
+  "options": [
+   "No, because step 3 removes SELECT for every grantee, including PUBLIC",
+   "Yes, because the PUBLIC grant from step 1 still applies to every user",
+   "No, because contractor_a never received a direct grant",
+   "Yes, but only until the current session of contractor_a ends"
+  ],
+  "answer": 1,
+  "explanation": "REVOKE removes only the privilege granted to staff_role; the separate PUBLIC grant remains, so everyone can still read the table. Sensitive tables should not be granted to PUBLIC."
+ },
+ {
+  "slot": "F-7-09",
+  "exam": "F",
+  "ksa": "701",
+  "style": "comparison",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Join versus relate",
+  "prompt": "Which statement correctly distinguishes a table join from a table relate?",
+  "options": [
+   "A join requires matching geometry in both tables, while a relate requires only matching text values in a key field",
+   "A join permanently changes the key values in both tables, while a relate does not need any common field between the two tables",
+   "A join merges the other table's fields into one view, while a relate keeps tables separate and exposes related records",
+   "A join supports one-to-many matches without any limits, while a relate allows only one-to-one links between tables"
+  ],
+  "answer": 2,
+  "explanation": "A join appends fields into one table view and is best for one-to-one or many-to-one matches. A relate keeps tables separate so one feature can show many related records."
+ },
+ {
+  "slot": "F-7-10",
+  "exam": "F",
+  "ksa": "702",
+  "style": "comparison",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Yearly tables versus a year column",
+  "prompt": "Yearly assessment values for 400,000 parcels must support ten-year trend queries. A designer compares separate tables (assess_2015 to assess_2024) with one assessment table holding parcel_id, tax_year and value. Which statement is TRUE?",
+  "options": [
+   "Separate yearly tables are always faster for trends, because they avoid joins",
+   "Separate yearly tables enforce one value per parcel per year better than a composite key on one combined table",
+   "The single table cannot be indexed on parcel_id because it holds several years",
+   "The single table with a tax_year column supports trends and new years without schema changes"
+  ],
+  "answer": 3,
+  "explanation": "One table keyed on (parcel_id, tax_year) enforces uniqueness, allows simple trend queries, and needs no new table each year. Trends across yearly tables need repeated UNIONs, and a table can be indexed on any column."
+ },
+ {
+  "slot": "F-7-11",
+  "exam": "F",
+  "ksa": "703",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Purpose of a query execution plan",
+  "prompt": "What is the primary purpose of reviewing a query execution plan?",
+  "options": [
+   "To see how the DBMS will retrieve the data, such as which indexes and join methods it will use",
+   "To store a backup copy of the query results for later recovery",
+   "To prove that the query returns logically correct results for every possible set of input data",
+   "To lock the queried rows against edits by other sessions"
+  ],
+  "answer": 0,
+  "explanation": "An execution plan shows the access paths, indexes and join strategy the optimizer chose, so slow queries can be tuned. It does not check correctness, back up data or lock rows."
+ },
+ {
+  "slot": "F-7-12",
+  "exam": "F",
+  "ksa": "704",
+  "style": "conceptual",
+  "difficulty": "Easy",
+  "multi": false,
+  "topic": "Why apply database security patches",
+  "prompt": "Why should a DBA apply vendor security patches to the database server on a regular schedule?",
+  "options": [
+   "To let users skip authentication on internal networks",
+   "To close known vulnerabilities that attackers could exploit",
+   "To increase the maximum number of rows each table can hold",
+   "To make routine backups unnecessary once the patches have been installed"
+  ],
+  "answer": 1,
+  "explanation": "Patches fix published vulnerabilities, reducing the attack surface. They do not replace authentication, change table capacity or remove the need for backups."
+ },
+ {
+  "slot": "F-7-13",
+  "exam": "F",
+  "ksa": "701",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Key collisions when merging databases",
+  "prompt": "Two county agencies are merging parcel databases. Both use integer parcel_id values starting at 1, and each has an inspection table whose parcel_id foreign key refers to its own parcels. Loading both unchanged would collide on keys. Which is the BEST approach?",
+  "options": [
+   "Load both so the later load overwrites matching parcel_id values, and keep every inspection exactly as it was",
+   "Remove the primary key and foreign key constraints so duplicate keys are accepted",
+   "Assign new keys during the load, keep an old-to-new mapping, and remap the inspection foreign keys with it",
+   "Add 1,000,000 to the second county inspection parcel_id values but leave its parcel_id values unchanged"
+  ],
+  "answer": 2,
+  "explanation": "Remapping keys while carrying child foreign keys through the same mapping preserves every parent-child link. Overwriting or removing constraints destroys or blurs relationships, and shifting only the foreign keys orphans them."
+ },
+ {
+  "slot": "F-7-14",
+  "exam": "F",
+  "ksa": "702",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": false,
+  "topic": "Catalog design for a large imagery archive",
+  "prompt": "An agency holds 40 TB of orthoimagery tiles as files. Staff need to search by location and acquisition date and then open the matching files. Which database design is BEST?",
+  "options": [
+   "A table that stores every image in a binary column so that a single database backup holds all of the imagery",
+   "A single text column listing all file names, searched with pattern matching on every request",
+   "One table per acquisition date holding file names, but no footprint geometry for the tiles",
+   "A catalog table of tile footprints, acquisition dates and file locations, with a spatial index on the footprint"
+  ],
+  "answer": 3,
+  "explanation": "A footprint catalog with a spatial index supports location and date queries efficiently while the large rasters stay in file or object storage. Text-only listings cannot be searched spatially."
+ },
+ {
+  "slot": "F-7-15",
+  "exam": "F",
+  "ksa": "703",
+  "style": "scenario",
+  "difficulty": "Advanced",
+  "multi": true,
+  "topic": "Planning a DBMS major version upgrade",
+  "prompt": "Before upgrading the DBMS major version beneath an enterprise geodatabase used by editors and web services, which actions are appropriate? Select all that apply.",
+  "options": [
+   "Rehearse the upgrade on a restored copy of the production database",
+   "Skip the backup because the installer reverts failed upgrades automatically",
+   "Confirm that the spatial extension, drivers and client applications support the new version",
+   "Run the upgrade during peak editing hours so problems are noticed quickly"
+  ],
+  "answers": [
+   0,
+   2
+  ],
+  "explanation": "A rehearsal on a restored copy and a compatibility check reduce the risk of failed upgrades and broken applications. Skipping backups or upgrading at peak hours invites unrecoverable loss and disruption."
+ },
+ {
+  "slot": "F-7-16",
+  "exam": "F",
+  "ksa": "704",
+  "style": "scenario",
+  "difficulty": "Intermediate",
+  "multi": false,
+  "topic": "Time-limited vendor access to production",
+  "prompt": "A vendor needs to troubleshoot a spatial query problem on the production database for two days. Which is the BEST approach?",
+  "options": [
+   "Create a named, time-limited account with only the privileges required, log its activity, and disable it afterward",
+   "Share the existing administrator account with the vendor, then change its password when the work is finished",
+   "Give the vendor a permanent DBA account so it can respond quickly to any future problems",
+   "Have staff run the queries for the vendor and email the results to a personal address"
+  ],
+  "answer": 0,
+  "explanation": "A named least-privilege account that expires keeps activity attributable and limits exposure. Shared administrator credentials and permanent DBA rights are excessive, and emailing results to a personal address leaks data."
+ }
+]
